@@ -219,6 +219,12 @@ export function cIntro(c: Collection, lang: Lang = 'en') {
   return PATTERN[lang].intro(cName(c, lang));
 }
 
+/** Split an intro into its first sentence (shown above the prompts) and the rest (shown below them). */
+export function splitIntro(text: string): [string, string] {
+  const m = text.match(/^(.+?[.!?])\s+(?=["'“A-Z0-9])/s);
+  return m ? [m[1], text.slice(m[0].length)] : [text, ''];
+}
+
 /** Shorten text for a meta description without cutting through a word. */
 export function metaDesc(text: string, max = 150) {
   if (text.length <= max) return text;

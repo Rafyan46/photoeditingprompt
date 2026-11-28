@@ -1,6 +1,6 @@
 ---
 import { T, SITE_UPDATED, type Collection, type Lang } from '../data/site';
-import { inCollection, PAGES, colUrl, homeUrl, cName, cH1, cIntro } from '../lib/prompts';
+import { inCollection, PAGES, colUrl, homeUrl, cName, cH1, cIntro, splitIntro } from '../lib/prompts';
 import PromptBlock from './PromptBlock.astro';
 import Steps from './Steps.astro';
 import { GUIDE } from '../lib/guide';
@@ -16,6 +16,10 @@ const counts = new Map<string, number>();
 for (const p of list) counts.set(p.lock, (counts.get(p.lock) ?? 0) + 1);
 const mainLock = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0] as keyof typeof GUIDE;
 const g = GUIDE[mainLock];
+// Prompts come first: only the intro's first sentence sits above them (English pages);
+// the rest of the intro is shown under "About these prompts" after the prompt list.
+const intro = cIntro(c, lang);
+const [introTop, introRest] = lang === 'en' ? splitIntro(intro) : [intro, ''];
 ---
 <div class="narrow">
   <nav class="crumbs" aria-label="Breadcrumb">
@@ -23,10 +27,10 @@ const g = GUIDE[mainLock];
     {c.festival && <><a href="/festivals/">{t.festivals}</a>{' › '}</>}
     {cName(c, lang)}
   </nav>
-  <header style="padding:28px 0 8px">
+  <header style="padding:20px 0 4px">
     <p class="eyebrow">{list.length} {t.prompts} · ChatGPT · Gemini{lang === 'en' && <> · Updated {SITE_UPDATED}</>}</p>
     <h1 class="page-title" style="font-size:clamp(26px,3.6vw,36px);margin-top:8px">{cH1(c, lang)}</h1>
-    <p class="lead" style="margin-left:0;max-width:none;font-size:clamp(15px,1.6vw,17px);line-height:1.6">{cIntro(c, lang)}</p>
+    <p class="lead" style="margin-left:0;max-width:none;font-size:clamp(15px,1.6vw,17px);line-height:1.6">{introTop}</p>
     {t.promptsEnglish && <p class="muted" style="margin-top:14px;font-size:15px">{t.promptsEnglish}</p>}
   </header>
 
@@ -43,9 +47,16 @@ const g = GUIDE[mainLock];
     </ol>
   </nav>
 
-  <div style="margin-top:28px">
+  <div style="margin-top:16px">
     {list.map((p, i) => <PromptBlock p={p} lang={lang} n={i + 1} />)}
   </div>
+
+  {introRest && (
+    <section class="prose">
+      <h2 class="section-title">About these prompts</h2>
+      <p style="line-height:1.7">{introRest}</p>
+    </section>
+  )}
 
   <Steps lang={lang} />
 
