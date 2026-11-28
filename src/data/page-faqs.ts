@@ -813,4 +813,72 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is The Heir prompt?', a: 'You sit in the open driver seat of a convertible on an empty highway at golden hour, one arm on the door.' },
     { q: 'Which cars can I choose?', a: 'A white Lamborghini Huracán, a red Ferrari Portofino, a silver Porsche 911 Cabriolet or a blue Bentley Continental GT.' },
   ],
+  'collage-four-mood-grid-portrait': [
+    { q: 'What is the four moods collage prompt?', a: 'One image with four portraits of you in a 2x2 grid, each with a different expression: laughing, serious, winking and a soft smile.' },
+    { q: 'Which backdrops can I choose?', a: 'Warm beige, light grey, sky blue or dusty pink.' },
+  ],
+  'collage-film-strip-contact-sheet': [
+    { q: 'What is the film strip contact sheet prompt?', a: 'One image styled as a 35mm contact sheet with twelve small candid frames of you, sprocket holes and frame numbers.' },
+    { q: 'Which tones can I choose?', a: 'Black-and-white, warm colour or faded colour.' },
+  ],
+  'collage-polaroid-wall-memories': [
+    { q: 'What is the polaroid wall prompt?', a: 'One image of a wall with nine instant photos of you pinned on strings with wooden clips and fairy lights.' },
+    { q: 'Is it good for an Instagram post?', a: 'Yes. It works as a memories post, a birthday post or a year-end recap.' },
+  ],
+  'collage-magazine-cover-layout': [
+    { q: 'What is the magazine layout prompt?', a: 'One image laid out like a fashion magazine spread: a large portrait of you plus three smaller frames on the side.' },
+    { q: 'Which palettes can I choose?', a: 'Neutral beige and black, bold red and white, or soft pastel.' },
+  ],
+  'collage-then-and-now-split': [
+    { q: 'What is the day and night split prompt?', a: 'One image split down the middle: you by day on one side and the same pose at night with neon lights on the other.' },
+    { q: 'Which outfits can I choose?', a: 'By day: a white tee, a cotton kurta or a floral dress. By night: a leather jacket, a dark blazer or a sequin outfit.' },
+  ],
+  'collage-travel-postcard-grid': [
+    { q: 'What is the travel postcard grid prompt?', a: 'One image with six travel postcards of you at one destination: a landmark, street food, a walk, a cafe and more.' },
+    { q: 'Which places can I choose?', a: 'Jaipur, Kerala, Ladakh, Goa, Paris or Dubai.' },
+  ],
+  'collage-couple-photobooth-strip': [
+    { q: 'What is the couple photobooth strip prompt?', a: 'Two photobooth strips side by side with four frames each of the two of you laughing, being silly and sharing a cheek kiss.' },
+    { q: 'Which tones can I choose?', a: 'Black-and-white, warm faded colour or cool blue-tinted colour.' },
+  ],
+  'collage-birthday-year-in-frames': [
+    { q: 'What is the birthday frames collage prompt?', a: 'A birthday collage with a large centre portrait holding a cake, surrounded by smaller party moments.' },
+    { q: 'Which colours can I choose?', a: 'Gold, pastel pink, sky blue or lavender.' },
+  ],
+  'collage-outfit-lookbook-three-looks': [
+    { q: 'What is the three looks lookbook prompt?', a: 'One image with three full-body frames of you in three different outfits on the same studio backdrop.' },
+    { q: 'Can I choose the three outfits?', a: 'Yes. Pick each look in its dropdown, or type your own outfits before you copy.' },
+  ],
+  'pongal-pot-kolam-traditional-portrait': [
+    { q: 'Is this a Pongal photo prompt?', a: 'Yes. You sit beside a pongal pot boiling over on a wood fire, with a kolam and sugarcane, in a village courtyard.' },
+    { q: 'Which outfits can I choose?', a: 'A white veshti and shirt, a yellow and red silk saree, a green half-saree or a cream kurta.' },
+  ],
+  'pongal-girl-drawing-kolam': [
+    { q: 'Is this a kolam drawing prompt for Pongal?', a: 'Yes. You crouch at the doorstep of a Tamil house in the morning, drawing a colourful kolam, with jasmine in your hair.' },
+    { q: 'Can I use it for Margazhi or Diwali?', a: 'Yes. The kolam scene suits any festival morning. Add the festival at the end of the prompt if you want.' },
+  ],
+  'pongal-family-courtyard-celebration': [
+    { q: 'Is there a family Pongal photo prompt?', a: 'Yes. Your whole family gathers around a pongal pot boiling over in the courtyard, cheering, with sugarcane and a kolam.' },
+    { q: 'Does it work for a big family?', a: 'Yes. Upload one photo where every face is clear. Very large groups work better split into two edits.' },
+  ],
+  'pongal-boy-sugarcane-village-road': [
+    { q: 'What is the sugarcane village road prompt?', a: 'A full-body photo walking on a village road beside paddy fields, carrying sugarcane on your shoulder, for Pongal.' },
+    { q: 'Which outfits can I choose?', a: 'A white veshti and white shirt, a white veshti and maroon shirt, or a checked lungi and white shirt.' },
+  ],
+  'mattu-pongal-decorated-bull-portrait': [
+    { q: 'Is this a Mattu Pongal prompt?', a: 'Yes. You stand beside a bull decorated with painted horns, garlands and bells, in a village with a thatched house.' },
+    { q: 'Which outfits can I choose?', a: 'A white veshti and shirt, a white veshti with a red towel, or a cream kurta.' },
+  ],
+  'makar-sankranti-kite-flying-terrace': [
+    { q: 'Is this a Makar Sankranti kite prompt?', a: 'Yes. You fly a kite on a terrace with old city rooftops behind and colourful kites in a bright winter sky.' },
+    { q: 'Does it work for Uttarayan?', a: 'Yes. It suits Uttarayan in Gujarat and Sankranti anywhere kites fill the sky.' },
+  ],
+  'sankranti-couple-kite-rooftop': [
+    { q: 'Is there a couple Sankranti prompt?', a: 'Yes. A couple on a terrace flying a kite together, one holding the string and one the spool, with kites in the sky.' },
+    { q: 'Which outfits can I choose?', a: 'A yellow saree and a white kurta, matching white kurtas, or bright festive wear.' },
+  ],
+  'lohri-bonfire-night-portrait': [
+    { q: 'Is this a Lohri photo prompt?', a: 'Yes. You stand near a Lohri bonfire at night with sparks rising and people dancing behind you.' },
+    { q: 'Which outfits can I choose?', a: 'A colourful Punjabi suit, a kurta with a woollen shawl, a bright turban with kurta-pyjama, or a maroon sweater and shawl.' },
+  ],
 };
