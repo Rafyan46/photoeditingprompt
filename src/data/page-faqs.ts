@@ -881,4 +881,96 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Is this a Lohri photo prompt?', a: 'Yes. You stand near a Lohri bonfire at night with sparks rising and people dancing behind you.' },
     { q: 'Which outfits can I choose?', a: 'A colourful Punjabi suit, a kurta with a woollen shawl, a bright turban with kurta-pyjama, or a maroon sweater and shawl.' },
   ],
+  'stylish-wraparound-sunglasses-bw-boy': [
+    { q: 'What is the wraparound sunglasses prompt?', a: 'A black-and-white studio portrait in sunglasses and a dark top, with soft window light on a pale grey background.' },
+    { q: 'Which glasses can I choose?', a: 'Slim wraparound sunglasses, dark aviators or round black frames.' },
+  ],
+  'stylish-red-rim-light-dark-studio-boy': [
+    { q: 'What is the red rim light prompt?', a: 'A moody portrait on a deep red backdrop with a thin red light tracing your hair, jaw and shoulder.' },
+    { q: 'Which outfits can I choose?', a: 'A black crew-neck sweater, a black leather jacket or a dark open-collar shirt.' },
+  ],
+  'stylish-pinstripe-suit-vintage-boy': [
+    { q: 'What is the pinstripe suit prompt?', a: 'A vintage-style portrait in a pinstripe suit and tie against a dark red wall, in warm tungsten light.' },
+    { q: 'Which suits can I choose?', a: 'A charcoal pinstripe three-piece, a navy pinstripe suit or a dark brown double-breasted suit.' },
+  ],
+  'stylish-car-window-bw-boy': [
+    { q: 'What is the car window portrait prompt?', a: 'A black-and-white portrait in the driver seat with your face framed by the open window.' },
+    { q: 'Can I use my own car?', a: 'Yes. Upload a second photo of your car and add "use the car from my second photo".' },
+  ],
+  'stylish-hilltop-rock-bw-boy': [
+    { q: 'What is the hilltop rock prompt?', a: 'A full-length black-and-white photo standing on a rocky hilltop with a misty sky, holding a jacket.' },
+    { q: 'Is there a version with a shirt?', a: 'Yes. Choose the plain white tee or the dark shirt option.' },
+  ],
+  'stylish-misty-forest-walk-boy': [
+    { q: 'What is the misty forest walk prompt?', a: 'A dreamy photo walking through a foggy forest, seen from the side, with tall trees fading into teal mist.' },
+    { q: 'Which outfits can I choose?', a: 'A rust-red shirt and beige trousers, a dark green jacket and jeans, or a white shirt and grey trousers.' },
+  ],
+  'stylish-lakeside-white-shirt-boy': [
+    { q: 'What is the lakeside white shirt prompt?', a: 'A bright summer photo leaning on a tree beside a calm lake, with dappled sunlight and blue sky.' },
+    { q: 'Which outfits can I choose?', a: 'A white, cream linen or light blue shirt with jeans, beige or grey trousers, with or without sunglasses.' },
+  ],
+  'haldi-ceremony-yellow-candid': [
+    { q: 'Is there a haldi ceremony prompt?', a: 'Yes. You sit at your haldi with turmeric on your cheeks, laughing as marigold petals fall, with yellow drapes behind.' },
+    { q: 'Does it work for grooms?', a: 'Yes. Choose the yellow kurta-pyjama option.' },
+  ],
+  'mehndi-hands-bride-portrait': [
+    { q: 'Is there a mehndi bride prompt?', a: 'Yes. You hold your henna-covered hands near your face with a smile, in a lehenga or sharara with a maang tikka.' },
+    { q: 'Which outfits can I choose?', a: 'A green lehenga, a pink sharara or a mustard anarkali.' },
+  ],
+  'bride-getting-ready-mirror': [
+    { q: 'What is the bride getting ready prompt?', a: 'A bridal photo at a dressing mirror fastening an earring, in full bridal jewellery with warm bulb lights.' },
+    { q: 'Which bridal outfits can I choose?', a: 'A red bridal lehenga, a red Kanchipuram silk saree, a white and gold Kerala saree or a pastel bridal lehenga.' },
+  ],
+  'nikah-couple-elegant-portrait': [
+    { q: 'Is there a nikah couple prompt?', a: 'Yes. A couple seated together on a decorated sofa after the nikah, with a white and green floral backdrop.' },
+    { q: 'Which outfits can we choose?', a: 'An ivory and gold sharara with a sherwani, a pastel green lehenga, or a red bridal outfit.' },
+  ],
+  'christian-wedding-church-aisle': [
+    { q: 'Is there a church wedding prompt?', a: 'Yes. A couple hand in hand in a church aisle after the ceremony, with petals falling and stained-glass windows.' },
+    { q: 'Which outfits can we choose?', a: 'A white gown and black suit, a white saree with a veil, or an ivory gown and grey suit.' },
+  ],
+  'pre-wedding-fort-sunset-twirl': [
+    { q: 'What is the pre-wedding fort prompt?', a: 'A pre-wedding photo on old fort ramparts at sunset, with her dress swirling out as if she just twirled.' },
+    { q: 'Which outfits can we choose?', a: 'A red gown with a black suit, a pastel lehenga with a kurta, or a yellow saree with a white shirt.' },
+  ],
+  'cinematic-underwater-wallpaper-girl': [
+    { q: 'What is the underwater portrait prompt?', a: 'A dreamy photo floating in clear turquoise water, with your dress and hair drifting and light rays from above.' },
+    { q: 'Is it good as a phone wallpaper?', a: 'Yes. It is a vertical, calm image that works well as a lock screen.' },
+  ],
+  'cinematic-underwater-wallpaper-boy': [
+    { q: 'Is there an underwater prompt for boys?', a: 'Yes. You are suspended in deep blue water with light rays from above, calm and steady.' },
+    { q: 'Which outfits can I choose?', a: 'A plain white shirt, a black tee, a dark suit with an open collar or a white kurta.' },
+  ],
+  'cinematic-golden-hour-desert-wide': [
+    { q: 'What is the desert wide shot prompt?', a: 'An epic wide shot of you alone on a dune or plateau at golden hour, with a long shadow and wind in your clothes.' },
+    { q: 'Which places can I choose?', a: 'A sand dune, dry cracked earth, a rocky plateau or a grassy hill.' },
+  ],
+  'cinematic-rainy-window-moody-girl': [
+    { q: 'What is the cinematic rainy window prompt?', a: 'A quiet portrait by a large window on a rainy evening, holding a warm cup, with raindrops on the glass.' },
+    { q: 'Which outfits can I choose?', a: 'A chunky cream sweater, a dark green cardigan, a white shirt or a soft grey hoodie.' },
+  ],
+  'cinematic-railway-platform-couple': [
+    { q: 'What is the railway platform couple prompt?', a: 'A cinematic still of a couple on an old railway platform with a train waiting beside them.' },
+    { q: 'Which times of day can I choose?', a: 'Dawn, late afternoon, a rainy evening or a misty morning.' },
+  ],
+  'movies-bollywood-hero-poster': [
+    { q: 'What is the Bollywood hero poster prompt?', a: 'It turns you into the hero of a big Indian cinema poster, waist up, under a dramatic glowing sky.' },
+    { q: 'Which backgrounds can I choose?', a: 'A rain-soaked city street, a sunset over a fort wall, a busy railway platform or a lit-up wedding venue.' },
+  ],
+  'movies-mass-hero-entry-slow-motion': [
+    { q: 'What is the mass hero entry prompt?', a: 'A still from an Indian action film: you walk towards the camera in slow motion with dust in the air and vehicles or a crowd behind.' },
+    { q: 'Which backgrounds can I choose?', a: 'A row of black SUVs, a cheering village crowd, a line of motorbikes or a market street.' },
+  ],
+  'movies-90s-film-star-portrait': [
+    { q: 'What is the 90s film star prompt?', a: 'A studio portrait like a 1990s Indian film star, in front of a painted backdrop with warm tungsten light.' },
+    { q: 'Which backdrops can I choose?', a: 'A pastel garden scene, a faded mountain landscape, a deep blue curtain or a red velvet drape.' },
+  ],
+  'movies-red-carpet-premiere': [
+    { q: 'What is the red carpet premiere prompt?', a: 'You pose on the red carpet at a night film premiere with photographers and camera flashes behind you.' },
+    { q: 'Which outfits can I choose?', a: 'A black tuxedo, a gold embroidered sherwani, a sequinned gown or a designer silk saree.' },
+  ],
+  'movies-director-on-set': [
+    { q: 'What is the film director prompt?', a: 'You sit in a director\'s chair on a busy outdoor film set at golden hour, holding a megaphone.' },
+    { q: 'Which outfits can I choose?', a: 'A black cap and dark jacket, a linen shirt with sunglasses, a white kurta with a scarf, or a tee with a utility vest.' },
+  ],
 };
