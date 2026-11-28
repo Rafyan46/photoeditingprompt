@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /prompt-text.json
 
 Sitemap: https://photoeditingprompt.com/sitemap-index.xml
