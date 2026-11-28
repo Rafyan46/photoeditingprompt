@@ -469,4 +469,80 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the black kurta couple prompt?', a: 'A moody couple portrait in matching black outfits in a dark studio, standing close, with a single side spotlight.' },
     { q: 'Which outfits can she wear?', a: 'A black embroidered kurta set, a black saree with a gold border, a black lehenga or a black anarkali.' },
   ],
+  'girl-saree-golden-hour-terrace': [
+    { q: 'What is the saree terrace prompt?', a: 'A golden-hour portrait on a house terrace, looking back over your shoulder, with the saree pallu lifting in the breeze.' },
+    { q: 'Which saree colours can I choose?', a: 'Deep red silk, emerald green silk, mustard yellow cotton, pastel pink organza or royal blue silk.' },
+  ],
+  'girl-cafe-aesthetic-book-portrait': [
+    { q: 'What is the cafe book prompt?', a: 'You sit at a cafe table by a window with a book and a coffee, looking up with a relaxed smile, in soft daylight.' },
+    { q: 'Which outfits can I choose?', a: 'A beige oversized sweater, a white kurti with silver earrings, a linen shirt with jeans, or a pastel co-ord set.' },
+  ],
+  'girl-flower-market-candid': [
+    { q: 'What is the flower market prompt?', a: 'A candid photo walking through an Indian flower market, holding jasmine and laughing, with marigolds and roses around you.' },
+    { q: 'Which outfits can I choose?', a: 'A yellow cotton saree, a white kurti with a colourful dupatta, a green half-saree or a floral kurta set.' },
+  ],
+  'girl-window-light-black-and-white': [
+    { q: 'What is the black and white window light prompt?', a: 'A timeless black-and-white close-up with soft window light on one side of your face and gentle shadow on the other.' },
+    { q: 'Which outfits can I choose?', a: 'A simple white shirt, a plain dark saree or a black turtleneck.' },
+  ],
+  'girl-lehenga-palace-corridor': [
+    { q: 'What is the lehenga palace corridor prompt?', a: 'A bridal-magazine style photo walking through a palace corridor with arches and hanging lamps, holding your lehenga as you turn.' },
+    { q: 'Which lehenga colours can I choose?', a: 'Red and gold, pastel peach, emerald green, or ivory and gold.' },
+  ],
+  'girl-rain-window-moody-portrait': [
+    { q: 'What is the rainy window prompt?', a: 'A quiet evening portrait by a rain-streaked window, holding a cup of tea, with cool blue light outside and a warm lamp inside.' },
+    { q: 'Which outfits can I choose?', a: 'A cosy cream cardigan, a cotton saree or an oversized grey sweatshirt.' },
+  ],
+  'girl-anarkali-diya-evening': [
+    { q: 'Is this a Diwali photo prompt for girls?', a: 'Yes. You arrange lit diyas on a verandah at dusk in an anarkali or silk saree, with a warm glow on your face.' },
+    { q: 'Which outfits can I choose?', a: 'A maroon anarkali, a mustard anarkali, a teal silk saree or an ivory kurta set.' },
+  ],
+  'girl-beach-white-dress-breeze': [
+    { q: 'What is the beach breeze prompt?', a: 'You walk along a beach with your hair in the breeze, holding a hat and laughing, in light, airy colours.' },
+    { q: 'Which outfits can I choose?', a: 'A flowing white dress, a pastel cotton saree or a floral maxi dress, at golden hour or in soft morning light.' },
+  ],
+  'girl-mirror-selfie-ethnic-look': [
+    { q: 'What is the ethnic mirror selfie prompt?', a: 'A mirror selfie in your room before a function, in ethnic wear with matching earrings, phone held low so your face shows.' },
+    { q: 'Which outfits can I choose?', a: 'A silk saree, a lehenga, a kurta set with a dupatta or a half-saree.' },
+  ],
+  'girl-sunflower-field-portrait': [
+    { q: 'What is the sunflower field prompt?', a: 'A bright portrait among tall sunflowers under a blue sky, holding one sunflower near your shoulder.' },
+    { q: 'Which outfits can I choose?', a: 'A white cotton dress, a yellow kurti or a light blue saree.' },
+  ],
+  'girl-bookshelf-cozy-reading': [
+    { q: 'What is the cosy reading corner prompt?', a: 'You curl up in an armchair beside a bookshelf with a book and a mug, under warm lamp light with a knitted throw.' },
+    { q: 'Which outfits can I choose?', a: 'An oversized sweater, a cotton kurta or comfortable loungewear.' },
+  ],
+  'girl-classical-dance-pose': [
+    { q: 'Which dance styles does this prompt cover?', a: 'Bharatanatyam, Mohiniyattam, Kathak and Odissi. Pick the costume in the dropdown.' },
+    { q: 'Will the AI get the dance pose right?', a: 'It gives a graceful pose, but hand mudras can come out slightly wrong. Use the fix message, or describe your exact pose at the end of the prompt.' },
+  ],
+  'girl-graduation-day-portrait': [
+    { q: 'What is the graduation day prompt?', a: 'A proud portrait in a black graduation gown and cap, holding a rolled certificate outside a college building, with friends blurred behind.' },
+    { q: 'Does it work for boys?', a: 'Yes. Choose a formal shirt or a kurta under the gown.' },
+  ],
+  'boy-cricket-ground-sunset': [
+    { q: 'What is the cricket ground prompt?', a: 'A sports-documentary style photo on a local cricket ground at sunset, with pads on and a bat resting on your shoulder.' },
+    { q: 'Why are there no team logos?', a: 'The prompt asks for plain clothes with no logos or text, so the photo is safe to share and the AI does not invent wrong badges.' },
+  ],
+  'boy-rooftop-city-skyline-night': [
+    { q: 'What is the rooftop skyline prompt?', a: 'A cinematic night photo sitting on a rooftop ledge, with a glowing city skyline behind you.' },
+    { q: 'Which outfits can I choose?', a: 'A black hoodie, a white shirt with rolled sleeves or a bomber jacket.' },
+  ],
+  'boy-chai-stall-candid': [
+    { q: 'What is the chai stall prompt?', a: 'A warm, candid photo at a roadside tea stall, holding a glass of chai and laughing, with steam rising from the kettle.' },
+    { q: 'Which outfits can I choose?', a: 'A casual checked shirt, a plain T-shirt with jeans, or a kurta.' },
+  ],
+  'boy-library-study-portrait': [
+    { q: 'What is the library study prompt?', a: 'A calm portrait at a wooden library table with books and a laptop, with tall shelves and a warm desk lamp behind.' },
+    { q: 'Will it keep my glasses?', a: 'Yes. Pick "a plain shirt and glasses kept as in my photo" in the outfit dropdown.' },
+  ],
+  'boy-football-turf-night': [
+    { q: 'What is the football turf prompt?', a: 'A sharp sports portrait on a floodlit turf at night, one foot on the ball and hands on your hips.' },
+    { q: 'Which jerseys can I choose?', a: 'A plain red jersey with black shorts, a plain blue jersey or a plain white training kit, all with no logos.' },
+  ],
+  'boy-mountain-trek-summit': [
+    { q: 'What is the trek summit prompt?', a: 'An adventure photo on a rocky mountain summit with a backpack, clouds below and snow peaks behind.' },
+    { q: 'Which outfits can I choose?', a: 'A trekking jacket with a beanie, a fleece with cargo pants, or a windcheater.' },
+  ],
 };
