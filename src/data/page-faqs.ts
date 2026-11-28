@@ -325,4 +325,76 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the college couple prompt?', a: 'A couple sitting on the stone steps of an old college building, sharing earphones, with backpacks beside them in afternoon sun.' },
     { q: 'Which outfits can I choose?', a: 'Casual college clothes, denim jackets, or a kurti and a T-shirt.' },
   ],
+  'viral-teal-aura-smoke-portrait': [
+    { q: 'What is the teal aura smoke prompt?', a: 'A dark studio portrait with swirling teal smoke, a soft glow behind you and a rim light, for a moody Instagram look.' },
+    { q: 'Can I change the smoke colour?', a: 'Yes. Pick another glow colour in the dropdown, or type your own colour before you copy.' },
+  ],
+  'viral-bw-street-walk-fashion': [
+    { q: 'What is the black and white street walk prompt?', a: 'A high-fashion black-and-white photo of you walking towards the camera on a street, with strong sunlight, long shadows and film grain.' },
+    { q: 'Which streets can I choose?', a: 'A tree-lined road with old buildings, a city lane with shop shutters, a stone-paved heritage street, or a wide empty road at noon.' },
+  ],
+  'viral-torn-strip-triple-pose-courtyard': [
+    { q: 'What is the torn paper triple pose prompt?', a: 'One tall image with three frames of you, joined by torn-paper edges: standing, leaning on a wall and sitting on a step, in the same outfit.' },
+    { q: 'Is it good for an Instagram story?', a: 'Yes. The image is tall and vertical, so it fits a story or a reel cover without cropping.' },
+  ],
+  'viral-neon-frame-eyes-seated-portrait': [
+    { q: 'What is the neon frame eyes prompt?', a: 'You sit on a chair in a dark room while a giant glowing neon frame behind you shows a close-up of your own eyes.' },
+    { q: 'Which neon colours can I choose?', a: 'Electric blue, cyan, magenta or warm amber.' },
+  ],
+  'viral-neon-outline-couple-evening-walk': [
+    { q: 'What is the neon outline couple prompt?', a: 'A couple walking hand in hand at dusk with a thin glowing outline drawn around both of you, plus small glowing hearts.' },
+    { q: 'Where can we walk in the photo?', a: 'A leafy street at dusk, a quiet old-town road, a lantern-lit market lane, or a park path at golden hour.' },
+  ],
+  'viral-couple-jeep-flash-snapshot': [
+    { q: 'What is the couple jeep flash prompt?', a: 'A fun flash snapshot of a couple leaning on a jeep or car, flashing peace signs and laughing, like a photo taken by a friend.' },
+    { q: 'Can we use our own car?', a: 'Yes. Upload a second photo of your car and add "use the car from my second photo". Otherwise pick a jeep, SUV, vintage car or hatchback.' },
+  ],
+  'viral-snowy-evening-fur-coat-portrait': [
+    { q: 'What is the snowy fur coat prompt?', a: 'A soft winter portrait in a cosy coat on a snowy evening, with street lamps and falling snow behind you.' },
+    { q: 'Do I need real snow?', a: 'No. The prompt adds the snow, the coat and the lamps to any clear photo of you.' },
+  ],
+  'viral-oversized-hoodie-studio-portrait': [
+    { q: 'What is the oversized hoodie prompt?', a: 'A clean studio portrait in an oversized hoodie, hands in the pocket, against a smooth coloured wall.' },
+    { q: 'Which hoodie colours can I choose?', a: 'Maroon, grey, cream or forest green, each with matching trousers, jeans or a skirt.' },
+  ],
+  'viral-pink-lehenga-wall-pose': [
+    { q: 'What is the pink lehenga wall pose prompt?', a: 'A festive portrait in a lehenga with a matching dupatta, one hand touching your hair, against a plain coloured wall.' },
+    { q: 'Can I choose another lehenga colour?', a: 'Yes. Pick pastel pink, ivory and gold, powder blue, or rose pink with mirror work.' },
+  ],
+  'viral-dark-studio-pink-glow-portrait': [
+    { q: 'What is the dark studio pink glow prompt?', a: 'A dramatic portrait sitting on the floor of a black studio, with a glowing halo of light and sparkles behind you.' },
+    { q: 'Which outfits can I choose?', a: 'A pastel pink embroidered suit, a lavender anarkali, a white and silver co-ord set, or a soft pink saree.' },
+  ],
+  'viral-cosy-cushion-corner-portrait': [
+    { q: 'What is the cosy cushion corner prompt?', a: 'A warm, close portrait leaning on soft cushions with a hand by your cheek, lit by lamp light and fairy lights.' },
+    { q: 'Which outfits can I choose?', a: 'A dark embroidered kurta set, a pastel anarkali, a velvet kurti with a dupatta, or a mustard salwar suit.' },
+  ],
+  'viral-black-embroidered-suit-closeup': [
+    { q: 'What is the black embroidered suit prompt?', a: 'An elegant chest-up portrait in an embroidered suit with earrings, a hand at your neck and soft window light.' },
+    { q: 'Which earrings can I choose?', a: 'Gold jhumkas, pearl drops, a small gold necklace with studs, or oxidised silver earrings.' },
+  ],
+  'viral-rose-garden-pastel-portrait': [
+    { q: 'What is the rose garden prompt?', a: 'A dreamy half-length portrait in a blooming garden in morning sun, touching a flower, in a pastel outfit.' },
+    { q: 'Which gardens can I choose?', a: 'A rose garden, a pink bougainvillea garden, a hill-station flower garden, or a peony field.' },
+  ],
+  'viral-2005-digital-camera-couple': [
+    { q: 'What is the 2005 digital camera prompt?', a: 'It makes your couple photo look like it was taken on a cheap 2005 compact camera, with harsh flash, soft detail and an orange date stamp.' },
+    { q: 'Can I change the date on the stamp?', a: 'Yes. Change "12 11 2005" in the prompt to any date before you copy.' },
+  ],
+  'viral-double-exposure-proposal-couple': [
+    { q: 'What is the double exposure couple prompt?', a: 'Your two faces sharp at the top, with your shoulders fading into a scene such as a sunset beach, where your silhouettes face each other.' },
+    { q: 'Which scenes can I choose?', a: 'A sunset beach with a ring in the sand, a city skyline with fairy lights, a rose garden, or a snowy mountain pass.' },
+  ],
+  'viral-anime-flashlight-night-portrait': [
+    { q: 'What is the anime flashlight prompt?', a: 'It turns you into a hand-drawn anime-film character on a quiet street at night, holding a small flashlight, with fireflies and glowing lamps.' },
+    { q: 'Will it still look like me?', a: 'The face is drawn in anime style, so it is simplified, but the prompt keeps your face shape, hair and features. Use the fix message if it drifts.' },
+  ],
+  'viral-rajputi-poshak-lakeside-palace': [
+    { q: 'What is the Rajputi poshak prompt?', a: 'A royal portrait in a Rajputi poshak with a maang tikka and odhni, on the steps of a white lakeside palace in Rajasthan.' },
+    { q: 'Which poshak colours can I choose?', a: 'Deep red and gold, bottle green, royal blue or rani pink.' },
+  ],
+  'viral-retro-jukebox-cafe-portrait': [
+    { q: 'What is the retro jukebox cafe prompt?', a: 'You sit in a 1960s-style cafe booth beside a glowing jukebox, with a milkshake, fries, neon lights and a chequered floor.' },
+    { q: 'Does it work for boys?', a: 'Yes. Choose the denim jacket or the leather jacket with a white shirt.' },
+  ],
 };
