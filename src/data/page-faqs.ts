@@ -397,4 +397,76 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the retro jukebox cafe prompt?', a: 'You sit in a 1960s-style cafe booth beside a glowing jukebox, with a milkshake, fries, neon lights and a chequered floor.' },
     { q: 'Does it work for boys?', a: 'Yes. Choose the denim jacket or the leather jacket with a white shirt.' },
   ],
+  'viral-motion-blur-flowers-aesthetic-portrait': [
+    { q: 'What is the motion blur flowers prompt?', a: 'An aesthetic portrait where you stay sharp while flowers streak past in a soft blur, like a slow camera pan.' },
+    { q: 'Which flowers can I choose?', a: 'Pink petals, yellow marigolds, white jasmine or red rose petals.' },
+  ],
+  'viral-foggy-morning-walk-portrait': [
+    { q: 'What is the foggy morning walk prompt?', a: 'You walk on a misty path at sunrise and glance back at the camera, with trees fading into the fog.' },
+    { q: 'Which paths can I choose?', a: 'A tea-estate road, a tree-lined village lane, a lakeside path or a hill-station road.' },
+  ],
+  'scorpio-bonnet-black-white-top-down': [
+    { q: 'What is the car bonnet top-down prompt?', a: 'A black-and-white photo taken from straight above while you lie back on the bonnet of an SUV or jeep, looking up at the camera.' },
+    { q: 'Can I use my own car?', a: 'Yes. Upload a second photo of your car and add "use the car from my second photo". Otherwise pick an SUV, a 4x4, a jeep or a hatchback.' },
+  ],
+  'chhath-puja-river-sunset-saree': [
+    { q: 'What is the Chhath Puja sunset prompt?', a: 'You stand in a river at sunset in a saree with the pallu over your head, holding a bamboo tray of offerings, with floating diyas.' },
+    { q: 'Is there a Chhath sunrise version?', a: 'Yes. See the Chhath Sunrise at the Ghat prompt in the Diwali and Chhath festival section.' },
+  ],
+  'release-day-cinema-poster-hero': [
+    { q: 'What is the release day poster prompt?', a: 'A film-poster style photo of you on a stage in front of a huge cinema screen, with a cheering crowd, confetti and spotlights.' },
+    { q: 'Which looks can I choose?', a: 'A white shirt and dhoti, a dark tailored suit, a black kurta with sunglasses, or a silk saree with gold jewellery.' },
+  ],
+  'viral-petrol-pump-midnight-bike': [
+    { q: 'What is the petrol pump bike prompt?', a: 'A night photo leaning on your bike at a petrol pump, lit by the canopy lights, with a tired-after-a-long-ride mood.' },
+    { q: 'Which bikes can I choose?', a: 'A black Royal Enfield, a matte grey sports bike, a classic cafe racer or a red scooter.' },
+  ],
+  'viral-glow-portrait-backlit-black': [
+    { q: 'What is the backlit glow prompt?', a: 'A dramatic close portrait on pure black, with a strong light behind you that outlines your hair and shoulders in a glowing edge.' },
+    { q: 'Which glow colours can I choose?', a: 'Warm golden, white, deep red or electric blue.' },
+  ],
+  'viral-harsh-sunlight-three-panel-collage': [
+    { q: 'What is the harsh sunlight 3-panel prompt?', a: 'One image with three tall panels in hard midday sun: a close-up of your eyes, a waist-up shot shielding your eyes, and a portrait against the sky.' },
+    { q: 'Is it good for an Instagram post?', a: 'Yes. The three panels sit side by side in one image, so it works as a single post or a carousel cover.' },
+  ],
+  'viral-mirror-selfie-cartoon-stickers': [
+    { q: 'What is the mirror selfie with stickers prompt?', a: 'A real mirror selfie with hand-drawn doodle stickers added around you: stars, hearts, a crown and a small cartoon of you waving.' },
+    { q: 'Which doodle styles can I choose?', a: 'White outline, pastel colour or bold comic-style.' },
+  ],
+  'viral-action-figure-blister-pack': [
+    { q: 'What is the action figure prompt?', a: 'It makes a photo of a toy version of you, sealed in a plastic blister pack with three small accessories, like a real collectible.' },
+    { q: 'Can I choose the accessories?', a: 'Yes. Pick a set in the dropdown, or type your own three items before you copy, for example "a cricket bat, a ball and a cap".' },
+  ],
+  'viral-chibi-desk-figurine': [
+    { q: 'What is the chibi figurine prompt?', a: 'A close-up photo of a small chibi figurine of you, with a big head and small body, standing on your desk.' },
+    { q: 'Will it keep my glasses or beard?', a: 'Yes. The prompt keeps your hairstyle, skin tone, glasses and facial hair, so the figurine looks like you.' },
+  ],
+  'viral-candlelight-restaurant-moody': [
+    { q: 'What is the candlelight restaurant prompt?', a: 'A moody portrait at a small table in a dark restaurant, lit only by a single candle, with a slight smile at the camera.' },
+    { q: 'Which outfits can I choose?', a: 'A black shirt, a black dress, a dark blazer or a deep maroon saree.' },
+  ],
+  'viral-red-studio-cinematic-portrait': [
+    { q: 'What is the red studio portrait prompt?', a: 'A bold waist-up portrait against a deep red backdrop with one hard light, throwing a sharp shadow of your head on the wall.' },
+    { q: 'Can I change the light side?', a: 'Yes. Choose left or right in the dropdown, depending on your better side.' },
+  ],
+  'viral-meet-my-younger-self': [
+    { q: 'What is the meet my younger self prompt?', a: 'One photo of you sitting beside a child version of yourself, about eight years old, sharing a laugh.' },
+    { q: 'How do I make the child look more like me?', a: 'Upload a real childhood photo as a second image along with your recent photo. That gives a much closer result.' },
+  ],
+  'viral-movie-poster-everyday-hero': [
+    { q: 'What is the movie poster prompt?', a: 'It turns you into the lead of a dramatic film poster, with a stormy background and space at the top and bottom for a title.' },
+    { q: 'Which film genres can I choose?', a: 'Action thriller, romantic drama, mystery or sports.' },
+  ],
+  'viral-ladakh-bike-trip-pass': [
+    { q: 'What is the Ladakh bike trip prompt?', a: 'You stand beside a loaded bike at a high mountain pass in Ladakh, with prayer flags and snow-capped mountains behind.' },
+    { q: 'Which bikes can I choose?', a: 'A Royal Enfield Himalayan, a classic Bullet or an adventure bike.' },
+  ],
+  'viral-90s-bollywood-retro-chiffon': [
+    { q: 'What is the 90s Bollywood prompt?', a: 'It turns your photo into a frame from a 1990s Bollywood romantic song: a chiffon saree on a windy hillside at sunset, with a soft glow and grain.' },
+    { q: 'Does it work for boys?', a: 'Yes. Choose the loose white shirt with high-waisted trousers, or the colourful knitted sweater.' },
+  ],
+  'viral-black-kurta-couple-dark-studio': [
+    { q: 'What is the black kurta couple prompt?', a: 'A moody couple portrait in matching black outfits in a dark studio, standing close, with a single side spotlight.' },
+    { q: 'Which outfits can she wear?', a: 'A black embroidered kurta set, a black saree with a gold border, a black lehenga or a black anarkali.' },
+  ],
 };
