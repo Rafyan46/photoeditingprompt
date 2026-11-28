@@ -741,4 +741,76 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the DJ booth game art prompt?', a: 'You play at a DJ console on a rooftop party at sunset, with headphones, a neon ring above and a crowd behind.' },
     { q: 'Which outfits can I choose?', a: 'A bold striped tee, a plain tee and chain, a bright shirt with a wristband, or a bomber jacket over a tee.' },
   ],
+  'car-poses-suv-phone-call-lean': [
+    { q: 'What is the SUV phone call pose prompt?', a: 'A full-length photo leaning on a black SUV on a dusty roadside, ankles crossed, with a phone to your ear and sunglasses on.' },
+    { q: 'Which cars can I choose?', a: 'A black Toyota Fortuner, a black Mahindra Thar, a white Ford Endeavour or a black Mahindra Scorpio-N.' },
+  ],
+  'car-poses-bw-thar-bonnet-sit-bat': [
+    { q: 'What is the Thar bonnet sit prompt?', a: 'A black-and-white photo sitting on the bonnet of a Thar with your feet on the bumper and a cricket bat against the wheel.' },
+    { q: 'Which cars can I choose?', a: 'A black Mahindra Thar, a Jeep Wrangler, a Force Gurkha or a Suzuki Jimny.' },
+  ],
+  'car-poses-bw-cap-suv-bonnet-sit': [
+    { q: 'What is the cap and sunglasses bonnet pose?', a: 'A black-and-white photo sitting on an SUV bonnet in a black cap and sunglasses, one hand touching the glasses.' },
+    { q: 'Which cars can I choose?', a: 'A white Ford Endeavour, a black Toyota Fortuner, a black Tata Safari or a grey Kia Carens.' },
+  ],
+  'car-poses-vintage-sedan-rear-lean': [
+    { q: 'What is the vintage sedan prompt?', a: 'A relaxed pose beside a vintage sedan on a quiet village road, arms folded, with warm countryside light.' },
+    { q: 'Which cars can I choose?', a: 'A teal 1970s sedan, a cream Ambassador-style car, a maroon 1960s sedan or a black 1950s sedan.' },
+  ],
+  'car-poses-horse-sunset-bonnet': [
+    { q: 'What is the horse sunset bonnet prompt?', a: 'You sit on the bonnet of a 4x4 in an open field at sunset, with a tall brown horse standing beside the car.' },
+    { q: 'Which cars can I choose?', a: 'A black Mahindra Thar, a dark green Jeep Wrangler, a black Mahindra Bolero or a grey Toyota Hilux.' },
+  ],
+  'car-poses-rainy-fuel-station-night': [
+    { q: 'What is the rainy fuel station prompt?', a: 'A night photo standing under a glowing petrol station canopy just after rain, with reflections on the wet ground.' },
+    { q: 'Which outfits can I choose?', a: 'A black hoodie, a dark denim jacket, a black bomber jacket or a grey sweatshirt.' },
+  ],
+  'car-poses-orange-jeep-mud-site': [
+    { q: 'What is the orange jeep mud prompt?', a: 'You lean on an open-top 4x4 on a muddy forest track in a pathani suit or kurta, with a scarf and sunglasses.' },
+    { q: 'Which jeep colours can I choose?', a: 'Orange, green, red vintage or sand-coloured.' },
+  ],
+  'car-poses-roof-top-standing-viewpoint': [
+    { q: 'What is the car roof viewpoint prompt?', a: 'A photo of you standing on the roof of a 4x4 at a hilltop viewpoint, looking over a wide valley.' },
+    { q: 'Is it safe to copy this pose for real?', a: 'No. It is an AI picture only. Standing on a car roof at a cliff edge is dangerous.' },
+  ],
+  'car-poses-highway-lean-golden-hour': [
+    { q: 'What is the highway lean prompt?', a: 'A confident photo leaning on an SUV on an empty highway at golden hour, arms crossed, with the road running to the horizon.' },
+    { q: 'Which cars can I choose?', a: 'A black Toyota Fortuner, a black Mahindra Thar, a white Ford Endeavour or a black Mahindra Scorpio-N.' },
+  ],
+  'supercar-midnight-racer-night-portrait': [
+    { q: 'What is The Midnight Racer prompt?', a: 'A night portrait as "The Midnight Racer", standing beside a supercar on an empty city road with lights reflecting on the ground.' },
+    { q: 'Which supercars can I choose?', a: 'A red Lamborghini Huracán, a yellow Ferrari 488, a black McLaren 720S or a white Porsche 911 GT3.' },
+  ],
+  'supercar-billionaire-showroom-portrait': [
+    { q: 'What is The Billionaire prompt?', a: 'A luxury portrait leaning on a car in a glass showroom with spotlights and polished floors.' },
+    { q: 'Which cars can I choose?', a: 'A white Rolls-Royce Cullinan, a silver Mercedes-AMG GT, a black Bentley Continental or a grey Aston Martin DB12.' },
+  ],
+  'supercar-street-drifter-neon-garage': [
+    { q: 'What is The Drifter prompt?', a: 'You sit on the door sill of a tuner car in a neon-lit garage, gloves in hand, with a half-smile.' },
+    { q: 'Which cars can I choose?', a: 'A modified Nissan GT-R, a blue Subaru WRX, a white Toyota Supra or a purple Mazda RX-7.' },
+  ],
+  'supercar-desert-nomad-rally-portrait': [
+    { q: 'What is The Desert Nomad prompt?', a: 'You stand in front of a big SUV on a dusty desert road, with sand kicked up behind the wheels.' },
+    { q: 'Which cars can I choose?', a: 'An orange Lamborghini Urus, a white Land Rover Defender, a black Mercedes G-Wagon or a sand-coloured Ford Bronco.' },
+  ],
+  'supercar-rooftop-parking-boss-portrait': [
+    { q: 'What is The Boss prompt?', a: 'You sit on the bonnet of a supercar on a rooftop car park at dusk, arms crossed, with the city skyline behind.' },
+    { q: 'Which cars can I choose?', a: 'A black Lamborghini Aventador, a white Ferrari Roma, a grey Porsche 911 Turbo S or a red Ferrari F8.' },
+  ],
+  'supercar-tunnel-phantom-light-trails': [
+    { q: 'What is The Phantom prompt?', a: 'You stand still in a road tunnel in front of a supercar, with light trails from passing traffic streaking past.' },
+    { q: 'Which cars can I choose?', a: 'A black Lamborghini Huracán, a dark grey McLaren 570S, a matte black Porsche Taycan or a black Audi R8.' },
+  ],
+  'supercar-champion-pit-lane-portrait': [
+    { q: 'What is The Champion prompt?', a: 'A pit-lane portrait in a racing suit, holding a helmet beside a race car, with the pit crew blurred behind.' },
+    { q: 'Which cars can I choose?', a: 'A red Ferrari 296 GTB, a yellow Lamborghini Huracán, a blue McLaren Artura or a white Porsche 911 GT3 RS.' },
+  ],
+  'supercar-mountain-road-wanderer-portrait': [
+    { q: 'What is The Wanderer prompt?', a: 'You stand at a misty mountain hairpin bend beside a sports car, with pine trees and low clouds.' },
+    { q: 'Which cars can I choose?', a: 'A blue Porsche 911, a silver Mercedes-AMG GT, a green Lotus Emira or a white Audi RS e-tron GT.' },
+  ],
+  'supercar-heir-golden-hour-highway': [
+    { q: 'What is The Heir prompt?', a: 'You sit in the open driver seat of a convertible on an empty highway at golden hour, one arm on the door.' },
+    { q: 'Which cars can I choose?', a: 'A white Lamborghini Huracán, a red Ferrari Portofino, a silver Porsche 911 Cabriolet or a blue Bentley Continental GT.' },
+  ],
 };
