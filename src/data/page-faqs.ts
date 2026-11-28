@@ -545,4 +545,56 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the trek summit prompt?', a: 'An adventure photo on a rocky mountain summit with a backpack, clouds below and snow peaks behind.' },
     { q: 'Which outfits can I choose?', a: 'A trekking jacket with a beanie, a fleece with cargo pants, or a windcheater.' },
   ],
+  'restore-old-damaged-family-photo': [
+    { q: 'Can AI restore an old torn photo?', a: 'Yes. This prompt removes scratches, stains, fold lines and tears and fixes fading. Our sample repaired a cracked family print with a torn corner.' },
+    { q: 'Will it change the faces?', a: 'It should not, but missing parts are rebuilt by guessing. Check faces against the original, and use the fix message if one changed.' },
+  ],
+  'sharpen-blurry-low-quality-photo': [
+    { q: 'Can ChatGPT fix a blurry photo?', a: 'Yes. This prompt reduces blur and noise and recovers detail in hair, eyes and fabric, without changing the pose or clothes.' },
+    { q: 'Does it work on WhatsApp photos?', a: 'It helps, but WhatsApp compresses photos. Use the original file from the phone that took it whenever you can.' },
+  ],
+  'change-photo-background-natural': [
+    { q: 'How do I change a photo background with AI?', a: 'Upload your photo, choose a background in the dropdown, paste the prompt and send. It keeps you exactly the same and matches the light to the new background.' },
+    { q: 'Which backgrounds can I choose?', a: 'A beach at sunset, a plain white studio, a green garden, a modern office or a hill-station viewpoint.' },
+  ],
+  'linkedin-professional-headshot-from-selfie': [
+    { q: 'Can I make a LinkedIn photo from a selfie?', a: 'Yes. This prompt turns a selfie into a chest-up professional headshot with formal clothes and a soft office or studio background.' },
+    { q: 'Which outfits can I choose?', a: 'A navy blazer with a white shirt, a formal shirt, a smart kurta, a plain formal saree or a black blazer.' },
+  ],
+  'remove-people-objects-from-background': [
+    { q: 'Can AI remove people from my photo?', a: 'Yes. This prompt removes strangers, wires, litter or a vehicle and fills the space naturally, keeping you and your shadow unchanged.' },
+    { q: 'Why did it remove things I wanted to keep?', a: 'The AI sometimes cleans more than asked. Name what to keep in the prompt, for example "keep the pole and the dustbin".' },
+  ],
+  'colourise-black-and-white-photo': [
+    { q: 'Can ChatGPT colourise an old photo?', a: 'Yes. This prompt adds natural colours, Indian skin tones and period clothing colours, and keeps the original grain and framing.' },
+    { q: 'Are the colours accurate?', a: 'They are a guess, because black-and-white photos hold no colour. Add the real colours to the prompt if you know them.' },
+  ],
+  'fix-lighting-dark-underexposed-photo': [
+    { q: 'Can AI brighten a dark photo?', a: 'Yes. This prompt brightens faces, recovers shadow detail, reduces noise and fixes the colour cast, while keeping the mood.' },
+    { q: 'Why did the clothes change colour?', a: 'In a very dark photo the AI cannot see colours well and may guess. Add the real colours to the prompt, as the fix message shows.' },
+  ],
+  'open-closed-eyes-group-photo': [
+    { q: 'Can AI open closed eyes in a group photo?', a: 'Yes. This prompt opens the eyes of one person and changes nothing else. Our sample fixed two people who blinked in a family photo.' },
+    { q: 'How do I make the eyes look right?', a: 'Upload a second photo of that person with open eyes, and pick their position in the dropdown so the AI changes the right person.' },
+  ],
+  'product-photo-white-background': [
+    { q: 'Can I make product photos for Amazon or Meesho with AI?', a: 'Yes. This prompt places your product on a pure white background with a soft shadow and studio light. Check the marketplace image rules before you upload.' },
+    { q: 'Will it keep my product label?', a: 'It is told to keep shape, colour, label and text exactly. Still check small text closely, because AI can redraw letters.' },
+  ],
+  'straighten-crop-document-photo': [
+    { q: 'Can AI straighten a photo of a document?', a: 'Yes. It corrects the angle, crops to the page, removes shadows and makes the paper white, like a scan.' },
+    { q: 'Is it safe for official documents?', a: 'Check every word and number, because image AI can redraw text. For official use, a scanner app that does not redraw text is safer.' },
+  ],
+  'whatsapp-dp-circle-crop-portrait': [
+    { q: 'How do I make a WhatsApp DP from any photo?', a: 'Upload any photo with your face clear. This prompt crops to a square around your face and shoulders, blurs the background and balances the light.' },
+    { q: 'Which backgrounds can I choose?', a: 'Pastel blue, warm beige, green outdoor or dark grey studio.' },
+  ],
+  'old-wedding-photo-restore-colour': [
+    { q: 'Can AI restore and colourise an old wedding photo?', a: 'Yes. This prompt repairs cracks and stains and brings back colour in the clothes, garlands and jewellery, without changing faces.' },
+    { q: 'Will the colours match the real wedding?', a: 'For a black-and-white photo the colours are a guess. Tell the AI the real saree and garland colours if you know them.' },
+  ],
+  'remove-date-stamp-from-photo': [
+    { q: 'Can AI remove the date from an old photo?', a: 'Yes. This prompt removes the orange camera date stamp and fills the area to match, leaving the rest of the photo untouched.' },
+    { q: 'Does it work on scanned prints?', a: 'Yes. Scan or photograph the print flat with no glare, then upload it.' },
+  ],
 };
