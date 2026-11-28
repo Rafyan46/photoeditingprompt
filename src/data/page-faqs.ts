@@ -677,4 +677,68 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the dark academia prompt?', a: 'A moody portrait between tall bookshelves in an old library, holding a closed book, in deep brown and green tones.' },
     { q: 'Which outfits can I choose?', a: 'A tweed blazer and tie, a brown knit vest over a white shirt, a long dark coat and scarf, or a plaid skirt or trousers with a sweater.' },
   ],
+  'game-art-tropical-night-criminal-duo': [
+    { q: 'What is the criminal duo game art prompt?', a: 'It turns a couple into the lead duo of a crime-game poster, with neon colours, palm trees, a helicopter and a sports car.' },
+    { q: 'Can we choose a different pose?', a: 'Yes. Pick one of five poses in the dropdown, including sprinting to the car or standing back to back.' },
+  ],
+  'game-art-neon-city-cover-girl': [
+    { q: 'What is the neon city heroine prompt?', a: 'It turns you into the heroine of a crime-game cover with bold outlines, neon pink and teal colours, palm trees and a night city.' },
+    { q: 'Which outfits can I choose?', a: 'A black crop top and zip jacket, a denim jacket and cargo pants, a leather jacket over a tee, or a printed shirt knotted at the waist.' },
+  ],
+  'game-art-tropical-guard-dog-street-portrait': [
+    { q: 'What is the guard dog game art prompt?', a: 'A painterly game-art portrait at a neon petrol station at sunset, holding a big guard dog on a chain lead.' },
+    { q: 'Which dogs can I choose?', a: 'A mastiff-type dog, a large brown guard dog, a black and tan guard dog, or a big rust-coloured dog.' },
+  ],
+  'game-art-sunset-beach-hero-poster': [
+    { q: 'What is the sunset beach hero poster prompt?', a: 'It turns you into the hero of an open-world game poster, waist up, with a sunset city, palm trees and a sports car.' },
+    { q: 'Which cities can I choose?', a: 'A neon coastal city, a palm-lined seaside, a busy downtown or a tropical island.' },
+  ],
+  'game-art-neon-city-loading-screen': [
+    { q: 'What is the loading screen prompt?', a: 'A vertical game loading-screen illustration of you leaning on a car, bike, lamppost or wall on a wet neon street.' },
+    { q: 'Is it good for a phone wallpaper?', a: 'Yes. The image is vertical, so it fits a phone lock screen or an Instagram story.' },
+  ],
+  'game-art-character-card-stats': [
+    { q: 'What is the game character card prompt?', a: 'A collectible game card of you with an illustrated portrait, a glowing border and simple icon stat bars at the bottom.' },
+    { q: 'Which art styles can I choose?', a: 'Painted comic, cel-shaded, retro pixel-inspired or gritty graphic-novel, with a gold, neon blue, crimson or emerald border.' },
+  ],
+  'game-art-neon-city-cover-man': [
+    { q: 'What is the rugged hero cover prompt?', a: 'It turns you into the lead of a crime-game cover with bold outlines and neon colours, set on a beach boulevard, marina, rooftop or alley.' },
+    { q: 'Which settings can I choose?', a: 'A palm-lined beachfront boulevard, a neon-lit marina, a rooftop over the city, or a wet alley behind a diner.' },
+  ],
+  'game-art-neon-city-cover-duo': [
+    { q: 'What is the duo back to back prompt?', a: 'A crime-game cover of a couple, back to back or side by side, in neon pink and teal with a night city behind.' },
+    { q: 'Can we choose a different pose?', a: 'Yes. Pick back to back, side by side, one in front, or her holding the pistol in the dropdown.' },
+  ],
+  'game-art-tropical-ice-cream-truck-duo': [
+    { q: 'What is the ice cream truck game art prompt?', a: 'A fun couple illustration leaning out of a pastel ice cream truck at sunset, each holding a cone.' },
+    { q: 'Can I change the shop name?', a: 'Yes. Pick Sunset, Palm Bay, Neon Cone or Coastal Ice Cream, or type your own name and check the spelling in the result.' },
+  ],
+  'game-art-tropical-superbike-sunset-portrait': [
+    { q: 'What is the superbike game art prompt?', a: 'A painterly game-art portrait sitting on a sport superbike on a wet neon street at sunset.' },
+    { q: 'Which outfits can I choose?', a: 'A fitted tee and shorts, a bomber jacket and jeans, a loose shirt and cargo pants, or a tracksuit and sunglasses.' },
+  ],
+  'game-art-tropical-patrol-car-lean-portrait': [
+    { q: 'What is the patrol car game art prompt?', a: 'You lean on a patrol car with red and blue lights at sunset, arms crossed, in a painterly game-art style.' },
+    { q: 'Does the car show real police badges?', a: 'No. The prompt keeps it generic, and the fix message removes any words or badges the AI adds.' },
+  ],
+  'game-art-tropical-surfboard-beach-portrait': [
+    { q: 'What is the surfboard game art prompt?', a: 'A painterly game-art portrait on a sunny beach at sunset, holding a tall surfboard beside a lifeguard tower.' },
+    { q: 'Which outfits can I choose?', a: 'A white tee with navy board shorts, a printed shirt and shorts, a sleeveless top with swim shorts, or a light kurta-style shirt.' },
+  ],
+  'game-art-tropical-poolside-duo-drinks': [
+    { q: 'What is the poolside duo prompt?', a: 'A couple illustration sitting at the edge of a pool at sunset with cold drinks, palm trees and a hotel behind.' },
+    { q: 'Can the drinks be non-alcoholic?', a: 'Yes. Add "with mocktails" or "with coconut water" at the end of the prompt.' },
+  ],
+  'game-art-tropical-yacht-lounge-portrait': [
+    { q: 'What is the yacht lounge prompt?', a: 'A painterly game-art portrait lounging on a yacht sofa at sunset, with a city skyline and other yachts behind.' },
+    { q: 'Can I remove the champagne?', a: 'Yes. Use the fix message, or add "with a fresh juice" at the end of the prompt before you send.' },
+  ],
+  'game-art-tropical-convertible-duo-portrait': [
+    { q: 'What is the convertible duo prompt?', a: 'A couple illustration in a vintage convertible at sunset, with palm trees and the beach behind.' },
+    { q: 'Which outfits can I choose?', a: 'Matching white tees, crisp white shirts, summer jackets over tees, or printed shirts.' },
+  ],
+  'game-art-tropical-dj-booth-portrait': [
+    { q: 'What is the DJ booth game art prompt?', a: 'You play at a DJ console on a rooftop party at sunset, with headphones, a neon ring above and a crowd behind.' },
+    { q: 'Which outfits can I choose?', a: 'A bold striped tee, a plain tee and chain, a bright shirt with a wristband, or a bomber jacket over a tee.' },
+  ],
 };
