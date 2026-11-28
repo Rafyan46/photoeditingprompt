@@ -229,4 +229,100 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the mirror hug selfie prompt?', a: 'A couple mirror selfie where you stand close in a warm hug and one of you holds the phone at chest height. Our sample is in a bedroom with warm lamps and matching white tees.' },
     { q: 'Where can we take the mirror hug selfie?', a: 'Choose a cosy bedroom, a hotel room with a tall mirror, a lift with a mirrored wall, or a dressing room from the dropdown.' },
   ],
+  'new-year-friends-sparkler-group': [
+    { q: 'Is this a New Year group photo prompt for friends or family?', a: 'Both. Our sample is a family of four with sparklers on a terrace. Upload any group photo of up to five people and the prompt keeps every face.' },
+    { q: 'Can I use it for Diwali?', a: 'Yes. Remove "fireworks in the far sky" or keep it, and change the outfits to festive wear. Sparklers suit Diwali just as well.' },
+  ],
+  'new-year-beach-sunrise-first-light': [
+    { q: 'What is the first sunrise of the year prompt?', a: 'A full-length portrait on a quiet beach on New Year morning, barefoot on wet sand with the sun rising over the sea behind you.' },
+    { q: 'Does it work for boys and girls?', a: 'Yes. Pick a white linen shirt or a light blue kurta for boys, and a white dress or a pastel saree for girls.' },
+  ],
+  'new-year-party-confetti-closeup': [
+    { q: 'What is in the New Year confetti prompt?', a: 'A close-up of you laughing in a party hat, with confetti falling all around and party lights blurred behind. Choose gold, silver or multicolour confetti.' },
+    { q: 'Can I use it for a birthday party?', a: 'Yes. Change "New Year party" to "birthday party" before you copy. The confetti and party hat stay.' },
+  ],
+  'new-year-resolution-desk-flatlay-portrait': [
+    { q: 'What is the New Year goals desk prompt?', a: 'A calm portrait at a desk by a window, writing in a notebook, with coffee and a January calendar. It suits a New Year resolution post.' },
+    { q: 'Can I add my goals on the notebook?', a: 'You can add "the notebook page reads 2027 goals" at the end, but AI often misspells text, so check it before you share.' },
+  ],
+  'new-year-temple-visit-traditional': [
+    { q: 'Is this a Tamil New Year prompt?', a: 'It suits Tamil New Year, Vishu or a 1 January temple visit. You stand in a South Indian temple with a gopuram behind, hands folded, in traditional clothes.' },
+    { q: 'Which outfits can I choose?', a: 'A white veshti and shirt, a red and gold silk saree, a cream kurta or a yellow half-saree.' },
+  ],
+  '1980s-black-and-white-family-portrait': [
+    { q: 'What does the 1980s black and white family photo look like?', a: 'Elders seated on chairs in front, the others standing behind, plain curtain backdrop, simple traditional clothes, and an old print with soft fading and a scalloped white border.' },
+    { q: 'Can I keep it in colour?', a: 'This prompt is made for black and white. For an old colour photo, see the 1980s family beach outing or the 1970s family studio portrait.' },
+  ],
+  '1980s-tv-newsreader-look': [
+    { q: 'What is the 1980s newsreader prompt?', a: 'It turns your photo into a still from an 1980s Indian TV news studio: seated at a desk with a microphone, flat studio light and slightly washed-out colours.' },
+    { q: 'Is there a version for men?', a: 'Yes. Choose "a suit with a wide tie" in the outfit dropdown.' },
+  ],
+  '1980s-cricket-gully-snapshot': [
+    { q: 'What is in the 1980s gully cricket photo?', a: 'A narrow old lane with an old scooter and a hand-pulled cart, you with a wooden bat in 1980s clothes, and a faded colour print with heavy grain.' },
+    { q: 'Which outfits can I choose?', a: 'A striped polo shirt with flared trousers, a vest with rolled-up trousers, or a printed shirt with bell-bottoms.' },
+  ],
+  '1980s-beach-family-outing': [
+    { q: 'What is the 1980s family beach outing prompt?', a: 'It recreates your family photo as a 1980s snapshot on an Indian beach, with a snack cart behind, a yellowed print and an orange date stamp in the corner.' },
+    { q: 'Does it work for a couple or friends?', a: 'Yes. Upload a photo of any group. The prompt keeps everyone in the photo and only changes the clothes, place and print look.' },
+  ],
+  '1980s-vintage-motorbike-roadside': [
+    { q: 'What is the 1980s motorbike prompt?', a: 'You lean on a vintage Indian motorbike on a dusty tree-lined road with a milestone behind, in 1980s clothes, with warm faded tones and grain.' },
+    { q: 'Which outfits can I choose?', a: 'A denim jacket with bell-bottoms, a half-open printed shirt, or a leather jacket with jeans.' },
+  ],
+  'couple-traditional-temple-wedding-look': [
+    { q: 'Is this a South Indian couple wedding look prompt?', a: 'Yes. It shows a couple in a temple corridor with carved stone pillars and oil lamps, in a silk saree with jasmine and a veshti with a silk shirt.' },
+    { q: 'Which saree colours can I choose?', a: 'A red Kanchipuram silk saree, a green and gold silk saree, or a yellow silk saree, each with a matching veshti and shirt.' },
+  ],
+  'couple-bike-ride-highway-candid': [
+    { q: 'What is the couple bike ride prompt?', a: 'A couple on a motorcycle stopped on an empty hill road, both turned to the camera and laughing, with misty mountains behind and helmets resting on the mirrors.' },
+    { q: 'Can I use my own bike?', a: 'Yes. Upload a second photo of your bike and add "use the motorcycle from my second photo". Otherwise the AI draws a generic black bike.' },
+  ],
+  'couple-mirror-selfie-festive-outfits': [
+    { q: 'What is the festive couple mirror selfie prompt?', a: 'A mirror selfie at home before a function, both dressed up, one holding the phone at chest height so both faces stay visible.' },
+    { q: 'Which outfits can I choose?', a: 'A silk saree and a kurta, a lehenga and a sherwani, or matching white traditional outfits.' },
+  ],
+  'couple-bookstore-aisle-candid': [
+    { q: 'What is the couple bookstore prompt?', a: 'A couple standing close in a narrow aisle of an old bookstore, holding an open book, with tall wooden shelves and warm light.' },
+    { q: 'Can we be in a library instead?', a: 'Yes. Change "old bookstore" to "old library" before you copy. The shelves and warm light stay.' },
+  ],
+  'couple-anniversary-dinner-candlelight': [
+    { q: 'Is this an anniversary couple photo prompt?', a: 'Yes. You sit at a candlelit table for two on a terrace at night, raising your glasses in a toast, with fairy lights and city lights behind.' },
+    { q: 'Can I remove the wine glasses?', a: 'Yes. Add "with glasses of juice" or "with cups of coffee" at the end of the prompt before you send.' },
+  ],
+  'couple-hill-station-tea-garden': [
+    { q: 'Which hill station does the tea garden prompt look like?', a: 'Any misty tea estate, like Munnar, Ooty or Darjeeling. Add the place name at the end of the prompt if you want.' },
+    { q: 'Which outfits can I choose?', a: 'Light sweaters and jeans, a yellow kurti and a white shirt, or matching rain jackets.' },
+  ],
+  'couple-scooter-ride-old-city': [
+    { q: 'What is the couple scooter ride prompt?', a: 'A couple riding a scooter through a narrow old-city lane with painted doors and hanging lights, both smiling at the camera.' },
+    { q: 'Which scooter colours can I choose?', a: 'Mint green, cream or red. You can also type your own colour in the prompt before you copy.' },
+  ],
+  'couple-home-kitchen-cooking-together': [
+    { q: 'What is the couple cooking prompt?', a: 'A candid kitchen photo: one of you stirs a pan while the other tastes from a spoon, both laughing, with steam rising and daylight from a window.' },
+    { q: 'Can we cook a specific dish?', a: 'Yes. Add the dish at the end of the prompt, for example "cooking biryani" or "making dosa".' },
+  ],
+  'couple-movie-night-fairy-lights': [
+    { q: 'What is the couple movie night prompt?', a: 'A couple on floor cushions on a terrace at night, sharing a blanket and popcorn under fairy lights, with a projector glow on the wall behind.' },
+    { q: 'Which outfits can I choose?', a: 'Hoodies, cosy sweaters, or casual night-out outfits.' },
+  ],
+  'couple-forehead-touch-closeup': [
+    { q: 'What is the forehead touch couple prompt?', a: 'A close side-view portrait of a couple with foreheads touching and eyes closed, smiling gently, with a soft warm background.' },
+    { q: 'Will our faces still look like us from the side?', a: 'The prompt asks for both faces to stay recognisable in profile. If they do not, use the fix message to turn your faces slightly towards the camera.' },
+  ],
+  'couple-train-window-journey': [
+    { q: 'What is the couple train journey prompt?', a: 'A couple seated by an open Indian train window, leaning close and smiling at the camera, with green fields passing outside.' },
+    { q: 'Which outfits can I choose?', a: 'Casual travel clothes, a cotton kurti and a checked shirt, or light jackets.' },
+  ],
+  'couple-lake-boat-ride-sunset': [
+    { q: 'What is the couple boat ride prompt?', a: 'A couple sitting in a small wooden boat on a calm lake at sunset, with the sun and hills reflected in the water.' },
+    { q: 'Which outfits can I choose?', a: 'A flowing dress and a linen shirt, a pastel saree and a white kurta, or smart casual outfits.' },
+  ],
+  'couple-festive-lights-market-walk': [
+    { q: 'What is the couple festive market prompt?', a: 'A couple holding hands in a crowded market at night, with strings of lights and lanterns overhead and the crowd softly blurred.' },
+    { q: 'Is it a Diwali couple photo?', a: 'It suits Diwali, Navratri, Christmas or Eid. Add the festival at the end of the prompt, for example "Diwali market with diyas on the stalls".' },
+  ],
+  'couple-library-steps-college-look': [
+    { q: 'What is the college couple prompt?', a: 'A couple sitting on the stone steps of an old college building, sharing earphones, with backpacks beside them in afternoon sun.' },
+    { q: 'Which outfits can I choose?', a: 'Casual college clothes, denim jackets, or a kurti and a T-shirt.' },
+  ],
 };
