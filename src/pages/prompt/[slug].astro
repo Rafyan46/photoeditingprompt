@@ -8,6 +8,7 @@ import { breadcrumbs, article } from '../../lib/schema';
 import { whatItDoes, metaFor } from '../../lib/prompt-copy';
 import { GUIDE } from '../../lib/guide';
 import { PAGE_NOTES } from '../../data/page-notes';
+import { PAGE_FAQS } from '../../data/page-faqs';
 export function getStaticPaths() {
   return ALL.map((p) => ({ params: { slug: p.s }, props: { p } }));
 }
@@ -34,6 +35,7 @@ const about = whatItDoes(p);
 const shareImage = p.sample.chatgpt ?? p.sample.gemini;
 const options = Object.keys(p.v ?? {});
 const g = GUIDE[p.lock];
+const pageFaqs = PAGE_FAQS[p.s];
 const note = PAGE_NOTES[p.s]; // hand-written notes that only this page has (top pages only)
 ---
 <Base
@@ -71,6 +73,13 @@ const note = PAGE_NOTES[p.s]; // hand-written notes that only this page has (top
           <p class="msg">{note.fix.message}</p>
           <button class="btn ghost" type="button" data-copy-text={note.fix.message}>Copy this message</button>
         </div>
+      </section>
+    )}
+
+    {pageFaqs && (
+      <section class="faq">
+        <h2 class="section-title">Questions about this prompt</h2>
+        {pageFaqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
       </section>
     )}
 
