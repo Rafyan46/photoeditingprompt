@@ -973,4 +973,144 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is the film director prompt?', a: 'You sit in a director\'s chair on a busy outdoor film set at golden hour, holding a megaphone.' },
     { q: 'Which outfits can I choose?', a: 'A black cap and dark jacket, a linen shirt with sunglasses, a white kurta with a scarf, or a tee with a utility vest.' },
   ],
+  'republic-day-tricolour-flag-portrait': [
+    { q: 'Is this a Republic Day photo prompt?', a: 'Yes. You stand proudly beside the Indian flag on a pole under a blue morning sky. It also suits Independence Day.' },
+    { q: 'Will the flag be drawn correctly?', a: 'The prompt asks for the correct flag, but always check the colours and the chakra before you share.' },
+  ],
+  'republic-day-flag-hoisting-salute': [
+    { q: 'Is there a flag hoisting prompt?', a: 'Yes. You salute the flag at a school ground ceremony with marigold petals falling. It suits 26 January and 15 August.' },
+    { q: 'Which outfits can I choose?', a: 'A white kurta-pyjama, a white salwar kameez with a tricolour dupatta, or a white shirt and dark trousers.' },
+  ],
+  'republic-day-family-tricolour-outfits': [
+    { q: 'Is there a family Republic Day prompt?', a: 'Yes. Your family stands together in saffron, white and green, each holding a small paper flag.' },
+    { q: 'Does it work for Independence Day too?', a: 'Yes. The scene suits both 26 January and 15 August.' },
+  ],
+  'republic-day-india-gate-morning': [
+    { q: 'What is the national monument prompt?', a: 'You stand in front of a grand war-memorial arch on a ceremonial avenue in morning mist, with a small tricolour badge.' },
+    { q: 'Which outfits can I choose?', a: 'A white kurta with a Nehru jacket, a cream saree or a navy blazer.' },
+  ],
+  'raksha-bandhan-rakhi-photo-collage-siblings': [
+    { q: 'Is there a rakhi photo collage prompt?', a: 'Yes. One image with four frames of a brother and sister: tying the rakhi, sweets, a close-up and a portrait.' },
+    { q: 'Can I add a caption?', a: 'Yes, but add it afterwards in any photo editor. AI often misspells text.' },
+  ],
+  'raksha-bandhan-rakhi-tying': [
+    { q: 'Is there a rakhi tying prompt?', a: 'Yes. A sister ties a rakhi on her brother\'s wrist at home, with a thali, a diya and sweets beside them.' },
+    { q: 'Does it work for two sisters or cousins?', a: 'Yes. Change "brother and sister" in the prompt to who is in your photo.' },
+  ],
+  'raksha-bandhan-siblings-laughing': [
+    { q: 'What is the siblings sharing sweets prompt?', a: 'After the rakhi ceremony, one sibling feeds the other a sweet on a sofa while both laugh, with gift boxes on the table.' },
+    { q: 'Do I need a photo of both siblings?', a: 'Yes. Upload one photo with both of you, faces clear.' },
+  ],
+  'valentine-rose-bouquet-surprise': [
+    { q: 'Is this a Valentine\'s Day couple prompt?', a: 'Yes. A couple on a cafe terrace with string lights, holding a big bouquet of red roses between them.' },
+    { q: 'Which outfits can we choose?', a: 'A red dress and white shirt, a pink saree and black shirt, or smart casual date outfits.' },
+  ],
+  'valentine-proposal-on-one-knee': [
+    { q: 'Is there a proposal photo prompt?', a: 'Yes. One of you kneels with an open ring box while the other stands surprised, at a beach, garden gazebo or hilltop.' },
+    { q: 'Can the woman propose?', a: 'Yes. Use the fix message to swap roles.' },
+  ],
+  'valentine-single-self-love-portrait': [
+    { q: 'Is there a Valentine prompt for singles?', a: 'Yes. A confident self-love portrait holding a single red rose against a soft pink and red backdrop.' },
+    { q: 'Which outfits can I choose?', a: 'A red outfit, a black outfit, a white shirt or a pink saree.' },
+  ],
+  'fathers-day-father-child-terrace-chai': [
+    { q: 'Is there a Father\'s Day prompt?', a: 'Yes. A father and child sit together on a home terrace with cups of chai or coffee, sharing a laugh.' },
+    { q: 'Which drinks can I choose?', a: 'Chai, filter coffee, masala tea with biscuits or cold coffee.' },
+  ],
+  'fathers-day-father-child-golden-hour-walk': [
+    { q: 'What is the Father\'s Day walk prompt?', a: 'A father and child walking side by side at golden hour, the father\'s arm around the child\'s shoulder.' },
+    { q: 'Which places can I choose?', a: 'A tree-lined road, a beach promenade, a village path between fields or a lakeside walkway.' },
+  ],
+  'friendship-day-best-friends-cafe-bands': [
+    { q: 'Is there a Friendship Day prompt?', a: 'Yes. Two best friends at a cafe table with matching friendship bands, holding up their drinks and laughing.' },
+    { q: 'Which drinks can we choose?', a: 'Iced coffees, milkshakes, cups of chai or cold coffees with whipped cream.' },
+  ],
+  'friendship-day-best-friends-rooftop-sunset': [
+    { q: 'What is the best friends rooftop prompt?', a: 'Two best friends on a rooftop at sunset with arms around each other and friendship bands on their wrists.' },
+    { q: 'Which outfits can we choose?', a: 'Casual tees and denim, light summer shirts, colourful kurtas and jeans, or matching white outfits.' },
+  ],
+  'birthday-confetti-burst-studio': [
+    { q: 'What is the confetti burst birthday prompt?', a: 'A joyful studio birthday photo jumping with arms up as confetti bursts around you, with a small party hat.' },
+    { q: 'Which confetti colours can I choose?', a: 'Gold and silver, multi-coloured paper, pink and white, or metallic blue and gold.' },
+  ],
+  'birthday-couple-surprise-cake': [
+    { q: 'Is there a couple birthday surprise prompt?', a: 'Yes. One of you holds a cake with lit candles while the other reacts in happy surprise, in a cosy living room at night.' },
+    { q: 'Which cakes can I choose?', a: 'A heart-shaped chocolate cake, a round vanilla cake with strawberries, a mini rose cake or a pineapple cake.' },
+  ],
+  'eid-crescent-moon-night-portrait': [
+    { q: 'Is this an Eid photo prompt?', a: 'Yes. You stand on a terrace at night with a crescent moon and hanging lanterns behind you, in festive clothes.' },
+    { q: 'Which outfits can I choose?', a: 'A white kurta-pyjama, an embroidered sharara, a pastel abaya with a hijab, or a pathani suit.' },
+  ],
+  'eid-family-greeting-home': [
+    { q: 'Is there a family Eid prompt?', a: 'Yes. Your family gathers in a decorated living room on Eid morning, with sheer khurma and sweets on the table.' },
+    { q: 'Does it work for Bakrid too?', a: 'Yes. Change "Eid morning" to "Bakrid morning" in the prompt before you copy.' },
+  ],
+  'ugadi-mango-leaf-doorway': [
+    { q: 'Is this an Ugadi or Gudi Padwa prompt?', a: 'Yes. You stand at a decorated doorway with a mango-leaf toran and rangoli, holding festive offerings. It suits Ugadi, Gudi Padwa and Vishu.' },
+    { q: 'Which outfits can I choose?', a: 'A silk saree, a silk veshti and shirt, a pattu langa or half-saree, or a kurta.' },
+  ],
+  'baisakhi-wheat-field-bhangra': [
+    { q: 'Is this a Baisakhi prompt?', a: 'Yes. You strike a joyful bhangra pose in a golden wheat field under a blue sky.' },
+    { q: 'Which outfits can I choose?', a: 'A bright kurta with a lungi and turban, or a colourful Punjabi suit with a phulkari dupatta.' },
+  ],
+  'janmashtami-peacock-feather-portrait': [
+    { q: 'Is this a Janmashtami prompt?', a: 'Yes. You hold a bamboo flute with a peacock feather in your turban or hair, in front of a decorated temple.' },
+    { q: 'Does it work for kids?', a: 'Yes. Upload a clear photo of the child and pick the yellow dhoti-kurta for a little Krishna look.' },
+  ],
+  'janmashtami-dahi-handi-celebration': [
+    { q: 'Is there a dahi handi prompt?', a: 'Yes. You cheer in a street crowd under a hanging clay pot, drenched in coloured water.' },
+    { q: 'Which outfits can I choose?', a: 'A plain white t-shirt with a headband, or a plain orange t-shirt.' },
+  ],
+  'ganesh-chaturthi-home-ganpati-welcome': [
+    { q: 'Is there a Ganesh Chaturthi prompt?', a: 'Yes. You stand with folded hands beside a home Ganpati altar with flowers, modaks and lamps.' },
+    { q: 'Which outfits can I choose?', a: 'A kurta-pyjama, a nauvari or silk saree, or a simple festive kurta set.' },
+  ],
+  'ganesh-visarjan-procession-dhol': [
+    { q: 'Is there a Ganpati visarjan prompt?', a: 'Yes. You play a dhol in a visarjan procession with gulal in the air and a dancing crowd.' },
+    { q: 'Which outfits can I choose?', a: 'A white kurta with a saffron pheta, or a traditional nauvari saree with a pheta.' },
+  ],
+  'onam-pookalam-kasavu-portrait': [
+    { q: 'Is this an Onam prompt?', a: 'Yes. You sit beside a pookalam flower carpet at a Kerala home, placing a flower, in a kasavu saree or mundu.' },
+    { q: 'Which outfits can I choose?', a: 'A white and gold kasavu saree with jasmine, or a white kasavu mundu and shirt.' },
+  ],
+  'onam-sadya-family-feast': [
+    { q: 'Is there a family Onam sadya prompt?', a: 'Yes. Your family sits in a row on the floor with a sadya on banana leaves, everyone in white and gold Kerala clothes.' },
+    { q: 'Does it work for a big family?', a: 'Yes. Upload one photo where every face is clear. Very large groups work better split into two edits.' },
+  ],
+  'navratri-garba-night-twirl': [
+    { q: 'Is this a Navratri garba prompt?', a: 'Yes. You twirl at a garba night with dandiya sticks, coloured lights overhead and dancers behind.' },
+    { q: 'Which outfits can I choose?', a: 'A mirror-work chaniya choli, a colourful kediyu and turban, or a bright festive kurta.' },
+  ],
+  'durga-puja-pandal-red-white-saree': [
+    { q: 'Is this a Durga Puja prompt?', a: 'Yes. You stand in front of a lit pandal in the evening holding a clay dhunuchi lamp, in red and white.' },
+    { q: 'Which outfits can I choose?', a: 'A white saree with a red border, or a cream panjabi and dhoti.' },
+  ],
+  'guru-nanak-jayanti-gurdwara-sunrise-portrait': [
+    { q: 'Is this a Guru Nanak Jayanti prompt?', a: 'Yes. You stand with folded hands in a white marble gurdwara courtyard at sunrise on Gurpurab.' },
+    { q: 'Which outfits can I choose?', a: 'A white salwar suit with the dupatta over your head, or a white or cream kurta with an orange or saffron head cloth.' },
+  ],
+  'guru-nanak-jayanti-diyas-dusk-portrait': [
+    { q: 'Is there a Gurpurab diyas prompt?', a: 'Yes. You kneel on a marble step at dusk lighting diyas, with marigolds and a glowing gurdwara behind.' },
+    { q: 'Which outfits can I choose?', a: 'A pastel salwar suit with the dupatta over your head, or a white or cream kurta with a head cloth.' },
+  ],
+  'mothers-day-mother-child-garden-hug': [
+    { q: 'Is there a Mother\'s Day prompt?', a: 'Yes. A mother and child in a sunlit garden with flowers, arm in arm and laughing softly.' },
+    { q: 'Which outfits can we choose?', a: 'Matching pastel traditional clothes, a silk saree with a kurta set, smart casual clothes, or sarees in contrasting colours.' },
+  ],
+  'maha-shivratri-river-ghat-dawn': [
+    { q: 'Is this a Maha Shivratri prompt?', a: 'Yes. You sit on river ghat steps at dawn with folded hands and an offering of bilva leaves and flowers.' },
+    { q: 'Which outfits can I choose?', a: 'A cream kurta or a simple cotton saree.' },
+  ],
+  'holi-colour-splash-white-kurta': [
+    { q: 'Is this a Holi photo prompt?', a: 'Yes. You laugh as clouds of pink, yellow and blue gulal burst around you, in a white outfit streaked with colour.' },
+    { q: 'Which outfits can I choose?', a: 'A white kurta, a white salwar kameez or a white t-shirt.' },
+  ],
+  'karwa-chauth-bridal-red-portrait': [
+    { q: 'Is this a Karwa Chauth prompt?', a: 'Yes. You hold a decorated puja thali with a lit diya under the full moon, with bangles and a bindi.' },
+    { q: 'Which outfits can I choose?', a: 'A red and gold saree, a maroon lehenga or a pink silk saree.' },
+  ],
+  'diwali-diya-rangoli-portrait': [
+    { q: 'Is this a Diwali photo prompt?', a: 'Yes. You kneel beside a rangoli placing a lit diya, with rows of diyas and fairy lights behind.' },
+    { q: 'Which outfits can I choose?', a: 'A silk saree, a kurta with a Nehru jacket, an anarkali, or a silk veshti and shirt.' },
+  ],
 };
