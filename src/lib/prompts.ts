@@ -225,3 +225,11 @@ export function metaDesc(text: string, max = 150) {
   const cut = text.slice(0, max);
   return cut.slice(0, cut.lastIndexOf(' ')) + '…';
 }
+
+// Full prompt skeletons for the free prompt generator page: same identity lock, face rules, finish and avoid
+// blocks as every prompt on the site, with {{SCENE}} where the generator puts the visitor's choices.
+export const GENERATOR_TEMPLATES: Record<'single' | 'couple' | 'family', string> = {
+  single: build('single', '{{SCENE}}'),
+  couple: build('couple', '{{SCENE}}'),
+  family: build('family', '{{SCENE}}'),
+};

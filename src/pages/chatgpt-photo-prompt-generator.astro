@@ -1,0 +1,173 @@
+---
+import Base from '../layouts/Base.astro';
+import { GENERATOR_TEMPLATES, PAGES, colUrl, cName } from '../lib/prompts';
+import { SITE_UPDATED } from '../data/site';
+import { breadcrumbs, faqPage } from '../lib/schema';
+
+const links = ['girls', 'boys', 'couple', 'family', 'cinematic', 'birthday', 'eighties', 'aesthetic']
+  .map((id) => PAGES.find((c) => c.id === id)).filter(Boolean) as typeof PAGES;
+
+const faqs = [
+  { q: 'What is the ChatGPT photo prompt generator?', a: 'A free tool that builds a long, detailed photo editing prompt from your choices: who is in the photo, the outfit, the place, the light and the mood. You copy the result and paste it into ChatGPT or Gemini with your own photo.' },
+  { q: 'Is it really free? Does it use AI or an account?', a: 'It is free, needs no login and uses no AI service. It runs in your browser and fills your choices into the same prompt structure as the prompts on this site, so nothing you type is sent anywhere.' },
+  { q: 'Will the edited photo still look like me?', a: 'Every generated prompt starts with the same face-lock rules as our other prompts: it tells the AI to keep your face, skin tone and features. Results can still vary, so upload a sharp, front-facing photo and run the prompt again if the face drifts.' },
+  { q: 'How do I use the generated prompt in ChatGPT or Gemini?', a: 'Tap Copy prompt, open ChatGPT or Gemini, upload one clear photo, paste the prompt and send. Our sample images are made in ChatGPT, so results in Gemini can vary a little.' },
+  { q: 'Can I make a prompt for a couple or a family photo?', a: 'Yes. Choose Couple or Family or group first. The prompt then locks every face separately and tells the AI to keep the same number of people.' },
+  { q: 'Why use this instead of a ready-made prompt?', a: 'Ready-made prompts on this site come with before and after examples, so start there if one fits. Use the generator when you want your own outfit, place or mood.' },
+];
+---
+<Base
+  title="ChatGPT Photo Prompt Generator: Free, No Login (2027)"
+  desc="Free ChatGPT photo prompt generator: pick the outfit, place and light, copy the prompt, and paste it into ChatGPT or Gemini. Keeps your real face."
+  schema={[breadcrumbs([{ name: 'Home', url: '/' }, { name: 'Photo prompt generator', url: '/chatgpt-photo-prompt-generator/' }]), faqPage({ faqs } as any)]}
+>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › Photo prompt generator</nav>
+    <header style="padding:28px 0 20px">
+      <p class="eyebrow">Free · no login · runs in your browser · updated {SITE_UPDATED}</p>
+      <h1 class="page-title" style="font-size:clamp(28px,4.4vw,44px);margin-top:8px">ChatGPT Photo Prompt Generator</h1>
+      <p class="lead" style="margin-left:0">Choose the outfit, place, light and mood, and get a long, detailed photo editing prompt that keeps your real face. Copy it, then paste it into ChatGPT or Gemini with your own photo.</p>
+    </header>
+
+    <section class="gen" aria-label="Prompt generator">
+      <div class="gen-grid">
+        <label>Who is in the photo?
+          <select id="g-who">
+            <option value="single">Just me</option>
+            <option value="couple">Couple (two of us)</option>
+            <option value="family">Family or group</option>
+          </select>
+        </label>
+        <label>Outfit
+          <select id="g-outfit"></select>
+        </label>
+        <label>Place
+          <select id="g-place">
+            <option>a rooftop at sunset with a hazy city skyline</option>
+            <option>a rainy city street at night with wet road reflections</option>
+            <option>a palace corridor with carved pillars</option>
+            <option>a green park in soft daylight</option>
+            <option>a beach at golden hour</option>
+            <option>a cafe with warm lights and wooden tables</option>
+            <option>a flower field with soft hills behind</option>
+            <option>a misty forest path with sun rays through the trees</option>
+            <option>a studio with a plain, softly lit backdrop</option>
+            <option>a temple courtyard with rows of small oil lamps</option>
+          </select>
+        </label>
+        <label>Light
+          <select id="g-light">
+            <option>golden hour</option>
+            <option>blue hour just after sunset</option>
+            <option>soft morning light</option>
+            <option>night with warm lights</option>
+            <option>soft overcast daylight</option>
+            <option>candlelight</option>
+          </select>
+        </label>
+        <label>Mood and colour
+          <select id="g-mood">
+            <option>warm and cinematic</option>
+            <option>teal and orange film look</option>
+            <option>soft pastel and aesthetic</option>
+            <option>black and white with strong contrast</option>
+            <option>moody, dark and high contrast</option>
+            <option>bright, clean and natural</option>
+          </select>
+        </label>
+        <label>Framing
+          <select id="g-frame">
+            <option>a half-body portrait</option>
+            <option>a full-body standing photo</option>
+            <option>a close-up portrait</option>
+            <option>a three-quarter shot from the knees up</option>
+            <option>a wide shot with the place clearly visible</option>
+          </select>
+        </label>
+        <label>Pose
+          <select id="g-pose"></select>
+        </label>
+        <label class="gen-wide">Extra details (optional)
+          <input id="g-extra" type="text" maxlength="200" placeholder="for example: a small birthday cake in front of me" />
+        </label>
+      </div>
+      <p style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0">
+        <button class="btn" type="button" id="g-copy">Copy prompt</button>
+        <a class="btn ghost" id="g-chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener nofollow">Open ChatGPT ↗</a>
+        <a class="btn ghost" id="g-gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener nofollow">Open Gemini ↗</a>
+      </p>
+      <label class="gen-out-label" for="g-out">Your prompt (you can edit it before you copy)</label>
+      <textarea id="g-out" rows="14" spellcheck="false"></textarea>
+    </section>
+
+    <section class="faq" style="margin-top:28px">
+      <h2 class="section-title">How to use it</h2>
+      <ol style="line-height:1.8;padding-left:20px;margin:0 0 8px">
+        <li>Pick your choices above. The prompt updates as you change them.</li>
+        <li>Tap <strong>Copy prompt</strong>. Open ChatGPT or Gemini.</li>
+        <li>Upload one clear, front-facing photo of yourself, paste the prompt and send.</li>
+        <li>Not quite right? Run it again, or change one choice and try again.</li>
+      </ol>
+      <p class="muted">The generator is free and uses no AI service. It builds the prompt in your browser from a fixed structure: face lock, your scene, camera and light, finish, and what to avoid. Our sample images are made in ChatGPT, so results in Gemini can vary.</p>
+    </section>
+
+    <h2 class="section-title">Or start from a ready-made prompt</h2>
+    <p style="display:flex;gap:10px;flex-wrap:wrap">
+      {links.map((c) => <a class="btn ghost" href={colUrl(c)}>{c.emoji} {cName(c)} ›</a>)}
+      <a class="btn ghost" href="/gemini-photo-editing-prompts/">Gemini prompts ›</a>
+      <a class="btn ghost" href="/trending/">🔥 Trending ›</a>
+    </p>
+
+    <section class="faq">
+      <h2 class="section-title">Questions about the generator</h2>
+      {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+    </section>
+  </div>
+
+  <style>
+    .gen { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+    .gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .gen label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--text); }
+    .gen-wide { grid-column: 1 / -1; }
+    .gen select, .gen input, .gen textarea { font: inherit; font-weight: 400; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; box-sizing: border-box; }
+    .gen textarea { font-size: 13px; line-height: 1.55; resize: vertical; }
+    .gen-out-label { margin-top: 4px; }
+  </style>
+  <script is:inline define:vars={{ TEMPLATES: GENERATOR_TEMPLATES }}>
+    (function () {
+      var OUTFITS = {
+        single: ['my own outfit, unchanged', 'a plain white shirt and blue jeans', 'a black blazer over a white shirt', 'a cream kurta', 'a silk saree with a gold border', 'a lehenga with a light dupatta', 'a black dress', 'a leather jacket over a plain t-shirt'],
+        couple: ['our own outfits, unchanged', 'matching all-black outfits', 'a cream kurta and a red silk saree', 'a white shirt and jeans, and a floral dress', 'matching white outfits', 'formal dark suits and a long dress'],
+        family: ['our own outfits, unchanged', 'matching cream and white festive outfits', 'traditional silk sarees and kurtas', 'smart casual outfits in matching colours', 'bright festive outfits in different colours']
+      };
+      var POSES = {
+        single: ['relaxed and natural, looking at the camera', 'one hand in a pocket, looking at the camera', 'leaning on a railing or wall, looking at the camera', 'walking towards the camera', 'looking slightly away with a soft smile', 'seated and relaxed, looking at the camera'],
+        couple: ['standing close with an arm around each other', 'holding hands, both looking at the camera', 'facing each other and smiling, then turning to the camera', 'walking together towards the camera', 'sitting close together, both looking at the camera'],
+        family: ['standing close together in a row, all looking at the camera', 'seated around a table, all looking at the camera', 'standing in two rows with the elders seated in front', 'a natural group hug, all looking at the camera']
+      };
+      var WHO = { single: 'me', couple: 'the two of us', family: 'all of us' };
+      var $ = function (id) { return document.getElementById(id); };
+      function fill(sel, list) { sel.innerHTML = ''; list.forEach(function (t) { var o = document.createElement('option'); o.textContent = t; sel.appendChild(o); }); }
+      function build() {
+        var who = $('g-who').value;
+        var extra = $('g-extra').value.trim();
+        var scene = $('g-frame').value.replace(/^./, function (c) { return c.toUpperCase(); }) + ' of ' + WHO[who] + ', wearing ' + $('g-outfit').value + ', ' + $('g-pose').value + '. Location: ' + $('g-place').value + '. Light: ' + $('g-light').value + '. Colour and mood: ' + $('g-mood').value + '.' + (extra ? ' Extra details: ' + extra + '.' : '');
+        $('g-out').value = TEMPLATES[who].replace('{{SCENE}}', scene);
+      }
+      function setWho() { fill($('g-outfit'), OUTFITS[$('g-who').value]); fill($('g-pose'), POSES[$('g-who').value]); build(); }
+      $('g-who').addEventListener('change', setWho);
+      ['g-outfit', 'g-place', 'g-light', 'g-mood', 'g-frame', 'g-pose'].forEach(function (id) { $(id).addEventListener('change', build); });
+      $('g-extra').addEventListener('input', build);
+      $('g-copy').addEventListener('click', function () {
+        var btn = this, text = $('g-out').value;
+        var done = function () { var t = btn.textContent; btn.textContent = 'Copied'; btn.classList.add('done'); setTimeout(function () { btn.textContent = t; btn.classList.remove('done'); }, 1600); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { $('g-out').select(); document.execCommand('copy'); done(); });
+        else { $('g-out').select(); document.execCommand('copy'); done(); }
+      });
+      ['g-chatgpt', 'g-gemini'].forEach(function (id) {
+        $(id).addEventListener('click', function () { try { navigator.clipboard.writeText($('g-out').value); } catch (e) {} });
+      });
+      setWho();
+    })();
+  </script>
+</Base>
