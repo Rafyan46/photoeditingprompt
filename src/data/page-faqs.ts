@@ -157,4 +157,76 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What is in the Chhath Puja scene?', a: 'A yellow saree, a bamboo basket with fruit, a coconut and a lit lamp, standing in a river at sunrise with other people bathing in the distance.' },
     { q: 'Can I change the saree colour?', a: 'Yes. Edit the colour in the prompt and keep the river and sunrise.' },
   ],
+  'family-portrait-living-room-studio-look': [
+    { q: 'What does the family studio portrait look like?', a: 'A plain studio backdrop, everyone close together and smiling at the camera, with soft even light. Our sample is a couple in matching cream clothes on a warm beige background.' },
+    { q: 'Does it work for just two or three people?', a: 'Yes. Our sample was made from a photo of a couple. It works the same for a family of 3, 4 or more, as long as every face is clear in your photo.' },
+  ],
+  'family-grandparents-generations-portrait': [
+    { q: 'Who sits where in the three generations portrait?', a: 'The eldest sit in the centre of the sofa, with the others beside them or standing behind. In our sample the grandmother sits in the middle, the parents sit on either side, and two young adults stand behind.' },
+    { q: 'Can I use it for a grandparents anniversary?', a: 'Yes. Add the occasion at the end of the prompt, for example "for my grandparents 50th anniversary, with a small cake on the table". Keep the identity lock line unchanged.' },
+  ],
+  'family-beach-sunset-walk-group': [
+    { q: 'Does the beach walk prompt work for a couple?', a: 'Yes. Our sample is a couple walking hand in hand at sunset. For a bigger family, upload one photo with everyone and the prompt keeps all of you in the walk.' },
+    { q: 'What do people wear in the beach photo?', a: 'Light cotton in white and beige by default. Our sample shows a cream saree, and a white shirt with a mundu. You can switch to your own clothes or casual summer clothes.' },
+  ],
+  'family-diwali-diya-courtyard-group': [
+    { q: 'Is this a Diwali family photo prompt?', a: 'Yes. It places your family on a courtyard floor with a flower rangoli, lit diyas, marigolds and fairy lights. It also suits Karthigai Deepam or a housewarming.' },
+    { q: 'Can we stand instead of sitting?', a: 'Yes. Change "sitting together on a decorated courtyard floor" to "standing together in a decorated courtyard" before you copy. The diyas and rangoli stay.' },
+  ],
+  'family-hill-station-road-trip-group': [
+    { q: 'What does the hill station scene look like?', a: 'A misty roadside viewpoint with green, cloud-covered hills and a parked car on one side. Add a place name, such as Munnar or Ooty, at the end of the prompt if you want.' },
+    { q: 'Can I show our own car?', a: 'Yes. Upload a second photo of your car and add "use the car from my second photo". Otherwise the AI draws a generic SUV, as in our sample.' },
+  ],
+  'family-wedding-guest-group-photo': [
+    { q: 'What do we wear in the wedding guest photo?', a: 'Silk sarees and sherwanis by default. Our sample has purple, maroon and green silk sarees, a cream sherwani-style kurta, and a maroon kurta with a white dhoti.' },
+    { q: 'Can I use it for a reception or engagement?', a: 'Yes. Change "floral mandap entrance" to "reception stage" or "engagement stage" in the prompt and keep the rest.' },
+  ],
+  'group-friends-rooftop-golden-hour': [
+    { q: 'Is this a friends group photo prompt?', a: 'Yes, for two friends or a whole group. Our sample shows two friends on a rooftop at sunset, with string lights and the city behind.' },
+    { q: 'Can I make it a night photo?', a: 'Yes. Replace "golden hour" with "night" in the prompt for a night skyline with the string lights glowing.' },
+  ],
+  'group-college-farewell-photo': [
+    { q: 'Is this a college farewell photo prompt?', a: 'Yes. It turns your batch photo into a farewell picture on a campus lawn, with an old college building and trees behind.' },
+    { q: 'Can I add our college name or year?', a: 'You can add "a small banner reading Farewell 2027" at the end, but AI often misspells text, so check the letters before you share it.' },
+  ],
+  'group-office-team-outing-photo': [
+    { q: 'Can I use this for a company team photo?', a: 'Yes. Choose office lobby or cafe terrace for a work photo, with smart casual clothes. Upload one photo where every colleague\'s face is clear.' },
+    { q: 'Can we wear our company T-shirts?', a: 'Yes. Pick matching team T-shirts and add your colour, for example "matching navy team T-shirts". Logos often come out wrong, so leave them out or check them.' },
+  ],
+  'family-vintage-studio-1970s-portrait': [
+    { q: 'What makes this look like a 1970s family photo?', a: 'A painted studio backdrop, a potted plant, stiff poses in a row, clothes from that time such as printed sarees, wide trousers and collared shirts, and a faded, yellowed print with worn edges.' },
+    { q: 'Is this the same as the 1980s prompts?', a: 'No. It is a decade earlier and made for a whole family in a studio. For a single-person 80s look, see the 1980s photo prompts.' },
+  ],
+  'family-festival-selfie-group-frame': [
+    { q: 'Which festivals does this group selfie suit?', a: 'Diwali, Onam, Pongal, Eid, Christmas or a family wedding. Add the festival at the end of the prompt, for example "for Onam, with a pookalam and flowers behind us".' },
+    { q: 'Who holds the phone in the selfie?', a: 'The AI picks one person, usually at the edge. In our sample the young man on the left holds it. Add "the person on the left holds the phone" to choose.' },
+  ],
+  'midnight-mass-church-candle-portrait': [
+    { q: 'What is in the midnight mass scene?', a: 'A white church outlined with string lights and a cross on top, a paper star lantern in a tree, and you holding a lit candle in both hands on Christmas Eve.' },
+    { q: 'Is this a Christmas prompt for boys or girls?', a: 'Both. Pick a white kurta or a white shirt for boys, and a cream saree or a white dress for girls.' },
+  ],
+  'family-christmas-cake-cutting': [
+    { q: 'Is this a family Christmas photo prompt?', a: 'Yes. Your whole family gathers around a dining table to cut a plum cake, with a decorated Christmas tree and candles behind. Our sample is a family of five in red and white.' },
+    { q: 'Can I use it for a birthday cake instead?', a: 'Yes. Change "plum cake" to "birthday cake" and remove "small decorated tree" before you copy. Keep the identity lock line unchanged.' },
+  ],
+  'christmas-gift-wrapping-floor-candid': [
+    { q: 'What is in the gift wrapping scene?', a: 'You sit cross-legged by a lit Christmas tree, tying a red ribbon on a gift, with wrapping paper, small boxes, a floor lamp and fairy lights around.' },
+    { q: 'Can boys use this prompt?', a: 'Yes. The scene suits anyone. Pick the cream cardigan and jeans option, or edit the outfit in the prompt before you copy.' },
+  ],
+  'christmas-bike-string-lights-portrait': [
+    { q: 'What bike is in the Christmas bike photo?', a: 'The prompt asks for a parked motorcycle, so the AI picks one. Our sample shows a black classic-style bike. Name your own model in the prompt to change it.' },
+    { q: 'Does it work for girls too?', a: 'Yes. Change the outfit to one you like, for example "a red sweater dress", and keep the street, the lights and the pose.' },
+  ],
+  'passport-size-photo-white-background': [
+    { q: 'Can I use this AI passport photo for a real passport?', a: 'Check the official rules first. Many passport offices do not accept edited photos, and many ask you to remove glasses. Use this for forms that accept a digital photo you make yourself.' },
+    { q: 'Which background colour should I choose?', a: 'White is the most common. Light blue and light grey are there for forms that ask for them.' },
+  ],
+  'couple-black-and-white-studio-portrait': [
+    { q: 'What pose does the black and white couple prompt use?', a: 'One stands behind the other with arms around, both looking at the camera with calm smiles. In our sample the man stands behind the woman.' },
+    { q: 'Can I keep my colour photo instead?', a: 'This prompt is made for black and white. For colour, remove "black-and-white" from the first line before you copy, and keep the rest.' },
+  ],
+  'viral-hug-pose-mirror-selfie-couple': [
+    { q: 'What is the mirror hug selfie prompt?', a: 'A couple mirror selfie where you stand close in a warm hug and one of you holds the phone at chest height. Our sample is in a bedroom with warm lamps and matching white tees.' },
+    { q: 'Where can we take the mirror hug selfie?', a: 'Choose a cosy bedroom, a hotel room with a tall mirror, a lift with a mirrored wall, or a dressing room from the dropdown.' },
+  ],
 };
