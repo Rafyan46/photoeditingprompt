@@ -21,7 +21,7 @@ const sameColl = [...others.filter(hasImg), ...others.filter((o) => !hasImg(o))]
 // same kind of page (festival or not) and same audience first, so there are always 3 or 4 related prompts.
 const elsewhere = ALL.filter((o) => o.c !== p.c && o.collection.festival === c.festival)
   .sort((x, y) => Number(y.a === p.a) - Number(x.a === p.a) || Number(hasImg(y)) - Number(hasImg(x)));
-const related = [...sameColl, ...elsewhere].slice(0, 4);
+const related = [...sameColl, ...elsewhere].slice(0, 6);
 // Two prompts share a name (in different collections), so add the collection to keep every title unique.
 const sameName = ALL.filter((o) => o.t === p.t).length > 1;
 const base = sameName ? `${p.t} (${c.name})` : p.t;

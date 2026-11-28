@@ -203,4 +203,209 @@ export const PAGE_NOTES: Record<string, PageNote> = {
     note: 'AI tools sometimes get numbers wrong. Check that the balloons read 2027 before you post.',
     fix: { problem: 'Wrong number on the balloons?', message: 'Fix the balloons so they spell 2027 exactly once, in this order: 2, 0, 2, 7. Change nothing else.' },
   },
+  // ---------------- Added 29 Nov 2026: sample results described from the images themselves ----------------
+  'birthday-diya-flowers-saree-girl': {
+    look: 'A woman in a red silk saree with a gold border sits on the floor of a traditional house, chin on her hand, with a small cake, lit brass lamps and marigolds in front of her and a jasmine garland in her hair.',
+    photo: 'A clear front-facing photo with your hair visible, because the scene adds flowers in the hair. A smiling or soft-smile photo suits the calm pose.',
+    fix: { problem: 'Candles or lamps look fake or too bright?', message: 'Keep the same picture, but make the candle and lamp light softer and warmer, with a gentle glow on my face. Do not change my face.' },
+  },
+  'birthday-kid-boy-safari-party': {
+    look: 'A smiling boy in a khaki safari shirt and hat sits at a wooden table with a small cake and candles, with jungle leaves, soft toys of a giraffe, lion and elephant, and green and orange balloons around him.',
+    photo: 'A bright, clear photo of the child looking at the camera. Avoid hats or hands that cover the face, so the AI can copy it properly.',
+    note: 'Use this for your own child only, with a photo you have the right to use.',
+    fix: { problem: 'The face looks older or different?', message: 'Keep the party scene, but make the face match my uploaded photo exactly, including the age, cheeks and hairline. Same smile.' },
+  },
+  'viral-heavenly-light-rays-clouds-portrait': {
+    look: 'A man in a white shirt and sunglasses kneels on a bed of clouds with his arms spread wide, with golden sun rays breaking through orange clouds behind his head.',
+    photo: 'A photo where your arms and upper body are visible, because the pose is full-body with open arms. Even light on the face works best.',
+    fix: { problem: 'Clouds look flat or the light is too strong?', message: 'Keep the same pose, but make the clouds softer and layered, and lower the sun glow so my face stays clearly visible and natural.' },
+  },
+  'collage-torn-paper-scrapbook': {
+    look: 'A scrapbook page with torn-edge paper, tape, dried flowers and small doodles, holding four photos of the same man: two portraits, one standing full-length and one close-up of the eyes.',
+    photo: 'One clear front-facing photo is enough, because the prompt builds the four shots from it. A second photo of you standing full-length helps the standing frame.',
+    fix: { problem: 'The four photos look too similar?', message: 'Keep the scrapbook layout, but give each of the four photos a different pose, outfit colour and background. Same face in all four.' },
+  },
+  'movies-romantic-hero-hill-station': {
+    look: 'A man with curly hair in a cream knit sweater and a brown checked scarf blowing in the wind, standing in a flower meadow with misty green hills behind him, with sunglasses pushed up on his head.',
+    photo: 'A half-body photo in daylight. Photos with the head slightly tilted look natural for the hero-shot pose.',
+    fix: { problem: 'Too much like a filter, not a movie still?', message: 'Keep the scene, but make it look like a real film still: natural skin texture, soft cloudy light, and slight film grain. Same face.' },
+  },
+  'birthday-cake-cutting-rooftop-boy': {
+    look: 'A man in a printed shirt and sunglasses cuts a chocolate cake on a rooftop at dusk, with string lights overhead, a city skyline in the background and a vase of white flowers beside the cake.',
+    photo: 'A half-body photo facing the camera, ideally with your hands visible, because the scene shows you cutting the cake.',
+    fix: { problem: 'Hands or the knife look wrong?', message: 'Keep everything the same, but fix my hands: five natural fingers, holding the knife correctly and cutting the cake. Do not change my face.' },
+  },
+  'cinematic-neon-alley-night-portrait': {
+    look: 'A woman in a black bomber jacket and white top stands in a narrow wet alley at night, lit from the left by pink and blue neon and from the right by a warm lamp, with steam in the background.',
+    photo: 'A clear front-facing photo with even light on the face. The neon colours come from the prompt, so you do not need a coloured photo.',
+    fix: { problem: 'Neon colours wash out the face?', message: 'Keep the neon alley, but keep my skin tone natural and my face clearly lit, with the pink and blue only as rim light on my hair and jacket.' },
+  },
+  'cinematic-rooftop-teal-orange-skyline-boy': {
+    look: 'A man in a black shirt and sunglasses leans on a rooftop railing at sunset, with an orange sun and teal sky, a hazy city skyline and a few birds in the distance.',
+    photo: 'A half-body photo, standing, so the lean on the railing looks natural. Photos taken in daylight match the sunset colours.',
+    fix: { problem: 'Teal and orange look too strong?', message: 'Keep the sunset skyline, but reduce the teal and orange grading by about a third so my skin tone looks natural. Same face.' },
+  },
+  'cinematic-candlelit-period-drama-girl': {
+    look: 'A woman in a deep red and gold silk saree with a gold necklace sits in an old carved chair beside a curtained window, with a candelabra lit behind her and warm shadows across the room.',
+    photo: 'A clear front-facing photo with your shoulders visible, because the necklace and saree frame the face.',
+    fix: { problem: 'The saree or jewellery looks messy?', message: 'Keep the scene and light, but make the saree drape and gold necklace neat and realistic. Do not change my face or hair.' },
+  },
+  'cinematic-black-white-film-noir-portrait': {
+    look: 'A black and white portrait of a man in a dark jacket and open white shirt, resting his chin on his hand, with window-blind shadows across his face and wall, a thread of smoke and a table in the foreground.',
+    photo: 'A front-facing photo with some contrast in the light. Because the face is half in shadow, your face should be clearly visible in the original.',
+    fix: { problem: 'Face is too dark in the shadow?', message: 'Keep the black and white film noir look, but let a bit more light fall on the eye in shadow, so my face stays recognisable. Same grain.' },
+  },
+  'cinematic-foggy-forest-film-still': {
+    look: 'A woman in an olive jacket and dark trousers walks towards the camera along a forest path, with morning fog, sun rays through the trees and wet green plants at the edges.',
+    photo: 'A full-body or three-quarter photo, because she walks on a path. A photo of you standing straight gives the best walking pose.',
+    fix: { problem: 'Face is too small to recognise?', message: 'Keep the forest path, but frame me closer, from the knees up, so my face is larger and clearly visible. Same fog and light.' },
+  },
+  'birthday-sparkler-night-boy': {
+    look: 'A man in a black shirt and sunglasses holds a lit sparkler in each hand on a rooftop at night, with string lights and the city glowing behind him.',
+    photo: 'A half-body photo facing the camera, ideally with both hands visible, because he holds a sparkler in each hand.',
+    fix: { problem: 'The sparklers look fake?', message: 'Keep the pose, but make the sparklers look real: bright white-gold sparks with a soft glow on my hands and face. Same face.' },
+  },
+  'birthday-pastel-balloon-arch-girl': {
+    look: 'A woman in a pink floral midi dress and sandals holds a bunch of balloons in front of a pink, cream and gold balloon arch, in a bright room with a white window and confetti on the wooden floor.',
+    photo: 'A full-body photo, standing, because the whole dress and the arch show. A bright photo with a smile works best.',
+    fix: { problem: 'Balloons look uneven or unreal?', message: 'Keep the scene, but make the balloon arch neat and realistic, with balloons of different sizes in pink, cream and gold. Do not change my face or dress.' },
+  },
+  'cinematic-double-exposure-forest-portrait': {
+    look: 'A double-exposure portrait: a man in sunglasses seen in profile, with a misty pine forest filling his hair, neck and shirt, on a soft peach background.',
+    photo: 'A side-profile or three-quarter photo gives the cleanest double exposure. A plain, light background in your photo helps.',
+    fix: { problem: 'Forest covers too much of the face?', message: 'Keep the double exposure, but keep my face clear and unblended, with the forest only in my hair, neck and shirt. Same soft peach background.' },
+  },
+  'holi-couple-gulal-moment': {
+    look: 'A man smears pink gulal on a smiling woman\'s cheek while she holds a plate of pink and yellow colour powder, with clouds of pink powder in the air and colour splashed over their white clothes.',
+    photo: 'One clear photo with both faces visible and close together, and both people smiling.',
+    fix: { problem: 'Colour covers the faces too much?', message: 'Keep the Holi scene, but keep both faces clean enough to recognise, with colour only on the cheeks and clothes. Same smiles.' },
+  },
+  'birthday-family-cake-table-celebration': {
+    look: 'Five family members of different ages sit and stand behind a table with a white cake with candles and fruit, in a warm living room with fairy lights and balloons, the birthday girl in the centre.',
+    photo: 'A group photo where every face is clearly visible. If you only have separate photos, run the scene once and ask for each person to be added in the same chat.',
+    note: 'More people means more chances for a face to drift, so check each face against your original.',
+    fix: { problem: 'One person\'s face changed?', message: 'Keep the scene, but fix the person on the left: their face must match my uploaded photo exactly. Do not change anyone else.' },
+  },
+  'cinematic-rain-noir-street-boy': {
+    look: 'A man in a long black coat, black shirt and sunglasses stands on a rainy city street at night, with rain streaks, wet road reflections and blurred orange and teal shop lights behind him.',
+    photo: 'A half-body or full-body photo, standing straight. The rain and reflections come from the prompt.',
+    fix: { problem: 'Rain hides the face?', message: 'Keep the rainy night street, but keep my face dry and clearly lit, with the rain only around and behind me. Same face.' },
+  },
+  'girl-monsoon-balcony-chai': {
+    look: 'A woman in a floral cream saree with a maroon blouse leans on a balcony railing holding a cup of chai, looking away with a smile, with heavy rain and green trees behind her.',
+    photo: 'A half-body photo in soft daylight. A photo where you look slightly to the side matches the pose.',
+    fix: { problem: 'Rain looks fake?', message: 'Keep the balcony, but make the rain look natural: fine streaks in the background and a few drops on the railing. Do not change my face or saree.' },
+  },
+  'birthday-candle-glow-portrait-girl': {
+    look: 'A close portrait of a woman with her eyes closed and hands together, making a wish in front of a cake with lit candles and strawberries, with warm candle light on her face and soft lights in a dark background.',
+    photo: 'A close-up photo of your face, eyes open. The closed eyes come from the prompt, so the AI needs your open-eye photo to copy your face properly.',
+    fix: { problem: 'Candle light looks too orange on the skin?', message: 'Keep the candle glow, but keep my real skin tone natural, with only a soft warm light on my face. Same wish pose.' },
+  },
+  'birthday-kid-girl-princess-balloons': {
+    look: 'A smiling girl in a pink tulle party dress and a small silver tiara sits on a cream rug behind a pink and white cake with candles, with pink and white balloons and petals around her.',
+    photo: 'A bright, clear photo of the child looking at the camera, without a hat or hair across the face.',
+    note: 'Use this for your own child only, with a photo you have the right to use.',
+    fix: { problem: 'The face looks older or different?', message: 'Keep the party scene, but make the face match my uploaded photo exactly, including the age and hairline. Same smile.' },
+  },
+  'valentine-rain-dance-street': {
+    look: 'A couple dances in the rain on a night street: he holds her hand up as she spins in a flowing red dress, under a warm street lamp with heavy rain and wet road reflections.',
+    photo: 'One clear photo with both faces visible. A full-body photo helps the dress and the spin look right.',
+    fix: { problem: 'The two faces look alike?', message: 'Keep the rain dance, but make each face match its own person in my photo. The man and the woman must look different from each other.' },
+  },
+  'supercar-power-couple-showroom-pose': {
+    look: 'A couple in all-black outfits poses at night on an empty road beside a black car, he leans on the bonnet with his arm around her, with street lights in the background.',
+    photo: 'A full-body photo of both of you standing, because the pose uses the full height of both people.',
+    fix: { problem: 'Heights or car look wrong?', message: 'Keep the pose, but keep our real height difference, and make the car a realistic black luxury car with correct headlights. Do not change our faces.' },
+  },
+  'groom-sherwani-safa-entrance': {
+    look: 'A man in a cream embroidered sherwani with a maroon turban and feather stands with his hands clasped in front of a doorway covered in jasmine garlands and marigolds.',
+    photo: 'A front-facing, half- or full-body photo with your head uncovered, so the turban fits properly.',
+    fix: { problem: 'Turban sits oddly or hides the forehead?', message: 'Keep the sherwani and doorway, but tie the maroon turban neatly and straight, with my forehead and ears visible. Do not change my face.' },
+  },
+  'car-poses-driver-seat-window-portrait': {
+    look: 'A man in sunglasses and a black t-shirt rests his arm on the open window of a black SUV, looking at the camera, with trees reflected in the glass and wing mirror.',
+    photo: 'A half-body photo facing the camera with one arm visible, because his arm rests on the window.',
+    fix: { problem: 'Arm or window looks unnatural?', message: 'Keep the car and pose, but fix my arm so it rests naturally on the window edge, with a correct hand and sleeve. Do not change my face.' },
+  },
+  'remove-glare-from-glasses': {
+    look: 'A smiling bearded man in dark-framed glasses and a black polo, against a plain light wall, with clear eyes behind the lenses and no white light spots on the glass.',
+    photo: 'The photo that has the glare, with your face clearly visible. The prompt only works on the glasses, so use the original photo, not a filtered one.',
+    fix: { problem: 'Glare is still visible, or the eyes changed?', message: 'Remove the remaining glare and reflections from my glasses, and keep my eyes exactly as in my photo. Do not change anything else.' },
+  },
+  'independence-day-tricolour-face-paint': {
+    look: 'A smiling man in a white linen kurta holds a small Indian flag up to his shoulder, with a small tricolour painted on his cheek, against a clear blue sky.',
+    photo: 'A bright outdoor or well-lit photo, facing the camera with one hand free to hold the flag.',
+    note: 'The prompt only asks for a small tricolour on one cheek. Check the flag colours and the Ashoka Chakra before you share it.',
+    fix: { problem: 'Flag colours or the chakra look wrong?', message: 'Fix the flag so the stripes are saffron, white and green in that order, with a navy blue Ashoka Chakra in the middle. Do not change my face.' },
+  },
+  'valentine-candlelight-dinner-terrace': {
+    look: 'A couple sits close at a dark marble table on a rooftop terrace at night, holding hands, with candles, red roses in a small vase and rose petals on the table, and city lights behind them.',
+    photo: 'One clear photo with both faces visible, sitting close together, both facing the camera.',
+    fix: { problem: 'Hands look wrong?', message: 'Keep the scene, but fix our hands on the table: five natural fingers each, gently holding each other. Do not change our faces.' },
+  },
+  'south-indian-wedding-mandapam-couple': {
+    look: 'A couple sits on a wedding stage wearing jasmine and red rose garlands, he in a white shirt and dhoti, she in a red and gold silk saree, with a brass lamp and banana leaves behind them.',
+    photo: 'One clear photo with both faces visible. Both faces should be clearly lit, because the jewellery and garlands add detail around them.',
+    fix: { problem: 'Garlands look flat or the saree is messy?', message: 'Keep the wedding stage, but make the garlands full and realistic, with jasmine and red roses, and drape the saree neatly. Do not change our faces.' },
+  },
+  'maha-shivratri-temple-lamp-portrait': {
+    look: 'A man in a white kurta holds a lit brass lamp in both hands in front of a stone temple at night, with hundreds of small oil lamps glowing on the steps and a temple tower in the background.',
+    photo: 'A front-facing, half-body photo with your hands in view, because he holds the lamp in front of his chest.',
+    fix: { problem: 'Lamp or hands look off?', message: 'Keep the temple scene, but fix my hands so they hold the brass lamp naturally, with a clear flame and a soft light on my face. Same face.' },
+  },
+  'wedding-family-group-stage-photo': {
+    look: 'Five family members stand in a row on a wedding stage in front of a flower backdrop: two men in cream kurtas and three women in silk sarees in pink, green and purple.',
+    photo: 'A group photo where every face is clearly visible. If you only have separate photos, run the scene once and ask for each person to be added in the same chat.',
+    note: 'More people means more chances for a face to drift, so check each face against your original.',
+    fix: { problem: 'One person\'s face changed?', message: 'Keep the scene, but fix the person in the middle: their face must match my uploaded photo exactly. Do not change anyone else.' },
+  },
+  'karwa-chauth-moon-sieve-couple': {
+    look: 'A couple stands on a rooftop under a full moon: she holds a decorated sieve and a lit puja thali in a red saree with a sindoor mark, he stands beside her in a cream kurta.',
+    photo: 'One clear photo with both faces visible. A photo where the woman has her hands free helps the sieve and thali.',
+    fix: { problem: 'Sieve or thali looks odd?', message: 'Keep the scene, but make the sieve a round decorated metal sieve held up in her hand, and the thali with a lit lamp in the other. Do not change our faces.' },
+  },
+  'girl-street-style-city-walk': {
+    look: 'A woman in a white shirt, wide-leg blue jeans and white sneakers, with a canvas tote bag, crosses a zebra crossing on a sunny city street, looking at the camera, with a car and shops behind her.',
+    photo: 'A full-body photo, standing, so the jeans and sneakers can be drawn correctly.',
+    fix: { problem: 'Walking pose looks stiff?', message: 'Keep the street, but make my walking pose more natural, mid-step with a relaxed arm swing, and the tote bag on my shoulder. Same face.' },
+  },
+  'bakrid-morning-prayer-portrait': {
+    look: 'A woman in a light pink embroidered kurta with a dupatta places her hand on her chest and smiles, with a white mosque and a crowd in white clothes behind her in morning light.',
+    photo: 'A clear front-facing photo with your shoulders visible. Keep your hair as it is in the photo; the prompt does not cover your head.',
+    note: 'The prompt keeps the scene respectful and does not add text or symbols. If you want your head covered, add that to the end of the prompt.',
+    fix: { problem: 'The crowd looks blurry or odd?', message: 'Keep the same scene, but make the people in the background softly out of focus and natural, and keep my face sharp. Same morning light.' },
+  },
+  'boy-gym-mirror-fitness-portrait': {
+    look: 'A man in a black sleeveless vest and shorts sits on a bench in a gym holding a dumbbell, with a white towel round his neck, racks and weights behind him and warm overhead lights.',
+    photo: 'A half- or full-body photo, so your arms and build are shown correctly.',
+    note: 'The prompt keeps your real build. If the AI makes the arms bigger than yours, use the fix message below.',
+    fix: { problem: 'Body looks bigger than mine?', message: 'Keep the gym scene, but make my build and arm size match my uploaded photo exactly, without extra muscle. Do not change my face.' },
+  },
+  'wedding-couple-varmala-moment': {
+    look: 'A couple holds jasmine and red rose garlands facing the camera at the varmala moment, with rose petals falling around them, guests smiling behind and a flower-covered stage above.',
+    photo: 'One clear photo with both faces visible. Both people should look towards the camera.',
+    fix: { problem: 'Garlands or hands look wrong?', message: 'Keep the scene, but make each of us hold a full garland in both hands, with natural fingers. Do not change our faces.' },
+  },
+  'independence-day-kite-terrace': {
+    look: 'A smiling woman in a white chikankari kurta flies a tricolour kite from a terrace, with a small flag painted on her cheek, a blue sky and old city rooftops and domes in the background.',
+    photo: 'A bright outdoor photo of you smiling, with your hair loose. The pose looks up and to the side.',
+    note: 'Check the kite colours and the cheek flag before you share it.',
+    fix: { problem: 'Kite string or kite looks odd?', message: 'Keep the scene, but make the kite a clear saffron, white and green kite, with a thin string running to my hand. Do not change my face.' },
+  },
+  'valentine-heart-balloons-park': {
+    look: 'A couple stands close in a green park, he in a red shirt holding a bunch of red heart balloons and she in a white dress, both smiling at the camera in soft daylight.',
+    photo: 'One clear photo with both faces visible, standing close together and smiling.',
+    fix: { problem: 'Balloons look flat or the hands are odd?', message: 'Keep the park, but make the heart balloons shiny and round with strings in his hand, and fix our hands. Do not change our faces.' },
+  },
+  'bakrid-family-feast-table': {
+    look: 'Five family members of different ages sit around a wooden dining table laden with biryani, kebabs, fruit and sweets, in a warm home with a cabinet behind them, everyone smiling at the camera.',
+    photo: 'A group photo where every face is clearly visible. If you only have separate photos, run the scene once and ask for each person to be added in the same chat.',
+    note: 'More people means more chances for a face to drift, so check each face against your original.',
+    fix: { problem: 'One person\'s face changed?', message: 'Keep the scene, but fix the person on the far left: their face must match my uploaded photo exactly. Do not change anyone else.' },
+  },
+  'chhath-puja-river-sunrise-arghya': {
+    look: 'A woman in a yellow saree with a sindoor mark holds a bamboo basket of fruit, coconut and a lit lamp, standing in a river at sunrise, with an orange sky and other people bathing in the distance.',
+    photo: 'A clear front-facing photo with your shoulders visible, in soft light.',
+    fix: { problem: 'Basket or lamp looks wrong?', message: 'Keep the river sunrise, but make the basket a bamboo soop with fruit, a coconut and one lit lamp, held in both hands. Do not change my face.' },
+  },
 };
