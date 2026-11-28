@@ -597,4 +597,84 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Can AI remove the date from an old photo?', a: 'Yes. This prompt removes the orange camera date stamp and fills the area to match, leaving the rest of the photo untouched.' },
     { q: 'Does it work on scanned prints?', a: 'Yes. Scan or photograph the print flat with no glare, then upload it.' },
   ],
+  'aesthetic-golden-hour-field-dreamy': [
+    { q: 'What is the golden hour field prompt?', a: 'A dreamy portrait in a field of tall grass or flowers at sunset, with the sun behind you lighting your hair.' },
+    { q: 'Which fields can I choose?', a: 'Golden grass, mustard flowers, sunflowers or wild white flowers.' },
+  ],
+  'aesthetic-window-shadow-blinds': [
+    { q: 'What is the window blind shadow prompt?', a: 'A close portrait with hard sunlight through blinds throwing sharp stripes of shadow across your face and shoulder.' },
+    { q: 'Can I change the shadow pattern?', a: 'Yes. Choose window blinds, palm leaves, a lace curtain or a jali screen.' },
+  ],
+  'aesthetic-rainy-car-window-moody': [
+    { q: 'What is the rainy car window prompt?', a: 'A moody night photo of you in a car, seen from outside through a rain-covered window, with city lights blurred behind.' },
+    { q: 'Which light colours can I choose?', a: 'Red and amber, neon pink and blue, or warm yellow.' },
+  ],
+  'aesthetic-soft-pastel-flower-market': [
+    { q: 'What is the pastel flower market prompt?', a: 'You hold a big paper-wrapped bunch of flowers at a morning market, laughing, with soft pastel colours.' },
+    { q: 'Which flowers can I choose?', a: 'Pink roses, white lilies, marigolds or mixed pastel flowers.' },
+  ],
+  'aesthetic-neon-sign-night-glow': [
+    { q: 'What is the neon sign glow prompt?', a: 'A close night portrait lit on one side by the glow of a neon sign, with the other side in soft shadow.' },
+    { q: 'Which neon colours can I choose?', a: 'Pink and blue, red, purple and teal, or warm orange.' },
+  ],
+  'aesthetic-minimal-white-studio-shadow': [
+    { q: 'What is the minimal white wall prompt?', a: 'A clean full-body portrait against a plain white wall in hard sun, with your own sharp shadow beside you.' },
+    { q: 'Which outfits work best?', a: 'All white, all black, beige linen, or one bold colour. Simple outfits suit the minimal look.' },
+  ],
+  'aesthetic-vintage-scooter-old-street': [
+    { q: 'What is the vintage scooter prompt?', a: 'You sit sideways on a vintage scooter in a narrow old-town lane with pastel walls and hanging plants, in warm film colours.' },
+    { q: 'Which scooter colours can I choose?', a: 'Mint green, cream or red.' },
+  ],
+  'aesthetic-beach-blue-hour-silhouette': [
+    { q: 'What is the blue hour beach prompt?', a: 'A portrait at the edge of the sea just after sunset, under a deep blue sky with a thin orange line on the horizon.' },
+    { q: 'Which outfits can I choose?', a: 'A loose white shirt, a flowing long dress, a light kurta or a thin knit sweater.' },
+  ],
+  'aesthetic-bookstore-warm-lamp-cosy': [
+    { q: 'What is the cosy bookstore prompt?', a: 'You sit in a small crowded bookstore with a book on your knee, lit by a warm brass lamp, glancing up at the camera.' },
+    { q: 'Which outfits can I choose?', a: 'A knit sweater and jeans, a corduroy jacket, a cotton kurta with a shawl, or a long cardigan.' },
+  ],
+  'aesthetic-terrace-chai-monsoon-evening': [
+    { q: 'What is the monsoon terrace chai prompt?', a: 'You lean on a wet terrace on a rainy evening with a steaming glass of chai, under string lights, with wet rooftops behind.' },
+    { q: 'Which outfits can I choose?', a: 'A soft cotton kurta, an oversized shirt, a light shawl over a tee, or a simple cotton saree.' },
+  ],
+  'genz-flash-digicam-party-snap': [
+    { q: 'What is the flash digicam party prompt?', a: 'It turns your photo into a harsh-flash digicam snap from a house party, with a plastic cup, blurry friends and noise.' },
+    { q: 'Which outfits can I choose?', a: 'A baggy tee and jeans, a glittery top and mini skirt, a half-open shirt, or a hoodie and cap.' },
+  ],
+  'genz-y2k-chrome-mirror-selfie': [
+    { q: 'What is the Y2K mirror selfie prompt?', a: 'A mirror selfie in a bedroom with chrome stickers, fairy lights and a disco ball, in a Y2K outfit with silver and pink tones.' },
+    { q: 'Which Y2K outfits can I choose?', a: 'Low-rise jeans and a baby tee, cargo pants and a cropped jacket, a metallic top, or a tracksuit with tinted sunglasses.' },
+  ],
+  'genz-coquette-bow-soft-portrait': [
+    { q: 'What is the coquette bow prompt?', a: 'A soft, dreamy portrait with a satin bow in your hair and a small pastel bouquet, on a bed by lace curtains.' },
+    { q: 'Which outfits can I choose?', a: 'A white lace blouse, a pink ribbon-trimmed top, a floral cotton dress or a pale blue cardigan.' },
+  ],
+  'genz-streetwear-sneaker-crouch-shot': [
+    { q: 'What is the streetwear crouch prompt?', a: 'A low-angle street-style shot crouching in front of a graffiti wall, in streetwear and clean white sneakers.' },
+    { q: 'Which outfits can I choose?', a: 'An oversized hoodie and baggy jeans, a boxy tee and cargo shorts, a varsity jacket, or a tracksuit with a bucket hat.' },
+  ],
+  'genz-photo-dump-film-collage': [
+    { q: 'What is the photo dump collage prompt?', a: 'One image with four film-style frames of you: a candid laugh, a mirror selfie, a sunglasses close-up and a walking shot.' },
+    { q: 'Which looks can I choose?', a: 'A casual college look, a cafe-hopping look or a weekend trip look.' },
+  ],
+  'genz-grunge-bedroom-poster-wall': [
+    { q: 'What is the grunge bedroom prompt?', a: 'You sit on a bedroom floor against a wall of posters and polaroids, with headphones around your neck and a grainy film look.' },
+    { q: 'Why remove band names from the posters?', a: 'AI may copy real band names and logos. Made-up designs are safer to post and look just as good.' },
+  ],
+  'genz-matcha-cafe-ootd-portrait': [
+    { q: 'What is the matcha cafe OOTD prompt?', a: 'An outfit-of-the-day photo at a bright minimalist cafe with a matcha latte and a pastry, in beige and green tones.' },
+    { q: 'Which outfits can I choose?', a: 'A cream knit top and baggy jeans, a beige co-ord set, a white shirt and vest, or an oversized blazer and tee.' },
+  ],
+  'genz-old-money-quiet-luxury-portrait': [
+    { q: 'What is the old money prompt?', a: 'A quiet-luxury portrait on the steps of a white villa, in muted cream and navy clothes with a leather bag and a watch.' },
+    { q: 'Which outfits can I choose?', a: 'A cream cable-knit sweater, a navy blazer and white trousers, a linen shirt with a cardigan, or a camel coat and silk scarf.' },
+  ],
+  'genz-disposable-camera-college-fest': [
+    { q: 'What is the disposable camera college fest prompt?', a: 'It turns your photo into a disposable-camera flash shot at an Indian college fest, with buntings, a stage, light leaks and grain.' },
+    { q: 'Which outfits can I choose?', a: 'A kurta and jeans, a tee and a dupatta, a fest hoodie with a lanyard, or a saree with sneakers.' },
+  ],
+  'genz-dark-academia-library-portrait': [
+    { q: 'What is the dark academia prompt?', a: 'A moody portrait between tall bookshelves in an old library, holding a closed book, in deep brown and green tones.' },
+    { q: 'Which outfits can I choose?', a: 'A tweed blazer and tie, a brown knit vest over a white shirt, a long dark coat and scarf, or a plaid skirt or trousers with a sweater.' },
+  ],
 };
