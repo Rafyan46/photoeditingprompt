@@ -172,7 +172,9 @@ export function fill(template: string, vars: Record<string, string[]> = {}) {
 const byId = new Map(COLLECTIONS.map((c) => [c.id, c]));
 
 // Stylish Portraits prompts stay unpublished (draft) until their sample image exists.
-const isDraft = (slug: string) => /^(stylish|guru-nanak)-/.test(slug) && !fs.existsSync(path.join(SAMPLE_DIR, `${slug}-chatgpt.webp`));
+// Held back until the sample image is remade without real brand logos (added 30 Nov 2026).
+const HELD = new Set(['genz-grunge-bedroom-poster-wall', 'supercar-champion-pit-lane-portrait']);
+const isDraft = (slug: string) => HELD.has(slug) || (/^(stylish|guru-nanak)-/.test(slug) && !fs.existsSync(path.join(SAMPLE_DIR, `${slug}-chatgpt.webp`)));
 export const ALL: Prompt[] = PROMPTS.filter((r) => !isDraft(r.s)).map((r) => {
   const collection = byId.get(r.c);
   if (!collection) throw new Error(`Prompt "${r.s}" uses unknown collection "${r.c}"`);
