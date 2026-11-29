@@ -2,7 +2,7 @@
 // To add a collection: add an entry to COLLECTIONS, then add prompts that use its `id`.
 // A collection only appears on the site once it has at least one prompt.
 
-export const SITE_UPDATED = '27 Nov 2026'; // change this when new prompts or copy go live
+export const SITE_UPDATED = '29 Nov 2026'; // change this when new prompts or copy go live
 
 export const SITE = {
   name: 'PhotoEditingPrompt.com',
