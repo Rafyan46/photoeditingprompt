@@ -27,6 +27,8 @@ for (let more = true; more;) {
     for (let k = 0; k < (WEIGHT[id] ?? 1) && g.length; k++) { mixed.push(g.shift()!); more = true; }
   }
 }
+const SEASON: [string, string][] = [['christmas', '25 Dec'], ['new-year', '31 Dec and 1 Jan'], ['pongal', '14 Jan'], ['republic-day', '26 Jan'], ['valentines', '14 Feb'], ['wedding', 'All year']];
+const season = SEASON.map(([id, when]) => ({ c: PAGES.find((x) => x.id === id), when, list: inCollection(id).slice(0, 3) })).filter((x) => x.c && x.list.length);
 const noImg = HOME.filter((p) => !p.sample.chatgpt);
 // Trending strip: the viral looks, newest first, as one swipeable row above the gallery.
 const trend = await Promise.all(withImg.filter((p) => p.c === 'viral').slice(0, 10).map(async (p) => ({ p, img: p.sample.chatgpt!.replace(/\.webp$/, '-thumb.webp'), size: await thumbSize(p.sample.chatgpt!.replace(/\.webp$/, '-thumb.webp')) })));
@@ -74,6 +76,21 @@ const colImg = (id: string) => th(FALLBACK[id] ?? (inCollection(id).filter((p) =
           <img src={img} alt={`${p.t} – trending AI photo prompt result`} loading="lazy" decoding="async" width={size?.w ?? 400} height={size?.h ?? 500} />
           <span>{p.t}</span>
         </a>
+      ))}
+    </div>
+  </section>
+)}
+
+{lang === 'en' && season.length > 0 && (
+  <section class="wrap season" aria-label="Upcoming festivals and seasons">
+    <div class="trend-head"><h2>🎉 Coming up</h2><a class="link" href="/festivals/">All festivals ›</a></div>
+    <div class="season-grid">
+      {season.map(({ c, when, list }) => (
+        <div class="season-card">
+          <a class="season-title" href={colUrl(c!)}>{c!.emoji} {cName(c!)}</a>
+          <span class="muted season-when">{when}</span>
+          <ul>{list.map((p) => <li><a href={p.url}>{p.t}</a></li>)}</ul>
+        </div>
       ))}
     </div>
   </section>
