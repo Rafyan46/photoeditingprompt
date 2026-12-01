@@ -27,8 +27,8 @@ test('JSON-LD serialization escapes script-breaking characters', () => {
 });
 test('Response headers include baseline hardening', () => {
   const headers = read('public/_headers');
-  assert.match(headers, /X-Content-Type-Options: nosniff/);
-  assert.match(headers, /Referrer-Policy: strict-origin-when-cross-origin/);
+  assert.match(headers, /^  X-Content-Type-Options: nosniff$/m);
+  assert.match(headers, /^  Referrer-Policy: strict-origin-when-cross-origin$/m);
 });
 test('Build produces sitemap, robots and homepage', () => {
   for (const path of ['dist/index.html', 'dist/robots.txt', 'dist/sitemap-index.xml']) {
