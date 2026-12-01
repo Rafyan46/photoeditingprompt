@@ -31,7 +31,7 @@ const CAT_IDS = ['girls', 'boys', 'couple', 'family', 'wedding', 'genz', 'birthd
 const categories = CAT_IDS.map((id) => evergreen.find((c) => c.id === id)).filter((c): c is NonNullable<typeof c> => !!c);
 const collectionsList = evergreen.filter((c) => !CAT_IDS.includes(c.id));
 const festivals = PAGES.filter((c) => c.festival);
-const orgSchema = {
+// Escape HTML-significant characters so JSON-LD cannot terminate its script tag.\nconst safeJsonLd = (value: object) => JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026');\nconst orgSchema = {
   '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url,
   logo: `${SITE.url}/logo-512.png`,
 };
@@ -85,7 +85,7 @@ const org = {
         if (th !== 'light') document.documentElement.setAttribute('data-theme', 'dark');
       } catch (e) {}
     </script>
-    {[org, ...(Astro.url.pathname === '/' ? [orgSchema] : []), ...schema].map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    {[org, ...(Astro.url.pathname === '/' ? [orgSchema] : []), ...schema].map((s) => <script type="application/ld+json" set:html={safeJsonLd(s)} />)}
     <style is:global>.site-footer h3 { color: var(--text); font-weight: 600; margin-bottom: 8px; font-size: 13px; }</style>
   </head>
   <body>
