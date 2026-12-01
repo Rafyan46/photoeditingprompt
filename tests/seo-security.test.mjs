@@ -38,3 +38,22 @@ test('Build produces sitemap, robots and homepage', () => {
   assert.match(html, /rel="canonical"/);
   assert.match(html, /application\/ld\+json/);
 });
+
+test('Generated nonindex pages stay out of the sitemap', () => {
+  const sitemapIndex = read('dist/sitemap-index.xml');
+  const childPaths = [...sitemapIndex.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map((match) => new URL(match[1]).pathname.replace(/^\//, ''));
+  assert.ok(childPaths.length > 0, 'Sitemap index must reference child sitemaps');
+  const xml = childPaths.map((path) => read('dist/' + path)).join('\n');
+  assert.doesNotMatch(xml, /https:\/\/photoeditingprompt\.com\/(saved|app)\//);
+  assert.match(read('dist/saved/index.html'), /<meta name="robots" content="noindex"/);
+  assert.match(read('dist/app/index.html'), /<meta name="robots" content="noindex"/);
+});
+
+test('Cloudflare and Netlify header rules are valid text lines', () => {
+  const headers = read('public/_headers');
+  assert.match(headers, /^\/\*$/m);
+  assert.match(headers, /^  X-Content-Type-Options: nosniff$/m);
+  assert.match(headers, /^  Referrer-Policy: strict-origin-when-cross-origin$/m);
+  assert.doesNotMatch(headers, /\\n  [A-Za-z-]+:/);
+});
