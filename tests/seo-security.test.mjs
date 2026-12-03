@@ -57,3 +57,19 @@ test('Cloudflare and Netlify header rules are valid text lines', () => {
   assert.match(headers, /^  Referrer-Policy: strict-origin-when-cross-origin$/m);
   assert.doesNotMatch(headers, /\\n  [A-Za-z-]+:/);
 });
+
+test('Five audited pages have concise titles in generated HTML', () => {
+  const expected = [
+    ['couple-photo-prompts', 'Couple Prompt for ChatGPT Photo Editing (Copy & Paste)'],
+    ['prompt/1980s-college-campus-candid', '1980s College Campus Candid Prompt for ChatGPT & Gemini'],
+    ['prompt/1980s-passport-studio-photo', '1980s Passport Studio Photo Prompt for ChatGPT & Gemini'],
+    ['prompt/1980s-saree-garden-polaroid', '1980s Saree Garden Polaroid Prompt for ChatGPT & Gemini'],
+    ['prompt/1980s-studio-portrait-painted-backdrop', '1980s Studio Portrait Painted Backdrop Prompt for ChatGPT'],
+  ];
+  for (const [slug, title] of expected) {
+    const html = read(join('dist', slug, 'index.html'));
+    const actual = html.match(/<title>([^<]*)<\/title>/)?.[1]?.replaceAll('&amp;', '&');
+    assert.equal(actual, title, slug + ' title mismatch');
+    assert.ok(actual.length <= 60, slug + ' title exceeds 60 characters');
+  }
+});
