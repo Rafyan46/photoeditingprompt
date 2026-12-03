@@ -60,7 +60,7 @@ test('Cloudflare and Netlify header rules are valid text lines', () => {
 
 test('Five audited pages have concise titles in generated HTML', () => {
   const expected = [
-    ['couple-photo-prompts', 'Couple Prompt for ChatGPT Photo Editing (Copy & Paste)'],
+    ['couple-photo-prompts', 'Couple AI Photo Prompts 2027 for ChatGPT & Gemini'],
     ['prompt/1980s-college-campus-candid', '1980s College Campus Candid Prompt for ChatGPT & Gemini'],
     ['prompt/1980s-passport-studio-photo', '1980s Passport Studio Photo Prompt for ChatGPT & Gemini'],
     ['prompt/1980s-saree-garden-polaroid', '1980s Saree Garden Polaroid Prompt for ChatGPT & Gemini'],
