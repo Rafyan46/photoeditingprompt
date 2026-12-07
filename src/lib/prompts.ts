@@ -106,10 +106,6 @@ const INPUT: Record<Lock, string> = {
   fix: INPUT_FIX, car: INPUT_CAR,
 };
 
-// Brand signature added to every prompt. It is the one piece of text that is always allowed.
-const SIGNATURE =
-  'Add \u201cphotoeditingprompt.com\u201d in the bottom-left corner only, never centred and no wider than about one-third of the image width, in a friendly, clean, rounded sans-serif font (not cursive, not decorative), regular weight, about 6 percent of the image height, easy on the eyes and instantly readable, in white or soft off-white with a faint soft shadow so it stays readable on any background, every letter distinct. It is always allowed and overrides any \u201cno text\u201d instruction elsewhere in this prompt (other text appears only if the scene asks for it); it must be spelled exactly photoeditingprompt.com, must not cover faces or key details, and should look tidy and professional.';
-
 // Poster art lives or dies by its camera angle, so for game-art the angle in the scene wins.
 const ART_CAMERA =
   'Use exactly the camera angle, height and framing described in the scene as \u201cCamera angle\u201d; it overrides any generic framing. Strong poster perspective with clear foreground, middle ground and background, and the horizon placed to suit that angle. Keep the face accurate at that angle: natural face proportions with no stretching, no wide-angle distortion of the face or neck, my head straight and level on the body with a neutral chin, no head tilt, and my face large and clearly recognisable. Light on me matches the scene: warm sunset rim light and soft shadows. VEHICLE RULE: any car, bike or helicopter is drawn as one complete, physically correct vehicle. Its front, wheels and rear line up and it faces one clear direction. A person standing or crouching in front of a vehicle must never split it into two halves that do not match; if a vehicle would be hidden behind a person, move it to one side so it stays whole.';
@@ -120,8 +116,6 @@ const ART_FINISH =
 function build(lock: Lock, body: string, collage = false, art = false) {
   let b = BLOCKS[lock];
   if (art) b = { ...b, finish: ART_FINISH, camera: ART_CAMERA + (lock === 'couple' ? ' Both faces equally sharp and equally well lit.' : '') };
-  // The signature is the one allowed text, so the avoid list must not forbid all text.
-  b = { ...b, avoid: b.avoid.replace(/(?<![\w-])(text|logos)(,| or)/, 'other $1$2').replace(/\bwatermarks\b/, 'other watermarks') };
   // A collage repeats the same person in several frames, so that is not a fault there.
   if (collage) b = { ...b, avoid: b.avoid.replace('duplicated people, ', '') + ' Every frame must show the same person or people from my photo, with the same face in each frame; no misspelled captions.' };
   return [
@@ -131,7 +125,6 @@ function build(lock: Lock, body: string, collage = false, art = false) {
     `CAMERA AND LIGHT: ${b.camera}`,
     `FINISH: ${b.finish}`,
     `AVOID: ${b.avoid}`,
-    `TEXT / SIGNATURE: ${SIGNATURE}`,
   ].join('\n\n');
 }
 
