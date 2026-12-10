@@ -68,7 +68,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'What is a good couple mirror selfie or couple wallpaper prompt?', a: 'Try the mirror selfie in festive outfits, the forehead touch close-up and the movie night with fairy lights prompts. They produce soft, phone-wallpaper style frames. Keep the line that locks both faces, and the result stays recognisable.' },
       { q: 'Can I get a romantic or love prompt for a couple photo that stays tasteful?', a: 'Yes. These prompts stick to tender, everyday poses: holding hands, a forehead touch, sharing an umbrella or a candlelit dinner. They do not describe kissing scenes, which AI tools often refuse or draw badly.' },
     ],
-    related: ['wedding', 'valentines', 'cinematic', 'birthday', 'family', 'aesthetic'],
+    related: ['wedding', 'valentines', 'cinematic', 'birthday', 'family', 'new-year'],
   },
   eighties: {
     title: '1980s Photo Prompts 2027: ChatGPT & Gemini Copy & Paste',
@@ -103,7 +103,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'Where can I find men photo prompts for ChatGPT, free?', a: 'They are on this page. Each prompt for men names the outfit, the place, the camera angle and the light, and keeps your real face, beard and hairstyle. Tap Copy prompt, paste it into ChatGPT or Gemini with one clear photo, and send.' },
       { q: 'What is a good photo prompt for men to try first?', a: 'Start with the formal suit studio headshot, the bike on a mountain road or the rooftop skyline at night. All three work with most input photos. Change the outfit in the dropdown before you copy.' },
     ],
-    related: ['car-poses', 'supercars', 'cinematic', 'genz', 'wedding', 'girls'],
+    related: ['car-poses', 'supercars', 'cinematic', 'genz', 'wedding', 'new-year'],
   },
   girls: {
     title: 'AI Prompts for Women & Girls: ChatGPT & Gemini (Free)',
@@ -120,7 +120,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'Which prompt works for a WhatsApp DP or profile photo?', a: 'Use the window light black and white portrait or the cafe aesthetic book portrait, and crop the result to a circle. Both keep your real face and a calm, simple background that suits a small profile picture.' },
       { q: 'Where are aesthetic photo prompts for girls?', a: 'The cafe, flower market, sunflower field and golden-hour terrace prompts here are aesthetic photo prompts for girls. The Aesthetic category has more mood-led looks, such as rainy windows and neon glow.' },
     ],
-    related: ['aesthetic', 'wedding', 'cinematic', 'genz', 'birthday', 'couple'],
+    related: ['aesthetic', 'wedding', 'cinematic', 'genz', 'birthday', 'new-year'],
   },
   aesthetic: {
     title: 'Aesthetic Photo Editing Prompts for ChatGPT & Gemini (Free)',
@@ -161,7 +161,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'How to make a festival family photo from a normal photo?', a: 'Choose Family Diwali Courtyard Group or Family Festival Group Selfie, upload your family photo to ChatGPT or Gemini, and paste the prompt. Festival clothes and decorations change, but the faces do not.' },
       { q: 'Is there a family photo prompt for 3 members?', a: 'Yes. Every prompt here works for a family of 3, 4 or more. Upload one clear photo with all of you in it, and the prompt tells ChatGPT or Gemini to keep exactly the same people, with nobody added or missing.' },
     ],
-    related: ['couple', 'birthday', 'wedding', 'eighties', 'christmas', 'collage'],
+    related: ['couple', 'birthday', 'wedding', 'eighties', 'christmas', 'new-year'],
   },
   supercars: {
     title: 'Supercar Photo Editing Prompts for ChatGPT & Gemini (Free)',
