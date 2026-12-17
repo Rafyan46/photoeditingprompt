@@ -1034,10 +1034,11 @@ export const PAGE_NOTES: Record<string, PageNote> = {
     fix: { problem: 'Looks cut out, like a sticker?', message: 'Make the light on me match the new background: same direction and warmth, with a soft shadow on the ground. Keep me exactly the same.' },
   },
   'linkedin-professional-headshot-from-selfie': {
-    look: 'Our original was a casual photo in a white tee against a plain wall. The result is a chest-up headshot in a navy blazer over a white shirt, with a softly blurred office behind and a friendly smile.',
-    photo: 'A front-facing photo in daylight with a natural smile. Avoid filters, because a headshot should look like you on a video call.',
+    look: 'Our original was a smiling photo in a white ribbed tee against a plain cream wall, with long wavy hair, small gold hoop earrings and a thin gold chain. The result is a portrait in a navy blazer over an open-collar white shirt, in front of a softly blurred open-plan office with glass walls and a green plant. It kept her long wavy hair, the hoop earrings and the chain, and turned her closed-lip smile into a smile that shows her teeth.',
+    photo: 'A front-facing photo in daylight with a natural smile. Avoid filters, because a headshot should look like you on a video call. Wear the earrings or chain you want in the final photo: in our sample they carried over from the original.',
     picks: 'A navy blazer and white shirt with an office background gives the look of our sample. A plain grey studio is the most formal choice.',
-    fix: { problem: 'Looks too polished, not like me?', message: 'Keep the headshot, but bring back my real skin texture and face shape, with no smoothing or slimming. Keep the blazer and background.' },
+    note: 'Compare the result with your selfie before you use it. In our sample her face came out a little longer and older than in the original. LinkedIn asks that your profile photo reflects your likeness, so if it does not look like you, send the fix message below. LinkedIn also shows profile photos in a circle, so crop the result to a square with your face in the centre.',
+    fix: { problem: 'Does not look like you?', message: 'Keep the headshot, but make my face match my original photo exactly: the same face shape, age, nose and jaw, and my real skin texture. No smoothing, slimming or ageing. Keep the blazer and background.' },
   },
   'remove-people-objects-from-background': {
     look: 'Our original was taken at a busy fort gate with tourists, a pram, a blue dustbin and a metal pole beside her. The result shows an empty path through the gate with the stone walls, railing and trees filled in naturally, and she is unchanged.',
