@@ -58,8 +58,8 @@ const LOCK_LINE: Record<Prompt['lock'], string> = {
   single: 'Your face, skin tone, hairstyle and build are locked to your photo, so only the clothes, place and light change.',
   couple: 'Both faces, your height difference and your hairstyles are locked to your photo, so only the clothes, place and light change.',
   family: 'Every person in your group photo is counted and kept, with their own face and age, so nobody is added or lost.',
-  era: 'Only your hair, clothes and surroundings follow the era; your own face is kept as it is.',
-  eraCouple: 'Only your hair, clothes and surroundings follow the era; both faces are kept as they are.',
+  era: 'Only your hair, clothes and surroundings follow the era; the prompt asks the AI to keep your own face.',
+  eraCouple: 'Only your hair, clothes and surroundings follow the era; the prompt asks the AI to keep both faces.',
   fix: 'It edits your original photo rather than making a new one, and leaves faces and everything outside the edit untouched.',
   car: 'It edits your own car photo, keeping the model, angle and background, and changes only what the prompt names.',
 };

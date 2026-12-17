@@ -16,12 +16,12 @@ const featured = pick([
 const cats = PAGES.filter((c) => !c.festival).slice(0, 14);
 
 const faqs = [
-  { q: 'What are the best photo editing prompts for Gemini?', a: 'The best Gemini photo editing prompts say what to change (outfit, place, light, camera angle) and what must stay the same (your face). Every prompt on this page is written that way, so you can paste it into Gemini with one clear photo and keep your own face in the result.' },
+  { q: 'What are the best photo editing prompts for Gemini?', a: 'The best Gemini photo editing prompts say what to change (outfit, place, light, camera angle) and what must stay the same (your face). Every prompt on this page is written that way, so you can paste it into Gemini with one clear photo and ask it to keep your own face.' },
   { q: 'How do I use a photo editing prompt in Google Gemini?', a: 'Open gemini.google.com or the Gemini app, tap the plus button and upload one clear, front-facing photo, paste the prompt, and send. If the first result is slightly off, send the same prompt again, because each run gives a different version.' },
   { q: 'Where can I copy a Gemini AI photo prompt, free?', a: 'Tap Copy prompt on any card on this page, or tap Open in Gemini to jump straight to the app. Every prompt is free plain text, with no sign-up and no ad before the copy button.' },
-  { q: 'Are there Gemini photo prompts for boys and for girls?', a: 'Yes. The Boys and Girls categories have prompts written for Gemini and ChatGPT, for suit portraits, bike shots, saree and lehenga looks, cafe and golden-hour frames. Each one keeps your real face. You can also use the Couple, Family and Birthday categories.' },
+  { q: 'Are there Gemini photo prompts for boys and for girls?', a: 'Yes. The Boys and Girls categories have prompts written for Gemini and ChatGPT, for suit portraits, bike shots, saree and lehenga looks, cafe and golden-hour frames. Each one asks the AI to keep your real face. You can also use the Couple, Family and Birthday categories.' },
   { q: 'What is the Google Gemini trending photo prompt right now?', a: 'The newest trending looks are on our Trending page, newest first: couple edits, 80s looks, cinematic portraits and festival looks. They are written for Gemini and ChatGPT.' },
-  { q: 'Is there a Gemini couple photo prompt to copy and paste?', a: 'Yes. Use any prompt in the Couple category. Upload one clear photo of both of you, paste the prompt, and send. The prompt locks both faces and your height difference before it describes the scene.' },
+  { q: 'Is there a Gemini couple photo prompt to copy and paste?', a: 'Yes. Use any prompt in the Couple category. Upload one clear photo of both of you, paste the prompt, and send. The prompt asks the AI to keep both faces and your height difference before it describes the scene.' },
   { q: 'Do these prompts work in ChatGPT or Meta AI too?', a: 'They are plain text, so they work in ChatGPT as well as Gemini. Meta AI can edit photos from text in some regions, and you can try the same prompts there, though face accuracy varies between tools. Our sample images are made in ChatGPT, and the prompts are written for both Gemini and ChatGPT.' },
   { q: 'Why does Gemini change my face, and how do I stop it?', a: 'Face drift usually comes from a blurry, dark or angled photo. Upload a sharp, evenly lit, front-facing photo and keep the identity lock line at the top of the prompt. If the face still drifts, run the prompt again.' },
   { q: 'Is there a limit on how many photos I can edit in Gemini for free?', a: 'Google sets daily limits on image edits, and they change over time, so check the Gemini app for your current allowance. If you hit the limit, wait for it to reset or use the same prompt in ChatGPT.' },
@@ -29,7 +29,7 @@ const faqs = [
 ---
 <Base
   title="Photo Editing Prompts for Gemini: Free Copy & Paste (2027)"
-  desc="Free Google Gemini AI photo editing prompts: couple, boys, girls, birthday, cinematic and 80s looks. Copy, paste with your photo, and keep your real face."
+  desc="Free Google Gemini AI photo editing prompts: couple, boys, girls, birthday, cinematic and 80s looks. Copy and paste with your photo."
   schema={[breadcrumbs([{ name: 'Home', url: '/' }, { name: 'Gemini photo editing prompts', url: '/gemini-photo-editing-prompts/' }]), itemList('Gemini photo editing prompts', featured), faqPage({ faqs } as any)]}
 >
   <div class="wrap">
