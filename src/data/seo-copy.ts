@@ -85,7 +85,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'What do guys wear in an 80s photo prompt?', a: 'The dropdowns offer a wide-collar printed shirt with bell-bottom trousers, a safari suit, a checked shirt with high-waisted trousers and a striped t-shirt with bell-bottoms. Choose one before you copy the prompt.' },
       { q: 'What is the best 80s look prompt or 1980 prompt to copy?', a: 'Start with the studio portrait on a painted backdrop, the scooter street portrait or the vintage motorbike roadside prompt. Each one asks for faded colour, grain and a printed-photo texture, so it reads as a real 80s photo and not a costume. It is free to copy for ChatGPT or Gemini.' },
       { q: 'Is there a retro or vintage prompt for couples, men and women?', a: 'Yes. Upload one photo of the two of you and use the wedding reception flash photo or the studio portrait prompt for a retro couple look. For men, try the cinema hero poster look and the cricket gully snapshot; for women, the saree garden polaroid and the studio portrait. All of them keep your real face.' },
-      { q: 'Do the 80s prompts work as an 80s trend prompt in Gemini?', a: 'Yes. They are plain text, so you can paste any of them into Gemini or ChatGPT with one clear photo. Many people search for this as the 1980s, 80s trend, 80s vibe or retro prompt, and it is the same thing.' },
+      { q: 'Do the 80s prompts work as an 80s trend prompt in Gemini?', a: 'Yes. They are plain text, so you can paste any of them into Gemini or ChatGPT with one clear photo.' },
     ],
     related: ['couple', 'family', 'boys', 'girls', 'wedding', 'cinematic'],
   },

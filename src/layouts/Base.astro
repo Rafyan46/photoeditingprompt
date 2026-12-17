@@ -442,6 +442,10 @@ const org = {
         });
         var loadMore = document.querySelector('[data-loadmore]');
         var nextChunk = 1;
+        // Other words people type for the same collection. Used only to match what is typed in the search box.
+        var SYN = { 'game-art': 'gta 6 vice city game', movies: 'movie film bollywood tollywood kollywood hero star poster', supercars: 'car supercar', 'car-poses': 'car driving suv thar', couple: 'romantic husband wife', girls: 'women woman ladies', boys: 'men man mens', eighties: '80s 1980s retro vintage', family: 'group friends', birthday: 'party cake balloons' };
+        function loadTexts() { promptText('').then(function () { if (input.value) run(); }).catch(function () {}); }
+        input.addEventListener('focus', loadTexts);
         function pending() { return Array.prototype.some.call(cards, function (c) { return c.dataset.img === '1' && +c.dataset.chunk >= nextChunk; }); }
         if (loadMore) loadMore.addEventListener('click', function () {
           cards.forEach(function (c) { if (c.dataset.img === '1' && +c.dataset.chunk === nextChunk) { c.dataset.extra = '0'; } });
@@ -455,7 +459,8 @@ const org = {
           cards.forEach(function (c) {
             var inAud = aud === 'all' || (' ' + c.dataset.aud + ' ').indexOf(' ' + aud + ' ') !== -1;
             // With a chip chosen, show every prompt that has a photo for that group; otherwise the first rows only.
-            var base = q ? c.dataset.card.indexOf(q) !== -1 : (aud === 'all' ? c.dataset.extra !== '1' : c.dataset.img === '1');
+            var hay = q ? (c.dataset.card + ' ' + (c.dataset.aud || '') + ' ' + (SYN[c.dataset.col] || '') + ' ' + ((textsCache && textsCache[c.dataset.slug]) || '')).toLowerCase() : '';
+            var base = q ? hay.indexOf(q) !== -1 : (aud === 'all' ? c.dataset.extra !== '1' : c.dataset.img === '1');
             var hit = base && inAud;
             c.classList.toggle('hidden', !hit);
             if (hit) shown++;
@@ -474,7 +479,7 @@ const org = {
           });
           try {
             var q0 = new URLSearchParams(window.location.search).get('q');
-            if (q0) { input.value = q0; run(); }
+            if (q0) { input.value = q0; run(); loadTexts(); }
           } catch (e) {}
         }
       })();
