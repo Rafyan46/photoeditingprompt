@@ -1,6 +1,6 @@
 # PhotoEditingPrompt
 
-> Free, copy-and-paste photo editing prompts for ChatGPT and Gemini. Each prompt keeps your real face and comes with a sample result image. Written by us; not copied from other sites.
+> Free, copy-and-paste photo editing prompts for ChatGPT and Gemini. Each prompt tells the AI to keep your face unchanged; results can vary. Example images use AI-generated models. Written by us; not copied from other sites.
 
 ## Main collections
 - [Couple prompts](https://photoeditingprompt.com/couple-photo-prompts/)
