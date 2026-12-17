@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, T, LANGS, type Lang } from '../data/site';
+import { SITE, T, type Lang } from '../data/site';
 import { PAGES, colUrl, homeUrl, cName, cH1 } from '../lib/prompts';
 
 interface Props {
@@ -23,8 +23,6 @@ const t = T[lang];
 const here = new URL(Astro.url.pathname, SITE.url).href;
 const abs = (p: string) => new URL(p, SITE.url).href;
 const home = homeUrl(lang);
-// Where the language switcher sends you: the same page if it is translated, else that language's homepage.
-const langUrl = (code: Lang) => (i18n === undefined ? homeUrl(code) : code === 'en' ? `/${i18n}` : `/${code}/${i18n}`);
 const evergreen = PAGES.filter((c) => !c.festival);
 // Categories = who or what the photo is of; Collections = themed looks.
 const CAT_IDS = ['girls', 'boys', 'couple', 'family', 'wedding', 'genz', 'birthday', 'cinematic', 'stylish', 'aesthetic', 'supercars', 'car-poses', 'collage', 'fix'];
@@ -56,12 +54,6 @@ const org = {
     <meta name="description" content={desc} />
     <link rel="canonical" href={here} />
     {noindex && <meta name="robots" content="noindex" />}
-    {i18n !== undefined && !noAlternates && (
-      <>
-        {LANGS.map((l) => <link rel="alternate" hreflang={l.code} href={abs(langUrl(l.code))} />)}
-        <link rel="alternate" hreflang="x-default" href={abs(langUrl('en'))} />
-      </>
-    )}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="PhotoEditingPrompt.com" />
     <meta property="og:title" content={title} />
@@ -155,12 +147,6 @@ const org = {
           </div>
         </details>
         <div class="toggles">
-          <label class="lang-select">
-            <span class="sr-only">{t.language}</span>
-            <select data-lang-switch aria-label={t.language}>
-              {LANGS.map((l) => <option value={langUrl(l.code)} selected={l.code === lang} lang={l.code}>{l.native}</option>)}
-            </select>
-          </label>
           <div class="pill-toggle" role="group" aria-label="Theme">
             <button type="button" data-theme-set="light" aria-pressed="true" aria-label="Light theme">☀</button>
             <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark theme">☾</button>
@@ -202,9 +188,6 @@ const org = {
             <a href="/copyright/">Copyright &amp; Takedown</a>
           </div>
         </div>
-        <nav class="langs" aria-label={t.language}>
-          {LANGS.map((l) => <a href={langUrl(l.code)} lang={l.code} hreflang={l.code}>{l.native}</a>)}
-        </nav>
         <p class="legal">© {new Date().getFullYear()} {SITE.name}. {t.footNote}</p>
       </div>
     </footer>
@@ -228,12 +211,6 @@ const org = {
           });
         });
         sync();
-      })();
-
-      // ---- Language switcher ----
-      (function () {
-        var sel = document.querySelector('[data-lang-switch]');
-        if (sel) sel.addEventListener('change', function () { window.location.href = sel.value; });
       })();
 
       // ---- Prompt customiser: rebuild the text when a dropdown changes ----

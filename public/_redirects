@@ -16,3 +16,24 @@
 /dhurandhar-photo-editing-prompt-free/ /movie-star-photo-prompts/ 301
 /dhurandhar-photo-editing-prompt-free/feed/ /movie-star-photo-prompts/ 301
 /category/latest-posts/ /trending/ 301
+# Translated pages removed (site is English only)
+/hi / 301
+/hi/* /:splat 301
+/bn / 301
+/bn/* /:splat 301
+/mr / 301
+/mr/* /:splat 301
+/te / 301
+/te/* /:splat 301
+/ta / 301
+/ta/* /:splat 301
+/gu / 301
+/gu/* /:splat 301
+/kn / 301
+/kn/* /:splat 301
+/ml / 301
+/ml/* /:splat 301
+/pa / 301
+/pa/* /:splat 301
+/or / 301
+/or/* /:splat 301

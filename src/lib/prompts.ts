@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { PROMPTS, type RawPrompt } from '../data/prompts';
 import cast from '../data/cast.json';
-import { COLLECTIONS, NAMES, PATTERN, type Collection, type Lang } from '../data/site';
+import { COLLECTIONS, type Collection, type Lang } from '../data/site';
 
 // Every prompt is built from labelled blocks, so the AI gets precise, separate
 // instructions: who must not change, the scene, the camera, the finish, what to avoid.
@@ -200,19 +200,9 @@ export function shortOpt(o: string, max = 34) {
 export const label = (key: string) => key.charAt(0).toUpperCase() + key.slice(1);
 
 // ---------- Translated collection text ----------
-export function cName(c: Collection, lang: Lang = 'en') {
-  return lang === 'en' ? c.name : NAMES[lang]?.[c.id] ?? c.name;
-}
-export function cH1(c: Collection, lang: Lang = 'en') {
-  if (lang === 'en') return c.h1;
-  if (lang === 'ta' && c.h1Ta) return c.h1Ta;
-  return PATTERN[lang].h1(cName(c, lang));
-}
-export function cIntro(c: Collection, lang: Lang = 'en') {
-  if (lang === 'en') return c.intro;
-  if (lang === 'ta' && c.introTa) return c.introTa;
-  return PATTERN[lang].intro(cName(c, lang));
-}
+export const cName = (c: Collection, _lang?: Lang) => c.name;
+export const cH1 = (c: Collection, _lang?: Lang) => c.h1;
+export const cIntro = (c: Collection, _lang?: Lang) => c.intro;
 
 /** Split an intro into its first sentence (shown above the prompts) and the rest (shown below them). */
 export function splitIntro(text: string): [string, string] {

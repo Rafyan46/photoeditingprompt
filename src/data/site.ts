@@ -14,7 +14,7 @@ export const SITE = {
 
 import { SEO_COPY } from './seo-copy';
 
-export { T, LANGS, OTHER_LANGS, NAMES, PATTERN, type Lang } from './i18n';
+export { T, LANGS, type Lang } from './i18n';
 
 export interface Collection {
   id: string;
@@ -26,13 +26,13 @@ export interface Collection {
   emoji: string;
   tint: string; // card background gradient
   name: string;
-  nameTa?: string;
+  
   h1: string;
-  h1Ta?: string;
+  
   title?: string; // <title>, keep under 60 characters
   desc?: string; // meta description, keep under 155 characters
   intro: string;
-  introTa?: string;
+  
   faqs?: { q: string; a: string }[];
   /** ids of related categories, shown as links on the page */
   related?: string[];
@@ -55,7 +55,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'viral', path: 'viral-photo-prompts', emoji: '🔥',
     tint: 'linear-gradient(135deg,#ffcfb8,#ffd1e0)',
-    name: 'Viral now', nameTa: 'இப்போது வைரல்',
+    name: 'Viral now', 
     h1: 'Viral AI Photo Prompts Right Now',
     title: 'Viral AI Photo Prompts Now: ChatGPT & Gemini',
     desc: 'The AI photo trends going viral right now, as free copy-paste prompts: petrol pump bike, glow portrait, 3-panel collage, action figure and more.',
@@ -82,7 +82,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'movies', path: 'movie-star-photo-prompts', emoji: '🎬',
     tint: 'linear-gradient(135deg,#ffb4a2,#b5838d)',
-    name: 'Movie stars', nameTa: 'சினிமா ஸ்டார்',
+    name: 'Movie stars', 
     h1: 'Movie Star Photo Prompts: Be the Hero of Your Own Film',
     title: 'Movie Star Photo Prompts: Bollywood & South Looks',
     desc: 'Free ChatGPT and Gemini prompts that make you the hero of your own film: Bollywood poster, mass-hero entry, 90s film star and red carpet. Asks AI to keep your face.',
@@ -96,12 +96,12 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'couple', path: 'couple-photo-prompts', emoji: '💑',
     tint: 'linear-gradient(135deg,#ffd6e0,#ffe9c9)',
-    name: 'Couple', nameTa: 'ஜோடி',
-    h1: 'AI Couple Photo Prompts (Romantic, Copy & Paste)', h1Ta: 'ஜோடி புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Couple', 
+    h1: 'AI Couple Photo Prompts (Romantic, Copy & Paste)', 
     title: 'Couple Prompt for ChatGPT Photo Editing (Copy & Paste)',
     desc: 'Free AI couple photo prompts for ChatGPT and Gemini: romantic, pre-wedding, cinematic and travel edits that ask the AI to keep both faces. Copy and paste.',
     intro: 'Couple edits are the hardest for AI, because it has to keep two faces right at once. Each prompt below opens with a line that asks the AI to keep both faces, skin tones and your height difference before it describes the scene. Upload one photo of you together, or one photo each, pick your outfit and setting from the dropdowns, and copy.',
-    introTa: 'ஜோடி எடிட்கள் AI-க்கு கடினமானவை, ஏனெனில் இரண்டு முகங்களையும் ஒரே நேரத்தில் சரியாக வைத்திருக்க வேண்டும். கீழே உள்ள ஒவ்வொரு ப்ராம்ப்டும் முதலில் இருவரின் முகம், நிறம், உயர வித்தியாசத்தை மாற்றாமல் வைக்கச் சொல்கிறது. உங்கள் புகைப்படத்தைப் பதிவேற்றி, உடை மற்றும் இடத்தைத் தேர்ந்தெடுத்து, நகலெடுக்கவும்.',
+    
     faqs: [
       { q: 'What is the best AI prompt for a couple photo?', a: 'The best couple prompt asks the AI to keep both faces first, then describes one clear scene: a romantic golden-hour walk, a pre-wedding shoot, a travel frame or a cinematic night street. Every prompt on this page follows that order and is free to copy for ChatGPT or Gemini.' },
       { q: 'What is a good romantic couple prompt for ChatGPT or Gemini?', a: 'A romantic couple prompt describes one tender scene, such as a rain umbrella, a sunset walk or a candlelit dinner, and asks the AI to keep both faces unchanged. You will find these scenes among the prompts on this page.' },
@@ -115,12 +115,12 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'eighties', path: '1980s-photo-prompts', emoji: '📼',
     tint: 'linear-gradient(135deg,#ffe2b8,#f7c59f)',
-    name: '1980s look', nameTa: '1980கள் லுக்',
-    h1: '1980s Photo Prompts', h1Ta: '1980கள் புகைப்பட ப்ராம்ப்ட்கள்',
+    name: '1980s look', 
+    h1: '1980s Photo Prompts', 
     title: '1980s Photo Prompt for ChatGPT: Free 80s Trend Look',
     desc: 'Free 1980s photo prompts for ChatGPT and Gemini: the 80s look and trend prompt, retro Indian cinema and faded film prints. Asks AI to keep your real face.',
     intro: 'A good 80s edit is about the film, not only the clothes. These prompts ask for faded colour, soft grain and the slightly warm print look of a 1980s photo lab, and then change your outfit and hair to match the decade. The prompt asks the AI to keep your face; only the era changes.',
-    introTa: 'நல்ல 80கள் எடிட் என்பது உடை மட்டுமல்ல, அந்தக் கால ஃபிலிம் தோற்றமும் தான். இந்த ப்ராம்ப்ட்கள் மங்கிய நிறம், மென்மையான கிரெயின், பழைய புகைப்பட அச்சின் தோற்றத்தைக் கேட்கின்றன. முகத்தை அப்படியே வைக்க ப்ராம்ப்ட் AI-யிடம் சொல்கிறது; காலத் தோற்றம் மட்டும் மாறும்.',
+    
     faqs: [
       { q: 'What is the 1980 prompt or 80s look prompt that is trending?', a: 'It is a photo prompt that turns your picture into a 1980s print: faded colour, grain, retro hair and clothes, with your own face kept. The trending 80s prompts on this page also work as a prompt for an 80s photo in Gemini, and each is free to copy and paste.' },
       { q: 'How do I see what I would look like in the 80s with ChatGPT?', a: 'Upload one clear photo, paste any prompt on this page and send. Each one changes your hair, outfit and photo texture to a 1980s look, and asks the AI to keep your face. This is the same 80s trend going around Instagram.' },
@@ -131,12 +131,12 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'boys', path: 'photo-prompts-for-boys', emoji: '🧑',
     tint: 'linear-gradient(135deg,#cfe4ff,#d9d6ff)',
-    name: 'Boys', nameTa: 'ஆண்கள்',
-    h1: 'Photo Prompts for Boys & Men', h1Ta: 'ஆண்களுக்கான புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Boys', 
+    h1: 'Photo Prompts for Boys & Men', 
     title: 'Boys Prompt for Gemini & ChatGPT: AI Photo Prompts for Men',
     desc: 'Free Gemini and ChatGPT prompts for boys and men: bike, street style, formal and cinematic portraits that ask the AI to keep your real face. Copy and paste.',
     intro: 'Portrait prompts for boys and men: bikes, street style, formal looks and cinematic lighting. None of them describe a particular face, beard or hairstyle, so they work on your photo as it is. Change the outfit and location from the dropdowns before you copy.',
-    introTa: 'ஆண்களுக்கான போர்ட்ரெய்ட் ப்ராம்ப்ட்கள்: பைக், ஸ்ட்ரீட் ஸ்டைல், ஃபார்மல் மற்றும் சினிமாட்டிக் லுக். இவை எந்த குறிப்பிட்ட முகத்தையும் தாடியையும் விவரிக்காது, எனவே உங்கள் புகைப்படத்தில் அப்படியே வேலை செய்யும்.',
+    
     faqs: [
       { q: 'What is the best AI prompt for men?', a: 'The best prompt for men names the outfit, the place, the camera angle and the light, and tells the AI to keep your real face, beard and hairstyle. Every prompt on this page is a free prompt for men that you can copy into ChatGPT or Gemini, with a photo prompt for men in each style: bike, street, formal and cinematic.' },
       { q: 'What is a good Gemini AI prompt for a boy photo?', a: 'A good Gemini prompt for boys names the outfit, the location, the camera angle and the light, and tells the AI to keep your real face. Pick a style from this page, upload one clear photo to Gemini, paste and send.' },
@@ -146,12 +146,12 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'girls', path: 'photo-prompts-for-girls', emoji: '👩',
     tint: 'linear-gradient(135deg,#ffd9ec,#e6d6ff)',
-    name: 'Girls', nameTa: 'பெண்கள்',
-    h1: 'Photo Prompts for Girls', h1Ta: 'பெண்களுக்கான புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Girls', 
+    h1: 'Photo Prompts for Girls', 
     title: 'AI Photo Prompts for Girls & Women: ChatGPT, Gemini',
     desc: 'Free AI prompts for girls and women: saree, aesthetic, cafe and cinematic portraits for ChatGPT and Gemini that ask the AI to keep your real face. Copy and paste.',
     intro: 'Portrait prompts for girls and women: saree looks, soft aesthetic frames, cafe and golden-hour portraits. Each one asks the AI to keep your own face and skin tone and avoids the over-smoothed "AI skin" look. Pick the outfit colour and setting, then copy.',
-    introTa: 'பெண்களுக்கான போர்ட்ரெய்ட் ப்ராம்ப்ட்கள்: புடவை லுக், அழகியல் ஃப்ரேம்கள், கஃபே மற்றும் கோல்டன் ஹவர் படங்கள். ஒவ்வொன்றும் உங்கள் முகத்தையும் நிறத்தையும் மாற்றாமல் வைக்கச் சொல்கிறது.',
+    
     faqs: [
       { q: 'Which ChatGPT photo prompts work best for women?', a: 'Prompts that name the light, the outfit and the setting work best, and that keep your own skin texture and face. The saree, cafe and golden-hour prompts on this page do that, and each one is free to copy for ChatGPT or Gemini.' },
       FACE_FAQ, TOOL_FAQ, FREE_FAQ,
@@ -160,7 +160,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'aesthetic', path: 'aesthetic-photo-prompts', emoji: '🌅',
     tint: 'linear-gradient(135deg,#ffe3c2,#ffd6e8)',
-    name: 'Aesthetic', nameTa: 'அழகியல்',
+    name: 'Aesthetic', 
     h1: 'Aesthetic Photo Prompts',
     title: 'Aesthetic Photo Prompts for ChatGPT & Gemini',
     desc: 'Free aesthetic photo prompts for ChatGPT and Gemini: golden hour, window shadows, neon glow, rainy window and cosy cafe looks that ask the AI to keep your real face.',
@@ -175,7 +175,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'collage', path: 'photo-collage-prompts', emoji: '🖼️',
     tint: 'linear-gradient(135deg,#d6e8ff,#e9dcff)',
-    name: 'Collage', nameTa: 'கொலாஜ்',
+    name: 'Collage', 
     h1: 'Photo Collage Prompts',
     title: 'Photo Collage Prompts for ChatGPT & Gemini',
     desc: 'Free photo collage prompts for ChatGPT and Gemini: mood grids, film contact sheets, polaroid walls, photobooth strips and lookbooks from one photo.',
@@ -189,7 +189,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'family', path: 'family-group-photo-prompts', emoji: '👨‍👩‍👧‍👦',
     tint: 'linear-gradient(135deg,#ffe9c9,#d6f5e3)',
-    name: 'Family & group', nameTa: 'குடும்பம் & குழு',
+    name: 'Family & group', 
     h1: 'Family and Group Photo Prompts', 
     title: 'Family & Group Photo Prompts for ChatGPT & Gemini',
     desc: 'Free family and group photo prompts for ChatGPT and Gemini. Three-generation, festival, wedding, friends and college group edits that ask the AI to keep every face.',
@@ -204,7 +204,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'supercars', path: 'supercar-photo-prompts', emoji: '🏎️',
     tint: 'linear-gradient(135deg,#ffd1d1,#ffe9b8)',
-    name: 'Supercars', nameTa: 'சூப்பர்கார்கள்',
+    name: 'Supercars', 
     h1: 'Supercar Photo Prompts With Characters',
     title: 'Supercar Photo Prompts for ChatGPT & Gemini',
     desc: 'Free supercar photo prompts for ChatGPT and Gemini. Pick a character like The Boss or The Drifter and a Lamborghini or Ferrari. Asks AI to keep your face.',
@@ -218,7 +218,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'car-poses', path: 'car-photo-prompts-for-boys', emoji: '🚙',
     tint: 'linear-gradient(135deg,#d9d9d9,#ffe1c2)',
-    name: 'Car poses for boys', nameTa: 'கார் போஸ்',
+    name: 'Car poses for boys', 
     h1: 'Car Photo Prompts for Boys',
     title: 'Car Prompt for Boys: Thar, SUV & Vintage Photo Edits',
     desc: 'Free car prompts for boys for ChatGPT and Gemini: Thar bonnet sit, SUV phone pose, vintage car lean, black and white and sunset horse shots. Asks AI to keep your face.',
@@ -232,7 +232,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'genz', path: 'gen-z-photo-prompts', emoji: '✨',
     tint: 'linear-gradient(135deg,#e6d6ff,#c9f2ff)',
-    name: 'Gen Z style', nameTa: 'ஜென் Z ஸ்டைல்',
+    name: 'Gen Z style', 
     h1: 'Gen Z Style Photo Prompts',
     title: 'Gen Z Photo Prompts: Flash, Y2K, Coquette',
     desc: 'Free Gen Z photo prompts for ChatGPT and Gemini: flash digicam, Y2K mirror selfie, coquette, streetwear, old money and dark academia. Asks AI to keep your face.',
@@ -245,7 +245,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'stylish', path: 'stylish-portrait-prompts', emoji: '🕶️',
     tint: 'linear-gradient(135deg,#d9d9e8,#f0d4d4)',
-    name: 'Stylish Portraits', nameTa: 'ஸ்டைலிஷ்',
+    name: 'Stylish Portraits', 
     h1: 'Stylish Portrait Prompts for ChatGPT & Gemini',
     title: 'Stylish Portrait Prompts: Black & White, Sunglasses, Blur',
     desc: 'Free stylish portrait prompts for ChatGPT and Gemini: black and white sunglasses, red rim light, motion blur, misty forest, car window and New Year 2027 looks. Asks AI to keep your face.',
@@ -254,7 +254,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'cinematic', path: 'cinematic-photo-prompts', emoji: '🎞️',
     tint: 'linear-gradient(135deg,#c9d6ff,#ffd9b8)',
-    name: 'Cinematic', nameTa: 'சினிமாட்டிக்',
+    name: 'Cinematic', 
     h1: 'Cinematic Photo Prompts for ChatGPT & Gemini',
     title: 'Cinematic Photo Prompt: AI Film-Look Portraits',
     desc: 'Free cinematic photo prompts for ChatGPT and Gemini: rainy noir street, neon alley, golden hour, double exposure and film-still portraits. Asks AI to keep your face.',
@@ -269,7 +269,7 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'birthday', path: 'birthday-ai-photo-prompts', emoji: '🎂',
     tint: 'linear-gradient(135deg,#ffe0f0,#fff1c9)',
-    name: 'Birthday', nameTa: 'பிறந்தநாள்',
+    name: 'Birthday', 
     h1: 'Birthday AI Photo Prompts for ChatGPT & Gemini',
     title: 'Birthday Prompt for ChatGPT: AI Birthday Photoshoot',
     desc: 'Free birthday photo prompts for ChatGPT and Gemini: cake and candle glow, balloon arch, sparklers, couple surprise, family and kids. Asks AI to keep your face.',
@@ -284,12 +284,12 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'fix', path: 'fix-photo-prompts', emoji: '🛠️',
     tint: 'linear-gradient(135deg,#d6f5e3,#cfeeff)',
-    name: 'Fix my photo', nameTa: 'புகைப்படத்தைச் சரிசெய்',
-    h1: 'Prompts to Fix and Improve a Photo', h1Ta: 'புகைப்படத்தைச் சரிசெய்யும் ப்ராம்ப்ட்கள்',
+    name: 'Fix my photo', 
+    h1: 'Prompts to Fix and Improve a Photo', 
     title: 'Photo Fix Prompts: Restore, Enhance, Change Background',
     desc: 'Free prompts to restore old photos, sharpen blurry ones, change the background and make passport or LinkedIn photos with ChatGPT and Gemini.',
     intro: 'Practical edits you need all year: restore an old family photo, sharpen a blurry one, swap the background, or turn a selfie into a passport or LinkedIn photo. These prompts tell the AI to repair the photo and leave the people alone.',
-    introTa: 'ஆண்டு முழுவதும் தேவைப்படும் எடிட்கள்: பழைய குடும்பப் புகைப்படத்தை மீட்டெடுப்பது, மங்கலான படத்தைத் தெளிவாக்குவது, பின்னணியை மாற்றுவது, பாஸ்போர்ட் அல்லது LinkedIn புகைப்படம் உருவாக்குவது.',
+    
     faqs: [
       { q: 'Can AI restore a very damaged old photo?', a: 'It can remove scratches, fix fading and add colour. Where a face is badly damaged the AI has to guess, so compare the result with the original and with family members who knew the person.' },
       { q: 'Can I use an AI-made passport photo for an official application?', a: 'Rules differ by country and office, and many do not accept edited faces. Use these prompts for the background and lighting only, and check the official photo rules before you submit.' },
@@ -299,23 +299,23 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'christmas', path: 'festivals/christmas', festival: true, emoji: '🎄',
     tint: 'linear-gradient(135deg,#d7f0dc,#ffd9d6)',
-    name: 'Christmas', nameTa: 'கிறிஸ்துமஸ்',
-    h1: 'Christmas Photo Prompts', h1Ta: 'கிறிஸ்துமஸ் புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Christmas', 
+    h1: 'Christmas Photo Prompts', 
     title: 'Christmas AI Photo Prompts for ChatGPT & Gemini',
     desc: 'Free Christmas AI photo prompts for ChatGPT and Gemini. Tree, lights, church and family frames for boys, girls and couples. Copy and paste.',
     intro: 'Christmas frames for your own photo: fairy lights, a decorated tree, midnight mass and cosy family portraits. The prompts suit Indian homes and churches as well as snowy scenes, and each one asks the AI to keep your face unchanged.',
-    introTa: 'உங்கள் புகைப்படத்திற்கான கிறிஸ்துமஸ் ஃப்ரேம்கள்: விளக்குகள், அலங்கரிக்கப்பட்ட மரம், நள்ளிரவு ஆராதனை மற்றும் குடும்பப் படங்கள். ஒவ்வொரு ப்ராம்ப்டும் உங்கள் முகத்தை மாற்றாமல் வைக்கச் சொல்கிறது.',
+    
     faqs: [FACE_FAQ, TOOL_FAQ, FREE_FAQ],
   },
   {
     id: 'new-year', path: 'festivals/new-year', festival: true, emoji: '🎆',
     tint: 'linear-gradient(135deg,#d9dcff,#ffe7b8)',
-    name: 'New Year', nameTa: 'புத்தாண்டு',
-    h1: 'New Year 2027 Photo Prompts', h1Ta: 'புத்தாண்டு 2027 புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'New Year', 
+    h1: 'New Year 2027 Photo Prompts', 
     title: 'New Year 2027 AI Photo Prompts for ChatGPT & Gemini',
     desc: 'Free New Year 2027 AI photo prompts for ChatGPT and Gemini. Fireworks, rooftop, party and "Happy New Year" frames. Copy and paste.',
     intro: 'Welcome 2027 with a photo that looks like it was taken at the best party in town. Rooftop fireworks, sparklers, balloons and clean "Happy New Year 2027" frames for status and stories.',
-    introTa: '2027-ஐ வரவேற்க சிறந்த புகைப்படங்கள்: மாடியில் வாணவேடிக்கை, மத்தாப்பு, பலூன்கள் மற்றும் ஸ்டேட்டஸுக்கான "Happy New Year 2027" ஃப்ரேம்கள்.',
+    
     faqs: [
       { q: 'How do I get the text "2027" to appear correctly?', a: 'Put the exact text in quotation marks in the prompt, as the prompts here do, and ask for it once. If the numbers come out wrong, run the prompt again; text is the part AI most often gets wrong.' },
       FACE_FAQ, TOOL_FAQ,
@@ -324,45 +324,45 @@ const BASE_COLLECTIONS: Collection[] = [
   {
     id: 'pongal', path: 'festivals/pongal', festival: true, emoji: '🌾',
     tint: 'linear-gradient(135deg,#fff0b8,#ffd9b0)',
-    name: 'Pongal & Sankranti', nameTa: 'பொங்கல்',
-    h1: 'Pongal and Sankranti Photo Prompts', h1Ta: 'பொங்கல் புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Pongal & Sankranti', 
+    h1: 'Pongal and Sankranti Photo Prompts', 
     title: 'Pongal & Sankranti AI Photo Prompts (ChatGPT, Gemini)',
     desc: 'Free Pongal, Makar Sankranti and Lohri AI photo prompts for ChatGPT and Gemini. Kolam, pongal pot, kites and bonfire frames. Copy and paste.',
     intro: 'Harvest festival frames for January: the pongal pot boiling over, kolam at the doorstep, sugarcane, kites for Sankranti and the Lohri bonfire. Traditional dress is set in the dropdowns, so choose veshti, saree, half-saree or kurta before you copy.',
-    introTa: 'தை மாத அறுவடைத் திருநாளுக்கான ஃப்ரேம்கள்: பொங்கும் பொங்கல் பானை, வாசலில் கோலம், கரும்பு, சங்கராந்தி பட்டம், லோஹ்ரி நெருப்பு. வேட்டி, புடவை, தாவணி அல்லது குர்தாவைத் தேர்ந்தெடுத்து நகலெடுக்கவும்.',
+    
     faqs: [FACE_FAQ, TOOL_FAQ, FREE_FAQ],
   },
   {
     id: 'wedding', path: 'wedding-photo-prompts', emoji: '💍',
     tint: 'linear-gradient(135deg,#ffe3c2,#ffd0d0)',
-    name: 'Wedding', nameTa: 'திருமணம்',
-    h1: 'Wedding and Pre-Wedding Photo Prompts', h1Ta: 'திருமண புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Wedding', 
+    h1: 'Wedding and Pre-Wedding Photo Prompts', 
     title: 'Wedding & Pre-Wedding AI Photo Prompts',
     desc: 'Free wedding and pre-wedding AI photo prompts for ChatGPT and Gemini. Haldi, mehndi, bride, groom and couple frames. Copy and paste.',
     intro: 'Haldi, mehndi, the wedding day and the pre-wedding shoot, as frames for your own photos. Bride, groom and couple prompts all ask the AI to keep your faces first, then change the outfits, jewellery and setting. Choose the outfit and location, then copy.',
-    introTa: 'ஹல்தி, மெஹந்தி, திருமண நாள் மற்றும் ப்ரீ-வெட்டிங் படங்களுக்கான ப்ராம்ப்ட்கள். ஒவ்வொன்றும் முதலில் உங்கள் முகங்களை மாற்றாமல் வைக்கச் சொல்லி, பின்னர் உடை, நகை, இடத்தை மாற்றும்.',
+    
     faqs: [FACE_FAQ, TOOL_FAQ, FREE_FAQ],
   },
   {
     id: 'valentines', path: 'festivals/valentines-day', festival: true, emoji: '❤️',
     tint: 'linear-gradient(135deg,#ffd0d8,#ffe1ee)',
-    name: "Valentine's Day", nameTa: 'காதலர் தினம்',
-    h1: "Valentine's Day Photo Prompts", h1Ta: 'காதலர் தின புகைப்பட ப்ராம்ப்ட்கள்',
+    name: "Valentine's Day", 
+    h1: "Valentine's Day Photo Prompts", 
     title: "Valentine's Day AI Photo Prompts for Couples",
     desc: "Free Valentine's Day AI photo prompts for ChatGPT and Gemini. Romantic couple frames that ask the AI to keep both faces. Copy and paste.",
     intro: "Romantic frames for 14 February: roses, candlelight, a proposal and a quiet walk together. Every prompt asks the AI to keep both faces and your height difference, so the picture still looks like the two of you.",
-    introTa: 'பிப்ரவரி 14-க்கான காதல் ஃப்ரேம்கள்: ரோஜாக்கள், மெழுகுவர்த்தி வெளிச்சம், ப்ரொபோசல். ஒவ்வொரு ப்ராம்ப்டும் இருவரின் முகத்தையும் மாற்றாமல் வைக்கச் சொல்கிறது.',
+    
     faqs: [FACE_FAQ, TOOL_FAQ, FREE_FAQ],
   },
   {
     id: 'republic-day', path: 'festivals/republic-day', festival: true, emoji: '🇮🇳',
     tint: 'linear-gradient(135deg,#ffe0c2,#d8f2d8)',
-    name: 'Republic Day', nameTa: 'குடியரசு தினம்',
-    h1: 'Republic Day Photo Prompts', h1Ta: 'குடியரசு தின புகைப்பட ப்ராம்ப்ட்கள்',
+    name: 'Republic Day', 
+    h1: 'Republic Day Photo Prompts', 
     title: 'Republic Day AI Photo Prompts for ChatGPT & Gemini',
     desc: 'Free Republic Day AI photo prompts for ChatGPT and Gemini. Tricolour portraits for boys, girls and families. Copy and paste.',
     intro: 'Portraits for 26 January: the tricolour, a flag hoisting, and saffron, white and green styling for status pictures. The prompts keep the flag respectful and correctly drawn, and your face unchanged.',
-    introTa: 'ஜனவரி 26-க்கான படங்கள்: மூவர்ணக் கொடி, கொடியேற்றம் மற்றும் ஸ்டேட்டஸுக்கான காவி, வெள்ளை, பச்சை ஸ்டைல். முகத்தை மாற்ற வேண்டாம் என்று ப்ராம்ப்ட் AI-யிடம் சொல்கிறது.',
+    
     faqs: [FACE_FAQ, TOOL_FAQ, FREE_FAQ],
   },
 
@@ -424,7 +424,6 @@ export const HOME_FAQ = [
   { q: 'Can I get GTA 6 style or movie-star style photos?', a: 'Yes. The GTA 6 Style and Movie Stars collections create original game-poster and film-star looks on your own face. They are not affiliated with any game studio or film company, and they never use a real actor\'s name or likeness.' },
   { q: 'What is the best prompt for photo editing in ChatGPT?', a: 'The best prompt for photo editing says what to change (outfit, place, light, camera angle) and what must stay (your face). Start with a Couple, Girls, Boys, Birthday or Cinematic prompt, because each is written in that order.' },
   { q: 'Is there a ChatGPT photo prompt generator?', a: 'Most prompts have dropdowns for the outfit, place or colour. Change them and the prompt text rewrites itself, so each prompt works as a small photo prompt generator before you copy it.' },
-  { q: 'ChatGPT se photo edit karne ke liye prompt kaise use karein?', a: 'Pehle ChatGPT mein apni ek clear, front-facing photo upload karein, phir koi bhi prompt copy karke paste karein aur send karein. Prompt English mein hi rehta hai, aur AI aapka face same rakhta hai. Hindi aur Tamil pages bhi site par available hain.' },
   { q: 'What are the ChatGPT photo editing trends for 2027?', a: 'The big ones are the 80s look, couple and pre-wedding edits, cinematic film-still portraits, birthday photoshoots, aesthetic and stylish Instagram portraits, and festival looks. Open the Trending page for the newest viral photo prompts first.' },
   { q: 'Can I ask for an 8K photo editing prompt?', a: 'You can ask for sharp, high-detail results, and our prompts do. The real pixel size depends on the tool and your plan, and ChatGPT and Gemini do not truly output 8K. For the cleanest result, upload a sharp original photo.' },
 ];

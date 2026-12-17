@@ -73,3 +73,12 @@ test('Five audited pages have concise titles in generated HTML', () => {
     assert.ok(actual.length <= 60, slug + ' title exceeds 60 characters');
   }
 });
+
+test('Removed language pages redirect to English and are not built', () => {
+  const redirects = read('public/_redirects');
+  for (const code of ['hi', 'bn', 'mr', 'te', 'ta', 'gu', 'kn', 'ml', 'pa', 'or']) {
+    assert.match(redirects, new RegExp('^/' + code + '/\\* /:splat 301$', 'm'));
+    assert.ok(!existsSync('dist/' + code), 'Unexpected language folder ' + code);
+  }
+  assert.doesNotMatch(read('dist/index.html'), /hreflang/);
+});
