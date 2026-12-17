@@ -100,6 +100,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'remove-glare-from-glasses': [
     { q: 'What does this prompt fix?', a: 'It removes white light spots and reflections from the lenses of glasses, so your eyes are clear, and leaves the rest of the photo unchanged.' },
     { q: 'Will it change my glasses or eyes?', a: 'It should not. If it does, use the fix message above to keep your eyes and frames exactly as in the photo.' },
+    { q: 'Can ChatGPT remove glare from glasses?', a: 'Yes. In our sample the lenses were almost white from a reflection, hiding the eyes, and the result shows his eyes clearly behind the frames. Upload the photo with the glare and paste this prompt.' },
+    { q: 'Can I use it on a photo with other people in it?', a: 'Yes, but say whose glasses to fix if more than one person wears them, for example "only the man on the left". Add that at the end of the prompt before you send it.' },
   ],
   'independence-day-tricolour-face-paint': [
     { q: 'What does the Independence Day look include?', a: 'A white linen kurta, a small Indian flag held up and a small tricolour painted on one cheek, against a clear blue sky.' },
@@ -224,6 +226,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'couple-black-and-white-studio-portrait': [
     { q: 'What pose does the black and white couple prompt use?', a: 'One stands behind the other with arms around, both looking at the camera with calm smiles. In our sample the man stands behind the woman.' },
     { q: 'Can I keep my colour photo instead?', a: 'This prompt is made for black and white. For colour, remove "black-and-white" from the first line before you copy, and keep the rest.' },
+    { q: 'Can we use a photo where we stand side by side?', a: 'Yes. Our sample started from a colour photo of the two standing side by side in a park, and the result changed the pose to one standing behind the other with arms around.' },
+    { q: 'Which outfits can we choose?', a: 'Simple black outfits, white shirts or formal evening wear. Simple black gives the clean look of our sample.' },
   ],
   'viral-hug-pose-mirror-selfie-couple': [
     { q: 'What is the mirror hug selfie prompt?', a: 'A couple mirror selfie where you stand close in a warm hug and one of you holds the phone at chest height. Our sample is in a bedroom with warm lamps and matching white tees.' },
@@ -452,6 +456,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'viral-meet-my-younger-self': [
     { q: 'What is the meet my younger self prompt?', a: 'One photo of you sitting beside a child version of yourself, about eight years old, sharing a laugh.' },
     { q: 'How do I make the child look more like me?', a: 'Upload a real childhood photo as a second image along with your recent photo. That gives a much closer result.' },
+    { q: 'Can I change the age of the child?', a: 'Yes. The prompt asks for a child of about eight. Change "about eight" to the age you want before you send it, and keep the rest.' },
+    { q: 'Which places can I choose?', a: 'A park bench, the front steps of a house, a sea wall at the beach or a school bench. The park bench gives the look of our sample.' },
   ],
   'viral-movie-poster-everyday-hero': [
     { q: 'What is the movie poster prompt?', a: 'It turns you into the lead of a dramatic film poster, with a stormy background and space at the top and bottom for a title.' },
@@ -468,6 +474,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'viral-black-kurta-couple-dark-studio': [
     { q: 'What is the black kurta couple prompt?', a: 'A moody couple portrait in matching black outfits in a dark studio, standing close, with a single side spotlight.' },
     { q: 'Which outfits can she wear?', a: 'A black embroidered kurta set, a black saree with a gold border, a black lehenga or a black anarkali.' },
+    { q: 'Where can I copy the black kurta couple prompt?', a: 'Right here. Pick her outfit and the light colour in the dropdowns, tap Copy prompt and paste it into ChatGPT or Gemini with one photo of both of you. The prompt is free to copy.' },
+    { q: 'Which light colour should I choose?', a: 'Warm amber gives the look of our sample. The dropdown also offers cool white and soft golden, so you can try the same pose in a different light.' },
   ],
   'girl-saree-golden-hour-terrace': [
     { q: 'What is the saree terrace prompt?', a: 'A golden-hour portrait on a house terrace, looking back over your shoulder, with the saree pallu lifting in the breeze.' },
@@ -548,6 +556,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'restore-old-damaged-family-photo': [
     { q: 'Can AI restore an old torn photo?', a: 'Yes. This prompt removes scratches, stains, fold lines and tears and fixes fading. Our sample repaired a cracked family print with a torn corner.' },
     { q: 'Will it change the faces?', a: 'It should not, but missing parts are rebuilt by guessing. Check faces against the original, and use the fix message if one changed.' },
+    { q: 'What is the best prompt to restore old photos?', a: 'One that names the damage to remove and says what must not change. This prompt removes scratches, dust, stains, fold lines and tears, fixes fading, and keeps the clothes, background, pose and framing. Our sample repaired a five-person family print.' },
+    { q: 'Can I keep my old photo black and white?', a: 'Yes. Choose "Keep it black and white" in the dropdown before you copy. You can also colourise it, or keep the original colours and only fix the fading.' },
   ],
   'sharpen-blurry-low-quality-photo': [
     { q: 'Can ChatGPT fix a blurry photo?', a: 'Yes. This prompt reduces blur and noise and recovers detail in hair, eyes and fabric, without changing the pose or clothes.' },
@@ -556,6 +566,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'change-photo-background-natural': [
     { q: 'How do I change a photo background with AI?', a: 'Upload your photo, choose a background in the dropdown, paste the prompt and send. It keeps you exactly the same and matches the light to the new background.' },
     { q: 'Which backgrounds can I choose?', a: 'A beach at sunset, a plain white studio, a green garden, a modern office or a hill-station viewpoint.' },
+    { q: 'What is a good ChatGPT prompt to change the background?', a: 'This one. It replaces only the background, keeps you, your pose and your hair edges the same, and matches the light so you do not look cut out. Pick a background in the dropdown, copy the prompt and paste it into ChatGPT or Gemini with your photo.' },
+    { q: 'Can I use a background from my own photo?', a: 'Yes. Upload the background photo as a second image and add "use the background from my second photo" at the end of the prompt. Check that the light on you matches, and send the fix message above if it does not.' },
   ],
   'linkedin-professional-headshot-from-selfie': [
     { q: 'Can I make a LinkedIn photo from a selfie?', a: 'Yes. This prompt turns a selfie into a chest-up professional headshot with formal clothes and a soft office or studio background.' },
@@ -583,10 +595,14 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'product-photo-white-background': [
     { q: 'Can I make product photos for Amazon or Meesho with AI?', a: 'Yes. This prompt places your product on a pure white background with a soft shadow and studio light. Check the marketplace image rules before you upload.' },
     { q: 'Will it keep my product label?', a: 'It is told to keep shape, colour, label and text exactly. Still check small text closely, because AI can redraw letters.' },
+    { q: 'What is a good AI prompt for a product photo on a white background?', a: 'This one. It keeps the product shape, colour, label and text, places it on pure white with a soft shadow underneath and uses even studio light. Our sample turned a wallet on a cluttered desk into a clean listing photo.' },
+    { q: 'Which background colours can I choose?', a: 'White, light grey or pastel beige. White is the usual choice for marketplace listings; grey and beige suit Instagram shop posts.' },
   ],
   'straighten-crop-document-photo': [
     { q: 'Can AI straighten a photo of a document?', a: 'Yes. It corrects the angle, crops to the page, removes shadows and makes the paper white, like a scan.' },
     { q: 'Is it safe for official documents?', a: 'Check every word and number, because image AI can redraw text. For official use, a scanner app that does not redraw text is safer.' },
+    { q: 'How do I make a phone photo of a document look like a scan?', a: 'Photograph the whole page in good light with all four corners visible, upload it, paste this prompt and send. The result is a flat, straight, white page cropped to the edges. Check every word and number against the original before you use it.' },
+    { q: 'Can I use it for a certificate or ID card?', a: 'Only if you check the result carefully, because image AI can redraw text. In our sample the line breaks came out different from the original. For official use, a scanner app that does not redraw text is safer.' },
   ],
   'whatsapp-dp-circle-crop-portrait': [
     { q: 'How do I make a WhatsApp DP from any photo?', a: 'Upload any photo with your face clear. This prompt crops to a square around your face and shoulders, blurs the background and balances the light.' },
@@ -751,6 +767,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'car-poses-bw-thar-bonnet-sit-bat': [
     { q: 'What is the Thar bonnet sit prompt?', a: 'A black-and-white photo sitting on the bonnet of a Thar with your feet on the bumper and a cricket bat against the wheel.' },
     { q: 'Which cars can I choose?', a: 'A black Mahindra Thar, a Jeep Wrangler, a Force Gurkha or a Suzuki Jimny.' },
+    { q: 'How do I make a photo of myself with a Thar?', a: 'Pick the black Mahindra Thar in the dropdown, copy this prompt and paste it into ChatGPT or Gemini with a full-body photo of yourself. To use your own Thar, upload a photo of it as a second image, as the tip above says.' },
+    { q: 'Can I get this photo in colour?', a: 'Yes. Before you send the prompt, delete the words black-and-white and high-contrast monochrome, and keep the rest.' },
   ],
   'car-poses-bw-cap-suv-bonnet-sit': [
     { q: 'What is the cap and sunglasses bonnet pose?', a: 'A black-and-white photo sitting on an SUV bonnet in a black cap and sunglasses, one hand touching the glasses.' },
@@ -1039,6 +1057,8 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
   'birthday-couple-surprise-cake': [
     { q: 'Is there a couple birthday surprise prompt?', a: 'Yes. One of you holds a cake with lit candles while the other reacts in happy surprise, in a cosy living room at night.' },
     { q: 'Which cakes can I choose?', a: 'A heart-shaped chocolate cake, a round vanilla cake with strawberries, a mini rose cake or a pineapple cake.' },
+    { q: 'Is this a good birthday prompt for a husband or wife?', a: 'Yes. It is written for two people, so it suits a husband and wife, a boyfriend and girlfriend, or a couple about to marry. Upload one photo of both of you with clear faces.' },
+    { q: 'Can I use it for an anniversary instead?', a: 'Yes. Change the word birthday in the prompt to anniversary before you send it, and keep the rest, including the line that keeps both faces.' },
   ],
   'eid-crescent-moon-night-portrait': [
     { q: 'Is this an Eid photo prompt?', a: 'Yes. You stand on a terrace at night with a crescent moon and hanging lanterns behind you, in festive clothes.' },
