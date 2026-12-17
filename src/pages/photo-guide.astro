@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { GUIDE } from '../lib/guide';
+const NAMES: Record<keyof typeof GUIDE, string> = {
+  single: 'Solo portraits', couple: 'Couple photos', family: 'Family and group photos',
+  era: 'Retro solo photos', eraCouple: 'Retro couple photos', fix: 'Photo repairs and edits', car: 'Car photos',
+};
+const sections = Object.entries(GUIDE) as [keyof typeof GUIDE, (typeof GUIDE)[keyof typeof GUIDE]][];
+---
+<Base
+  title="AI Photo Upload Guide and Fixes for ChatGPT & Gemini"
+  desc="Which photo to upload for AI photo editing in ChatGPT and Gemini, and what to type when the face, skin, hands or background come out wrong."
+>
+  <div class="narrow prose">
+    <h1 class="page-title">Which photo to upload, and how to fix a bad result</h1>
+    <ul>{sections.map(([id]) => <li><a class="link" href={`#${id}`}>{NAMES[id]}</a></li>)}</ul>
+    {sections.map(([id, g]) => (
+      <section id={id}>
+        <h2>{NAMES[id]}</h2>
+        <ul>{g.upload.map((u) => <li>{u}</li>)}</ul>
+        <div class="fixes">
+          {g.fixes.map((f) => (<div class="fix"><strong>{f.problem}</strong><p>{f.fix}</p></div>))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

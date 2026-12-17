@@ -1,6 +1,6 @@
 ---
 import { T, SITE, type Lang } from '../data/site';
-import { label, shortOpt, type Prompt } from '../lib/prompts';
+import { fill, label, shortOpt, type Prompt } from '../lib/prompts';
 import { thumbSize } from '../lib/thumb-size';
 interface Props { p: Prompt; lang?: Lang; n?: number; linkTitle?: boolean; heading?: 'h2' | 'h3' }
 const { p, lang = 'en', n, linkTitle = true, heading: H = 'h2' } = Astro.props;
@@ -8,6 +8,9 @@ const t = T[lang];
 const after = p.sample.chatgpt ?? p.sample.gemini;
 const afterTool = p.sample.chatgpt ? 'ChatGPT' : 'Gemini';
 const vars = Object.entries(p.v ?? {});
+// Only the scene is written into the page: it is the part unique to this prompt. The script in
+// Base.astro adds the shared identity, camera and finish blocks when the visitor opens or copies it.
+const scene = fill(p.template.split('\n\n')[2] ?? p.text, p.v);
 // Landscape samples (family and group photos) are shown 4:3, so nobody is cropped out of the picture.
 const size = await thumbSize(after) ?? await thumbSize(p.sample.before);
 const wide = !!size && size.w > size.h;
@@ -73,6 +76,6 @@ const pinUrl = after ? `https://www.pinterest.com/pin/create/button/?url=${encod
 
   <details class="full-prompt" data-show={t.viewFull} data-hide={t.hideFull}>
     <summary><span class="lbl">{t.viewFull}</span><span class="hint">{t.pasteHint}</span></summary>
-    <p class="prompt-text" data-prompt-text>{p.text}</p>
+    <p class="prompt-text" data-prompt-text>{scene}</p>
   </details>
 </section>

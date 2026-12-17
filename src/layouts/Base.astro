@@ -239,7 +239,9 @@ const org = {
       // ---- Prompt customiser: rebuild the text when a dropdown changes ----
       function buildPrompt(block) {
         var tpl = block.dataset.template;
-        var out = block.querySelector('[data-prompt-text]');
+        var details = block.querySelector('details.full-prompt');
+        // Keep the copy text ready, but write the full prompt into the page only once it is opened.
+        var out = details && details.open ? block.querySelector('[data-prompt-text]') : document.createElement('p');
         var plain = '';
         out.textContent = '';
         tpl.split(/(\{\w+\})/).forEach(function (part) {
@@ -270,6 +272,8 @@ const org = {
         block.querySelectorAll('select[data-key]').forEach(function (s) {
           s.addEventListener('change', function () { buildPrompt(block); });
         });
+        var details = block.querySelector('details.full-prompt');
+        if (details) details.addEventListener('toggle', function () { buildPrompt(block); });
         buildPrompt(block);
       });
 
@@ -335,6 +339,8 @@ const org = {
 
       // ---- Cards: Open in ChatGPT / Gemini (copies the prompt first) ----
       document.querySelectorAll('[data-open-card]').forEach(function (a) {
+        // These links have no address in the page itself, so Enter needs help to act like a tap.
+        a.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); a.click(); } });
         a.addEventListener('click', function (ev) {
           var which = a.dataset.openCard;
           var card = a.closest('[data-slug]');

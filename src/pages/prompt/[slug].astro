@@ -6,7 +6,6 @@ import Steps from '../../components/Steps.astro';
 import { ALL, inCollection, colUrl, metaDesc, label } from '../../lib/prompts';
 import { breadcrumbs, article } from '../../lib/schema';
 import { whatItDoes, metaFor } from '../../lib/prompt-copy';
-import { GUIDE } from '../../lib/guide';
 import { PAGE_NOTES } from '../../data/page-notes';
 import { PAGE_FAQS } from '../../data/page-faqs';
 export function getStaticPaths() {
@@ -41,7 +40,6 @@ const desc = metaFor(p, 155);
 const about = whatItDoes(p);
 const shareImage = p.sample.chatgpt ?? p.sample.gemini;
 const options = Object.keys(p.v ?? {});
-const g = GUIDE[p.lock];
 const pageFaqs = PAGE_FAQS[p.s];
 const note = PAGE_NOTES[p.s]; // hand-written notes that only this page has (top pages only)
 ---
@@ -90,7 +88,7 @@ const note = PAGE_NOTES[p.s]; // hand-written notes that only this page has (top
       </section>
     )}
 
-    <details class="prose more-info" style="margin:20px 0"><summary style="cursor:pointer;font-weight:600">More about this prompt: what you get, which photo to upload, fixes</summary>
+    <details class="prose more-info" style="margin:20px 0"><summary style="cursor:pointer;font-weight:600">More about this prompt: what you get and your options</summary>
       <p style="line-height:1.7">{about}</p>
       <h2>What you get with {p.t}</h2>
       <p>{scene}</p>
@@ -100,12 +98,7 @@ const note = PAGE_NOTES[p.s]; // hand-written notes that only this page has (top
         </ul>
       )}
       <p>The first block of the prompt is the identity lock: it tells the AI to treat your uploaded photo as the only reference for who is in the picture, so your face stays yours.</p>
-      <h2>Which photo to upload</h2>
-      <ul>{g.upload.map((u) => <li>{u}</li>)}</ul>
-      <h2>If the result goes wrong</h2>
-      <div class="fixes">
-        {g.fixes.map((f) => (<div class="fix"><strong>{f.problem}</strong><p>{f.fix}</p></div>))}
-      </div>
+      <p><a class="link" href={`/photo-guide/#${p.lock}`}>Which photo to upload, and how to fix a bad result ›</a></p>
     </details>
 
     <Steps />

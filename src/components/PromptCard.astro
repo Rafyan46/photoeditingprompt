@@ -31,8 +31,8 @@ const keywords = `${p.t} ${p.collection.name} ${p.a} ${p.p} ${BOOST[p.c] ?? ''}`
     <span class="tag">{cName(p.collection, lang)}</span>
     {beforeThumb && <span class="beforebox"><img src={beforeThumb} alt={`Original photo before the ${p.t} edit`} loading="lazy" decoding="async" width="120" height="150" /><i>Before</i></span>}
     <div class="open-over">
-      <a href="https://chatgpt.com/" target="_blank" rel="noopener nofollow" data-open-card="chatgpt" class="btn gpt" aria-label={`Open ${p.t} in ChatGPT`} title="Open in ChatGPT"><i class="ico ico-gpt" aria-hidden="true"></i><span>ChatGPT ↗</span></a>
-      <a href="https://gemini.google.com/app" target="_blank" rel="noopener nofollow" data-open-card="gemini" class="btn gem" aria-label={`Open ${p.t} in Gemini`} title="Open in Gemini"><i class="ico ico-gem" aria-hidden="true"></i><span>Gemini ↗</span></a>
+      <a role="button" tabindex="0" target="_blank" rel="noopener nofollow" data-open-card="chatgpt" class="btn gpt" aria-label={`Open ${p.t} in ChatGPT`} title="Open in ChatGPT"><i class="ico ico-gpt" aria-hidden="true"></i><span>ChatGPT ↗</span></a>
+      <a role="button" tabindex="0" target="_blank" rel="noopener nofollow" data-open-card="gemini" class="btn gem" aria-label={`Open ${p.t} in Gemini`} title="Open in Gemini"><i class="ico ico-gem" aria-hidden="true"></i><span>Gemini ↗</span></a>
     </div>
     <button class="btn copy-over" type="button" data-copy-btn >{t.copy}</button>
   </div>
