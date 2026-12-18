@@ -820,7 +820,7 @@ export const PROMPTS: RawPrompt[] = [
     v: { colour: ['white', 'light blue', 'light grey'] },
     tip: 'Check the official photo rules for your application before using an edited photo.' },
   { s: 'linkedin-professional-headshot-from-selfie', t: 'LinkedIn Headshot From a Selfie', c: 'fix', a: 'any', lock: 'single',
-    p: 'Turn my selfie into a professional headshot for LinkedIn. Show me from the chest up in {outfit}, with a friendly, confident smile. Use a softly blurred {background} background and soft, flattering studio light. Natural skin texture, no heavy retouching.',
+    p: 'Turn my selfie into a professional headshot for LinkedIn. Make it a square picture that shows me from the chest up in {outfit}, with a friendly, confident smile, and keep my head and shoulders in the centre so nothing is cut off when LinkedIn shows it in a circle. Use a softly blurred {background} background and soft, flattering studio light. Natural skin texture, no heavy retouching.',
     v: { outfit: ['a navy blazer and white shirt', 'a formal shirt', 'a smart kurta', 'a plain formal saree', 'a black blazer'], background: ['office', 'plain grey studio', 'outdoor greenery'] } },
   { s: 'remove-people-objects-from-background', t: 'Remove People or Objects From the Background', c: 'fix', a: 'any', lock: 'fix',
     p: 'Remove {target} from this photo and fill the space naturally with matching background. Keep the main person, their shadow, the lighting and everything else exactly as it is. The result should show no blur patches, repeated patterns or signs of editing.',

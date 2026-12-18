@@ -573,7 +573,7 @@ export const PAGE_FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Can I make a LinkedIn photo from a selfie?', a: 'Yes. This prompt turns a selfie into a chest-up professional headshot with formal clothes and a soft office or studio background.' },
     { q: 'Which outfits can I choose?', a: 'A navy blazer with a white shirt, a formal shirt, a smart kurta, a plain formal saree or a black blazer.' },
     { q: 'Is it okay to use an AI headshot on LinkedIn?', a: 'LinkedIn allows edited photos, but its rules say your profile photo must reflect your likeness. Use the result only if it clearly looks like you. If your face has changed, send the fix message above or run the prompt again.' },
-    { q: 'What size should my LinkedIn photo be?', a: 'Use a square image. LinkedIn shows profile photos in a circle, and most guides recommend at least 400 × 400 pixels. Crop the result to a square with your face in the centre before you upload it.' },
+    { q: 'What size should my LinkedIn photo be?', a: 'Use a square image. LinkedIn shows profile photos in a circle, and most guides recommend at least 400 × 400 pixels. The prompt asks for a square picture, but AI tools do not always follow that, so check the shape and crop it to a square with your face in the centre if needed.' },
     { q: 'Does this prompt work in Gemini?', a: 'Yes, paste it into Gemini with your photo the same way. The sample on this page was made with ChatGPT, so a Gemini result can look different. Try both and keep the one that looks most like you.' },
   ],
   'remove-people-objects-from-background': [
