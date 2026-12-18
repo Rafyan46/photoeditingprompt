@@ -1,13 +1,30 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE } from '../data/site';
+import { SITE, AUTHOR } from '../data/site';
+import { breadcrumbs, person } from '../lib/schema';
 ---
-<Base title="About PhotoEditingPrompt.com" desc="Who runs PhotoEditingPrompt.com, how our free ChatGPT and Gemini photo prompts are written, how the example pictures are made, and what we have tested.">
+<Base
+  title="About PhotoEditingPrompt.com"
+  desc="Who runs PhotoEditingPrompt.com, how our free ChatGPT and Gemini photo prompts are written, how the example pictures are made, and what we have tested."
+  schema={[breadcrumbs([{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }]), person()]}
+>
   <div class="narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › About</nav>
     <h1 class="page-title" style="font-size:clamp(30px,5vw,44px);margin:28px 0 20px">About</h1>
     <div class="prose">
       <p>{SITE.name} is a free library of photo editing prompts for ChatGPT and Google Gemini, made in India. You upload your own photo to one of those tools, paste a prompt from this site, and get an edited picture back.</p>
+    </div>
+    <section class="founder" id="author" aria-labelledby="founder-name">
+      <img src={AUTHOR.photo} width="600" height="750" alt={`Portrait of ${AUTHOR.name}, founder of ${SITE.name}`} loading="eager" decoding="async" />
+      <div>
+        <h2 id="founder-name">{AUTHOR.name}</h2>
+        <p class="role">{AUTHOR.role}</p>
+        <p class="creds">{AUTHOR.degree}, {AUTHOR.college}, Chennai ({AUTHOR.year})</p>
+        <p>I build and look after {SITE.name}: the prompts, the pages and the example pictures, and I answer the emails that come in.</p>
+        <p>If a prompt doesn't do what its page says, I want to hear about it: <a class="link" href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      </div>
+    </section>
+    <div class="prose">
       <h2>How the prompts are written</h2>
       <p>Every prompt on this site is original. Each one opens with a face-lock line that tells the AI to keep your face, skin tone and features unchanged, and then describes the new scene. Prompts never describe a specific person, so they work on your photo as it is.</p>
       <h2>What we have tested</h2>

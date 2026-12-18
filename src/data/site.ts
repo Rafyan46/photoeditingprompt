@@ -12,6 +12,17 @@ export const SITE = {
   tagline: 'Copy-paste photo editing prompts for ChatGPT and Gemini',
 };
 
+/** The person who runs the site. Same details as on Fee Calculator Pro's About page. */
+export const AUTHOR = {
+  name: 'Syed Rafiuddeen Hussaini',
+  role: 'Founder, PhotoEditingPrompt.com',
+  photo: '/about/founder.webp',
+  degree: 'B.Tech in Computer Science and Engineering',
+  college: 'Dr. M.G.R. Educational and Research Institute',
+  collegePlace: 'Chennai, India',
+  year: 2020,
+};
+
 import { SEO_COPY } from './seo-copy';
 
 export { T, LANGS, type Lang } from './i18n';
@@ -428,25 +439,11 @@ export const COLLECTIONS: Collection[] = BASE_COLLECTIONS.map((c) => (SEO_COPY[c
 /** Homepage questions (English). Also used for the FAQPage schema on the homepage. */
 export const HOME_FAQ = [
   { q: 'How do I use a photo editing prompt in ChatGPT or Gemini?', a: 'Tap Copy prompt on any card, open ChatGPT or Gemini, upload a clear, front-facing photo of yourself, paste the prompt and send. If the first result is off, run it again.' },
-  { q: 'What do I need before I start?', a: 'Access to ChatGPT or Gemini where you can upload a photo, one clear photo of yourself, and a prompt from this site. Nothing needs to be installed from here.' },
   { q: 'How is a prompt different from a photo filter?', a: 'A filter applies a fixed effect. A prompt describes a change in words and the AI redraws the picture, which is why results vary and why each prompt here asks the AI to keep your face.' },
-  { q: 'What is a photo prompt, and where do I find new prompts?', a: 'A photo prompt is the text you give an AI image tool to edit or create a picture. New photo editing prompts are added when we have written and tested them. Open the Trending page to see the newest first, or search by style, such as couple, men, women, family or birthday.' },
   { q: 'Can I use the prompts on my phone?', a: 'Yes. Copy the prompt on your phone, open the ChatGPT or Gemini app, upload your photo and paste the text.' },
-  { q: 'What is the trending prompt right now?', a: 'The newest trending prompts are listed first on the Trending page: couple edits, 80s looks, festival looks and viral Instagram styles. Each is a free copy-and-paste prompt for ChatGPT or Gemini.' },
   { q: 'Are these prompts free?', a: 'Yes. Every prompt on this site is free to copy and use. You only need a ChatGPT or Gemini account, and both have free plans that can edit photos.' },
   { q: 'Will the edited photo still look like me?', a: 'Every prompt starts with a face-lock instruction that tells the AI to keep your face, skin tone and features unchanged. If the face still drifts, upload a clearer, front-facing photo.' },
   { q: 'Do these prompts work in both ChatGPT and Gemini?', a: 'Yes. They are written in plain language that both ChatGPT and Google Gemini understand.' },
-  { q: 'Can I get GTA 6 style or movie-star style photos?', a: 'Yes. The GTA 6 Style and Movie Stars collections create original game-poster and film-star looks on your own face. They are not affiliated with any game studio or film company, and they never use a real actor\'s name or likeness.' },
-  { q: 'What is the best prompt for photo editing in ChatGPT?', a: 'The best prompt for photo editing says what to change (outfit, place, light, camera angle) and what must stay (your face). Start with a Couple, Girls, Boys, Birthday or Cinematic prompt, because each is written in that order.' },
-  { q: 'Is there a ChatGPT photo prompt generator?', a: 'Most prompts have dropdowns for the outfit, place or colour. Change them and the prompt text rewrites itself, so each prompt works as a small photo prompt generator before you copy it.' },
-  { q: 'What are the ChatGPT photo editing trends for 2027?', a: 'The big ones are the 80s look, couple and pre-wedding edits, cinematic film-still portraits, birthday photoshoots, aesthetic and stylish Instagram portraits, and festival looks. Open the Trending page for the newest viral photo prompts first.' },
-  { q: 'Can I ask for an 8K photo editing prompt?', a: 'You can ask for sharp, high-detail results, and our prompts do. The real pixel size depends on the tool and your plan, and ChatGPT and Gemini do not truly output 8K. For the cleanest result, upload a sharp original photo.' },
-  { q: 'What makes one prompt better than another?', a: 'A good prompt says exactly what to change, such as the outfit, place or light, and what must stay the same, such as your face. Vague prompts give vague results.' },
   { q: 'How do I edit a prompt to suit my own photo?', a: 'Use the dropdowns on a prompt card to change the outfit, colour or place, and the text updates before you copy it. You can also edit the text yourself after pasting, for example to swap a colour or remove a detail. Keep the first face-lock line unchanged.' },
-  { q: 'Which prompts are best for Instagram posts?', a: 'Open the Trending page for the newest looks first, or browse couple, boys and girls prompts. Crop the result to 4:5 to fill the feed.' },
-  { q: 'Do I need a special app?', a: 'No. ChatGPT and Google Gemini are the two tools these prompts are written for.' },
-  { q: 'How is a photo prompt different from an image prompt?', a: 'An image prompt can describe a brand-new picture from scratch. A photo prompt describes what to change in your own photo, and that is what every prompt on this site does.' },
-  { q: 'What does the Copy prompt button copy?', a: 'The full prompt text, including any outfit or colour you picked in the dropdowns.' },
   { q: 'Why do the prompts ask the AI to keep my face?', a: 'Image tools often redraw faces. An opening line that asks to keep your face, skin tone and features lowers the chance that the result looks like someone else, though it cannot promise it.' },
-  { q: 'How long should a prompt be?', a: 'Long enough to name one change, the light and what to keep. Ours run a few sentences. Very long prompts with many changes tend to confuse the AI.' },
 ];
