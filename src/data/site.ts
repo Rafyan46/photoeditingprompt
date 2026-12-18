@@ -12,6 +12,17 @@ export const SITE = {
   tagline: 'Copy-paste photo editing prompts for ChatGPT and Gemini',
 };
 
+/** The person who runs the site. Same details as on Fee Calculator Pro's About page. */
+export const AUTHOR = {
+  name: 'Syed Rafiuddeen Hussaini',
+  role: 'Founder, PhotoEditingPrompt.com',
+  photo: '/about/founder.webp',
+  degree: 'B.Tech in Computer Science and Engineering',
+  college: 'Dr. M.G.R. Educational and Research Institute',
+  collegePlace: 'Chennai, India',
+  year: 2020,
+};
+
 import { SEO_COPY } from './seo-copy';
 
 export { T, LANGS, type Lang } from './i18n';

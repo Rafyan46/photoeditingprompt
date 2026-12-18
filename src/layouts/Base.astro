@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, T, type Lang } from '../data/site';
+import { SITE, AUTHOR, T, type Lang } from '../data/site';
 import { PAGES, colUrl, homeUrl, cName, cH1 } from '../lib/prompts';
 
 interface Props {
@@ -34,6 +34,7 @@ const safeJsonLd = (value: object) => JSON.stringify(value).replace(/</g, '\\u00
 const orgSchema = {
   '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url,
   logo: `${SITE.url}/logo-512.png`,
+  founder: { '@type': 'Person', '@id': `${SITE.url}/about/#author`, name: AUTHOR.name },
 };
 const org = {
   '@context': 'https://schema.org', '@type': 'WebSite', name: 'PhotoEditingPrompt.com', alternateName: ['PhotoEditingPrompt', 'photoeditingprompt.com'], url: SITE.url,
