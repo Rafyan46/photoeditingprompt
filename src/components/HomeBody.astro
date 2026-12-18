@@ -81,13 +81,6 @@ const colImg = (id: string) => th(FALLBACK[id] ?? (inCollection(id).filter((p) =
   </section>
 )}
 
-{lang === 'en' && season.length > 0 && (
-  <nav class="wrap season" aria-label="Festivals and seasons">
-    <span class="muted">Coming up:</span>
-    {season.map((c) => <a href={colUrl(c!)}>{{ pongal: 'Pongal', valentines: 'Valentine\'s', wedding: 'Wedding' }[c!.id] ?? cName(c!)}</a>)}
-  </nav>
-)}
-
 <section class="wrap" id="gallery">
   <h2 class="sr-only" data-gallery-title>{t.newest}</h2>
   {t.promptsEnglish && <p class="muted" style="margin:0 0 14px;text-align:center">{t.promptsEnglish}</p>}
