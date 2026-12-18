@@ -50,7 +50,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
     related: ['cinematic', 'game-art', 'eighties', 'boys', 'girls', 'viral'],
   },
   couple: {
-    title: 'Couple AI Photo Prompts 2027 for ChatGPT & Gemini',
+    title: 'Couple AI Photo Prompts for ChatGPT & Gemini (Free)',
     desc: 'Free couple and husband and wife AI prompts for ChatGPT and Gemini: romantic, pre-wedding, beach and anniversary edits that ask the AI to keep both faces.',
     intro: 'Looking for a couple or husband and wife AI prompt that asks the AI to keep both faces looking like you? These romantic couple photo editing prompts for ChatGPT and Gemini cover a golden hour field walk, sharing an umbrella in the rain, a palace-steps pre-wedding shoot, a beach sunset, an anniversary candlelight dinner, a scooter ride through the old city and a black and white studio portrait. Each one starts with an identity lock for two people, which tells the AI not to blend, swap or beautify either face and to keep your height difference. Upload one photo where both of you are clear, choose the outfits from the dropdowns, tap Copy prompt and paste. Husband and wife, boyfriend and girlfriend, and friends all work.',
     faqs: [
@@ -80,7 +80,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
     related: ['wedding', 'valentines', 'cinematic', 'birthday', 'family', 'new-year'],
   },
   eighties: {
-    title: '1980s AI Photo Prompt 2027: 80s Look for ChatGPT & Gemini',
+    title: '1980s AI Photo Prompt: 80s Look for ChatGPT & Gemini',
     desc: 'Free 1980s photo editing prompts for ChatGPT and Gemini: studio backdrop, college campus, hill station snapshot, wedding flash photo. Copy and paste with your photo.',
     intro: 'Wondering what you would look like in the 80s? The 80s trend turns a modern selfie into a photo that looks like it came out of a family album from the 1980s. These retro 1980s photo editing prompts for ChatGPT and Gemini, a vintage 80s look prompt for men, women and couples, cover a painted-backdrop studio portrait, an Indian cinema lead look, a college campus candid, a hill station holiday, a wedding reception flash photo, a gully cricket snapshot and a Diwali evening at home. Only the hairstyle, clothes and surroundings change to suit the decade; the prompt asks the AI to keep your face. The prompts ask for period film grain, a slight fade and the lens softness of old cameras. Pick the outfit from the dropdowns, tap Copy prompt, upload one clear photo and paste.',
     faqs: [
@@ -156,7 +156,7 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'What is the best prompt for a moody rainy photo?', a: 'Use Rainy Car Window Mood or Monsoon Terrace Chai. Both build a rainy, quiet mood around you without changing your face.' },
       { q: 'How to get a minimal studio portrait from a selfie?', a: 'Choose the Minimal White Studio Shadow prompt. It places you against a plain white wall in hard sunlight with your own sharp shadow beside you, and asks the AI to keep your face and build as they are in the photo.' },
       { q: 'Where can I copy an aesthetic prompt for ChatGPT?', a: 'Every prompt on this page is a free aesthetic prompt for ChatGPT and Gemini. Pick a mood (golden hour, window shadows, neon glow, rainy car window), tap Copy prompt and paste it with one clear photo of yourself.' },
-      { q: 'What is the best aesthetic photo prompt for Instagram?', a: 'The golden hour field, the soft pastel flower market and the minimal white studio shadow prompts are the most popular stylish photo prompts for Instagram. Each names the light and the colour grade, which is what makes a photo look planned and not filtered.' },
+      { q: 'What is the best aesthetic photo prompt for Instagram?', a: 'The golden hour field, the soft pastel flower market and the minimal white studio shadow prompts are good first picks for Instagram. Each names the light and the colour grade, which is what makes a photo look planned and not filtered.' },
       { q: 'Are there aesthetic AI prompts for a mirror shot or a stylish portrait?', a: 'Yes. See the window shadow blinds, the neon sign night glow and the vintage scooter old street prompts for stylish portraits. For mirror selfies, open the Girls and Gen Z categories.' },
     ],
     related: ['cinematic', 'girls', 'genz', 'collage', 'viral', 'couple'],
