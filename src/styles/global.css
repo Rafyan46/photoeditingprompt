@@ -517,7 +517,7 @@ details.custom:not([open]) > summary .lbl::after { content: ' ▾'; }
 .founder { display: grid; grid-template-columns: 200px 1fr; gap: 22px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin: 0 0 28px; }
 .founder img { width: 200px; height: 250px; object-fit: cover; border-radius: 14px; display: block; }
 .founder h2 { margin: 0 0 4px; font-size: 22px; }
-.founder .role { margin: 0 0 10px; color: var(--accent-text); font-weight: 700; font-size: 15px; }
+.founder .role { margin: 0 0 10px; color: var(--accent); font-weight: 700; font-size: 15px; }
 .founder .creds { color: var(--muted); font-size: 14px; margin: -4px 0 10px; }
 .founder p { margin: 0 0 8px; }
 .founder p:last-child { margin: 0; }
