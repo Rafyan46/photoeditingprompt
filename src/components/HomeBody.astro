@@ -98,7 +98,7 @@ const colImg = (id: string) => th(FALLBACK[id] ?? (inCollection(id).filter((p) =
       ))}
     </div>
   )}
-  {lang === 'en' && <p class="muted wall-count">{ALL.length} free prompts · new ones added every few days</p>}
+  {lang === 'en' && <p class="muted wall-count">{ALL.length} free prompts</p>}
   {chunks.map((ch, ci) => (
     <div class="grid wall">
       {ch.map((p, i) => <PromptCard p={p} lang={lang} extra={ci > 0} chunk={ci} eager={ci === 0 && i < 4} showBefore />)}
