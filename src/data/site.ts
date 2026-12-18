@@ -243,6 +243,21 @@ const BASE_COLLECTIONS: Collection[] = [
     ],
   },
   {
+    id: 'saree', path: 'saree-photo-prompts', emoji: '🥻',
+    tint: 'linear-gradient(135deg,#ffe9a8,#f5b7b1)',
+    name: 'Saree Prompts',
+    h1: 'Saree Photo Prompts for Gemini & ChatGPT',
+    title: 'Saree Prompts for Gemini & ChatGPT: Golden Saree Looks',
+    desc: 'Free saree photo prompts for Gemini and ChatGPT: golden silk, Kerala kasavu, black and gold, Banarasi and chiffon looks. Asks the AI to keep your real face.',
+    intro: 'Turn one photo into a saree portrait with these saree prompts for Gemini and ChatGPT. Choose a golden silk saree in a temple courtyard, a gold saree on a palace balcony at sunset, a Kerala kasavu saree with jasmine and a lamp, a black and gold studio look, a red Banarasi wedding guest look, a pastel chiffon rainy window or a green Kanjivaram garden swing. Pick the saree colour from the dropdown, tap Copy prompt, upload one clear photo and paste. Every prompt asks the AI to keep your real face, skin tone and hair, and changes only the saree, the jewellery and the setting.',
+    faqs: [
+      { q: 'What is a golden saree prompt for Gemini?', a: 'It is text you paste into Gemini with your photo, asking it to dress you in a golden saree in a chosen setting. The golden silk temple courtyard and the palace balcony sunset prompts on this page are written for it, and they also work in ChatGPT.' },
+      { q: 'How do I get a saree photo from my selfie?', a: 'Open a saree prompt, choose the saree colour from the dropdown, copy it, upload one clear front-facing photo to Gemini or ChatGPT and paste. The prompt keeps your face and changes only the clothes and the place.' },
+      { q: 'Which saree prompt is best for Onam or a festival?', a: 'Use the Kerala kasavu saree with jasmine and a lamp for Onam, and the red Banarasi wedding guest look for weddings and festive evenings.' },
+      { q: 'Will the saree edit change my face or skin tone?', a: 'Every prompt starts with a face-lock that tells the AI to keep your face, skin tone and hairstyle. For the best result use a sharp, evenly lit photo, and run the prompt again if the first result looks off.' },
+    ],
+  },
+  {
     id: 'stylish', path: 'stylish-portrait-prompts', emoji: '🕶️',
     tint: 'linear-gradient(135deg,#d9d9e8,#f0d4d4)',
     name: 'Stylish Portraits', 

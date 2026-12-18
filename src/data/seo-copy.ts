@@ -113,6 +113,8 @@ export const SEO_COPY: Record<string, SeoCopy> = {
       { q: 'Where can I copy a trending boy AI photo prompt for Gemini?', a: 'Every prompt on this page is plain text for Gemini and ChatGPT. Tap Copy prompt, upload one clear photo of your face, paste and send. The newest boy looks are added to the top of the Trending page.' },
       { q: 'Is there a stylish boy prompt generator?', a: 'The dropdowns on each prompt work as a simple one: change the outfit, the colour or the place and the prompt text rewrites itself before you copy. For a blank-page start, try the free prompt generator on this site.' },
       { q: 'What is an editing prompt for a boy photo?', a: 'It is text that tells the AI what to change in your picture, such as the outfit and the background, and what to keep, such as your face and beard. Pick one on this page, copy it and paste it with your photo.' },
+      { q: 'Are there photo prompts for young men and teenage boys to copy?', a: 'Yes. The suit, street style, kurta, bike and rooftop prompts on this page suit young men. They ask the AI to keep your real face, hairstyle and build. Upload one clear photo, choose the outfit and paste.' },
+      { q: 'What is the best boy photo prompt for Instagram or WhatsApp DP?', a: 'Try the Formal Suit Studio Portrait for a clean profile picture, or Street Style Under Neon Lights for something bolder. Crop the result square for a DP.' },
     ],
     related: ['car-poses', 'supercars', 'cinematic', 'genz', 'wedding', 'new-year'],
   },

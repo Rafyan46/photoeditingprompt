@@ -28,6 +28,32 @@ const KURTA = ['white kurta', 'cream kurta with a Nehru jacket', 'navy blue kurt
 
 export const PROMPTS: RawPrompt[] = [
 
+  // ---------------- Saree prompts (18 Dec 2026): drafts until each ChatGPT sample image exists ----------------
+  { s: 'saree-golden-silk-temple-courtyard-girl', t: 'Golden Silk Saree in a Temple Courtyard', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a traditional portrait of me in a {saree} with a matching blouse, a temple necklace and a jasmine gajra in my hair, standing in a stone temple courtyard with brass oil lamps along the wall. My hands are folded at my waist with a calm, gentle smile and a slight turn of the head. Soft early morning light from the side, the pallu falling neatly over my arm. Three-quarter frame on an 85mm lens, warm gold and cream tones with a natural skin glow.',
+    v: { saree: ['golden silk saree with a deep red border', 'gold tissue saree with a green border', 'mustard and gold Kanjivaram silk saree', 'champagne gold silk saree with a maroon border'] } },
+  { s: 'saree-gold-palace-balcony-sunset-girl', t: 'Golden Saree on a Palace Balcony at Sunset', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a graceful portrait of me in a {saree} with gold jewellery, leaning lightly on a carved stone balcony railing of an old palace, looking out over the rooftops with a soft smile. The sun sets behind me so my hair and the edge of the saree glow with warm backlight, and a few birds fly in the distance. Waist-up frame on an 85mm lens, rich amber and rose tones, natural skin texture with no smoothing.',
+    v: { saree: ['golden silk saree', 'gold and ivory silk saree with a pink border', 'shimmering gold organza saree', 'deep gold Banarasi saree'] } },
+  { s: 'saree-kerala-kasavu-onam-girl', t: 'Kerala Kasavu Saree with Jasmine and Lamp', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a festive portrait of me in a {saree} with a gold kasavu border, a simple gold necklace and a long jasmine garland in my hair, sitting beside a lit brass nilavilakku with banana leaves and a small flower arrangement on the floor. I look toward the lamp, then softly toward the camera, with a gentle smile. Warm lamp light mixed with soft daylight, a low three-quarter frame on a 50mm lens, white and gold tones with green leaves.',
+    v: { saree: ['off-white cotton saree', 'cream saree', 'pure white set saree', 'pale yellow saree'] } },
+  { s: 'saree-black-gold-border-studio-girl', t: 'Black Saree with Gold Border Studio Portrait', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a bold studio portrait of me in a black saree with a thin gold border and a {blouse}, with {jewellery}, standing against a plain deep grey backdrop. One shoulder turned toward the camera, chin slightly lifted, a confident calm expression. A single soft key light from the left and a faint warm rim light on the right so the gold border catches the light. Waist-up frame on an 85mm lens, deep shadows, natural skin texture.',
+    v: { blouse: ['gold sleeveless blouse', 'black full-sleeve blouse', 'deep maroon blouse', 'ivory blouse'], jewellery: ['gold jhumkas and a choker', 'pearl earrings', 'large silver earrings', 'a gold chain and small studs'] } },
+  { s: 'saree-red-banarasi-wedding-guest-girl', t: 'Red Banarasi Saree Wedding Guest Look', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a festive portrait of me in a {saree} with heavy gold jewellery, bangles and a small bindi, standing under a flower-decked mandap entrance at an evening wedding. Strings of marigold hang behind me, warm lights glow softly out of focus, and I hold the pallu with one hand and smile at the camera. Waist-up frame on an 85mm lens, warm festive colours, natural skin tone and texture.',
+    v: { saree: ['deep red Banarasi silk saree', 'maroon Banarasi saree with gold zari', 'bottle green Banarasi saree', 'royal blue Banarasi saree'] } },
+  { s: 'saree-pastel-chiffon-rainy-window-girl', t: 'Pastel Chiffon Saree by a Rainy Window', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a quiet, soft portrait of me in a {saree} with a simple sleeveless blouse, sitting on a window seat with one knee up and a cup of tea in my hands, looking out at the rain. Raindrops run down the glass and cool soft daylight falls on my face, with a warm lamp glowing inside the room. Waist-up frame on a 50mm lens, calm muted pastel tones, natural skin texture.',
+    v: { saree: ['pastel pink chiffon saree', 'pale blue chiffon saree', 'lilac chiffon saree', 'mint green chiffon saree'] } },
+  { s: 'saree-green-kanjivaram-garden-swing-girl', t: 'Green Kanjivaram Saree on a Garden Swing', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a joyful portrait of me in a {saree} with a gold border, temple jewellery and fresh flowers in my hair, sitting on a wooden garden swing wound with marigold garlands, one foot lightly pushing the ground and a bright laugh. Dappled sunlight through the trees, green leaves out of focus behind me. Three-quarter frame on a 50mm lens, vivid green and gold tones with a natural skin glow.',
+    v: { saree: ['emerald green Kanjivaram silk saree', 'parrot green silk saree', 'bottle green silk saree', 'peacock blue silk saree'] } },
+  { s: 'saree-ivory-seaside-sunrise-girl', t: 'Ivory Saree at a Seaside Sunrise', c: 'saree', a: 'girl', lock: 'single',
+    p: 'Create a dreamy portrait of me in an {saree} with a pearl necklace, standing barefoot at the edge of the sea at sunrise, the pallu lifting in the wind and the waves reaching my feet. I look toward the horizon with a soft smile, a pale orange sun low behind me and gentle sea mist in the air. Full-length frame on a 35mm lens, pale peach and ivory tones, natural skin texture.',
+    v: { saree: ['ivory silk saree with a gold border', 'white linen saree with a thin gold border', 'cream chiffon saree', 'pale peach organza saree'] } },
+
   // ---------------- Stylish Portraits (27 Nov 2026): original prompts, themes only ----------------
   { s: 'stylish-wraparound-sunglasses-bw-boy', t: 'Wraparound Sunglasses Black and White', c: 'stylish', a: 'boy', lock: 'single',
     p: 'Create a black and white studio portrait of me wearing {glasses} and a {top}, looking slightly past the camera with a calm, confident expression. One soft window-style light from the left, a plain pale grey backdrop, deep shadows on the other side of my face, fine film grain. Chest-up frame on an 85mm lens, sharp skin texture, high contrast monochrome.',
